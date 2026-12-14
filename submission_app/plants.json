@@ -1,0 +1,726 @@
+{
+  "metadata": {
+    "title": "Botanical Knowledge: Uses and Cultivation Guide",
+    "description": "Reference data on 17 fruit and tree species, combining medicinal, ecological and agricultural uses with cultivation and maintenance guidance for Mangaluru (Mangalore). Plants are sorted alphabetically by common name.",
+    "version": "2.0",
+    "total_entries": 17,
+    "sort_order": "Alphabetical by common_name",
+    "region_context": "Mangaluru (Mangalore), coastal Karnataka, India",
+    "fields": {
+      "id": "Unique numeric identifier (follows alphabetical order)",
+      "common_name": "Common English name",
+      "other_names": "Local names (Hindi)",
+      "scientific_name": "Binomial name (x marks a hybrid)",
+      "family": "Botanical family",
+      "category": "Crop or growth category used in cultivation guidance",
+      "plant_type": "Growth form of the plant",
+      "native_region": "Region of origin",
+      "parts_used": "Plant parts with practical uses",
+      "key_compounds": "Notable nutrients and bioactive compounds",
+      "uses": "Medicinal, ecological and agricultural uses",
+      "cultivation": "Watering, fertilizing, sunlight, growth, fruiting, lifespan, pruning and local climate guidance",
+      "cautions": "Safety notes for consumption or handling"
+    },
+    "disclaimer": "The medicinal entries describe nutritional value and traditional or studied uses. They are for general information only and are not medical advice. Consult a qualified health professional before using any plant for treatment."
+  },
+  "climate_context": {
+    "conditions": "Warm, humid coastal climate with a strong southwest monsoon and high seasonal rainfall.",
+    "general_care_adjustments": [
+      "Prioritize excellent drainage and raised planting areas; prolonged monsoon waterlogging can damage roots.",
+      "Reduce or pause irrigation when monsoon rainfall keeps the root zone moist.",
+      "High humidity and leaf wetness can increase disease pressure; space plants for airflow and remove diseased material.",
+      "Protect young plants and trellised crops from strong coastal winds.",
+      "Avoid applying fertilizer immediately before heavy rain, which can wash nutrients away."
+    ]
+  },
+  "units_and_assumptions": {
+    "watering": "Frequencies are starting points. Adjust for rainfall, temperature, plant age, soil texture, pot size and drainage.",
+    "fertilizers": "Use soil-test results and fertilizer-label directions for exact products and quantities.",
+    "sunlight": "Hours refer to approximate direct sunlight per day unless otherwise stated.",
+    "growth_and_fruiting": "Time ranges are approximate and vary by cultivar, propagation method, climate and care."
+  },
+  "plants": [
+    {
+      "id": 1,
+      "common_name": "Apple",
+      "other_names": {
+        "hindi": "Seb"
+      },
+      "scientific_name": "Malus domestica",
+      "family": "Rosaceae",
+      "category": "Fruit tree",
+      "plant_type": "Deciduous tree",
+      "native_region": "Central Asia (Tien Shan region)",
+      "parts_used": [
+        "fruit"
+      ],
+      "key_compounds": [
+        "pectin",
+        "vitamin C",
+        "quercetin",
+        "other polyphenols"
+      ],
+      "uses": {
+        "medicinal": "Contains dietary fibre, vitamin C and polyphenols that contribute to a healthy diet.",
+        "ecological": "Apple blossoms provide nectar and pollen for bees and other pollinators.",
+        "agricultural": "Grown commercially for fresh fruit, juice, cider and processed food products."
+      },
+      "cultivation": {
+        "watering": "Water deeply 2–3 times weekly while establishing; keep moderately moist thereafter, never waterlogged.",
+        "fertilizers": "Annual compost and balanced fertilizer at active growth; base rates on soil test and label.",
+        "sunlight": "Full sun, 6–8 hours.",
+        "growth_habit_and_time_to_bearing": "Grafted trees often bear in 3–5 years; requires a cultivar with suitable chill requirements.",
+        "fruiting_season_and_pollination": "Seasonal; many cultivars need a compatible pollinating variety.",
+        "typical_lifespan": "Often 30–50+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Most standard apples are poorly suited to Mangaluru's warm, humid, low-chill climate. Growing apples is generally not recommended."
+      },
+      "cautions": "Seeds contain small amounts of amygdalin; avoid chewing large quantities of seeds."
+    },
+    {
+      "id": 2,
+      "common_name": "Banana",
+      "other_names": {
+        "hindi": "Kela"
+      },
+      "scientific_name": "Musa acuminata",
+      "family": "Musaceae",
+      "category": "Fruit crop",
+      "plant_type": "Large herbaceous perennial (pseudostem)",
+      "native_region": "Southeast Asia and Indo-Malayan region",
+      "parts_used": [
+        "fruit",
+        "flower",
+        "leaf",
+        "pseudostem"
+      ],
+      "key_compounds": [
+        "potassium",
+        "vitamin B6",
+        "dietary fibre",
+        "vitamin C"
+      ],
+      "uses": {
+        "medicinal": "Provides dietary potassium, vitamin B6, vitamin C and soluble fibre as part of a balanced diet.",
+        "ecological": "Large flowers produce nectar visited by sunbirds, bats and insects; dense foliage provides ground shade.",
+        "agricultural": "Widely cultivated for edible fruit; leaves are also used as natural food-wrapping material."
+      },
+      "cultivation": {
+        "watering": "Requires regular, generous watering; keep soil evenly moist with good drainage and avoid standing water.",
+        "fertilizers": "Heavy feeder; apply organic compost and potassium-rich balanced fertilizer in split doses based on soil test.",
+        "sunlight": "Full sun, 6-8 hours.",
+        "growth_habit_and_time_to_bearing": "Fast-growing herbaceous clump propagated by suckers; typically flowers and fruits within 9-14 months.",
+        "fruiting_season_and_pollination": "Cultivated edible bananas are parthenocarpic (develop fruit without pollination) and bear year-round in warm climates.",
+        "typical_lifespan": "Individual pseudostem fruits once and dies back; the underground rhizome/clump persists for many years.",
+        "pruning_and_care": "Remove dried leaves and spent pseudostems after harvest; retain 1-2 healthy follower suckers per clump.",
+        "mangalore_climate_note": "Well suited to Mangaluru warm humid coastal climate; provide windbreaks and raised drainage during heavy monsoon."
+      },
+      "cautions": "Sap from cut pseudostems and green peels can stain clothing; ensure good drainage to prevent root rot."
+    },
+    {
+      "id": 3,
+      "common_name": "Chikku (Sapodilla)",
+      "other_names": {
+        "hindi": "Chikoo"
+      },
+      "scientific_name": "Manilkara zapota",
+      "family": "Sapotaceae",
+      "category": "Fruit tree",
+      "plant_type": "Slow-growing evergreen tree",
+      "native_region": "Southern Mexico and Central America",
+      "parts_used": [
+        "fruit",
+        "latex",
+        "bark",
+        "timber"
+      ],
+      "key_compounds": [
+        "natural sugars",
+        "dietary fibre",
+        "tannins",
+        "potassium"
+      ],
+      "uses": {
+        "medicinal": "Fruit provides dietary fibre, natural sugars and minerals.",
+        "ecological": "Flowers support insects, and the tree provides food and shelter for wildlife.",
+        "agricultural": "Cultivated for sweet fruit; historically also used as a source of natural latex called chicle."
+      },
+      "cultivation": {
+        "watering": "Young trees: water 2–3 times weekly in dry weather; established trees need deep watering in extended dry periods.",
+        "fertilizers": "Annual compost or farmyard manure; balanced fruit-tree fertilizer in split doses guided by soil test and age.",
+        "sunlight": "Full sun, 6–8 hours.",
+        "growth_habit_and_time_to_bearing": "Slow to moderate-growing evergreen; grafted plants often bear in 3–5 years.",
+        "fruiting_season_and_pollination": "May produce more than one crop flush; insect pollination is important.",
+        "typical_lifespan": "Several decades; may live 50+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Generally suited to the warm coast. Ensure drainage during monsoon and protect young plants from strong winds."
+      },
+      "cautions": "Unripe fruit is high in tannins and latex, causing an astringent, mouth-drying effect."
+    },
+    {
+      "id": 4,
+      "common_name": "Coconut",
+      "other_names": {
+        "hindi": "Nariyal"
+      },
+      "scientific_name": "Cocos nucifera",
+      "family": "Arecaceae",
+      "category": "Palm",
+      "plant_type": "Tall palm tree",
+      "native_region": "Indo-Pacific region (exact origin debated)",
+      "parts_used": [
+        "water",
+        "kernel",
+        "oil",
+        "husk",
+        "shell",
+        "leaves",
+        "trunk"
+      ],
+      "key_compounds": [
+        "potassium",
+        "medium-chain fatty acids",
+        "manganese",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Coconut water provides electrolytes; coconut products provide dietary energy.",
+        "ecological": "Provides habitat and food for certain animals and helps protect coastal landscapes.",
+        "agricultural": "Used to produce coconut oil, copra, coir fibre, coconut milk and other products."
+      },
+      "cultivation": {
+        "watering": "Water young palms regularly in dry weather; mature palms need irrigation during prolonged dry spells. Ensure drainage in monsoon.",
+        "fertilizers": "Apply organic manure several times yearly and a palm/coconut fertilizer with potassium, nitrogen and magnesium as locally advised.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Tall single-trunk palm; dwarf types may bear in 5–7 years, tall types in 6–10+ years.",
+        "fruiting_season_and_pollination": "Can produce bunches throughout the year once mature.",
+        "typical_lifespan": "Often 60–80+ years; productive for several decades.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Very well suited to the warm, humid coast. Ensure drainage during heavy monsoon rain and protect young palms from strong winds."
+      },
+      "cautions": "Coconut oil is high in saturated fat; use in moderation."
+    },
+    {
+      "id": 5,
+      "common_name": "Dragon Fruit",
+      "other_names": {
+        "hindi": "Kamalam",
+        "also_known_as": "Pitaya"
+      },
+      "scientific_name": "Selenicereus undatus",
+      "family": "Cactaceae",
+      "category": "Climbing cactus fruit",
+      "plant_type": "Climbing cactus",
+      "native_region": "Mexico and Central America",
+      "parts_used": [
+        "fruit",
+        "flowers"
+      ],
+      "key_compounds": [
+        "betalains",
+        "vitamin C",
+        "dietary fibre",
+        "magnesium"
+      ],
+      "uses": {
+        "medicinal": "Provides vitamin C, fibre and betalain pigments.",
+        "ecological": "Its flowers provide nectar for nocturnal pollinators such as bats and moths.",
+        "agricultural": "Cultivated as a high-value fruit crop; suitable for trellis-based farming in suitable climates."
+      },
+      "cultivation": {
+        "watering": "Water deeply but infrequently; allow upper soil to dry between watering. Reduce in rainy weather; waterlogging causes rot.",
+        "fertilizers": "Compost at planting; light balanced fertilizer during active growth, with potassium support if soil test indicates need.",
+        "sunlight": "Full sun to light afternoon shade; about 6–8 hours.",
+        "growth_habit_and_time_to_bearing": "Climbing cactus needing a strong post; often bears 1–2 years from mature cutting.",
+        "fruiting_season_and_pollination": "Warm-season flushes; some varieties need cross-pollination, others are self-fertile.",
+        "typical_lifespan": "Can remain productive 15–20+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Use a raised, sharply draining site and protect from prolonged monsoon saturation. Provide sturdy support against coastal winds."
+      },
+      "cautions": "Red-fleshed varieties can temporarily colour urine or stool due to betalain pigments."
+    },
+    {
+      "id": 6,
+      "common_name": "Grapes",
+      "other_names": {
+        "hindi": "Angoor"
+      },
+      "scientific_name": "Vitis vinifera",
+      "family": "Vitaceae",
+      "category": "Fruit vine",
+      "plant_type": "Woody climbing vine",
+      "native_region": "Mediterranean region and western Asia",
+      "parts_used": [
+        "fruit",
+        "seeds",
+        "skin",
+        "leaves"
+      ],
+      "key_compounds": [
+        "resveratrol",
+        "anthocyanins",
+        "flavonoids",
+        "vitamin K",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Contain polyphenols and antioxidants; grapes also provide dietary fibre and vitamins.",
+        "ecological": "Flowers support insects, while vineyard vegetation can provide habitat for beneficial organisms.",
+        "agricultural": "Used for fresh fruit, raisins, juice and wine production."
+      },
+      "cultivation": {
+        "watering": "Water regularly while establishing; deep water during active growth and fruit development, avoiding wet foliage.",
+        "fertilizers": "Annual compost; balanced fertilizer at active growth. Adjust potassium and nutrients by soil/leaf test; avoid excess nitrogen.",
+        "sunlight": "Full sun, 7–8+ hours; good airflow.",
+        "growth_habit_and_time_to_bearing": "Woody climbing vine needing trellis; often bears in 2–3 years from healthy planting material.",
+        "fruiting_season_and_pollination": "Season depends on cultivar and pruning; most common cultivated varieties are self-fruitful.",
+        "typical_lifespan": "Often 20–50+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Humidity and monsoon rains make fungal disease control and fruit quality challenging. Select varieties carefully; use an airy trellis and rain protection where feasible."
+      },
+      "cautions": "Grapes and raisins are toxic to dogs and should be kept away from them."
+    },
+    {
+      "id": 7,
+      "common_name": "Guava",
+      "other_names": {
+        "hindi": "Amrood"
+      },
+      "scientific_name": "Psidium guajava",
+      "family": "Myrtaceae",
+      "category": "Fruit tree",
+      "plant_type": "Small evergreen tree or shrub",
+      "native_region": "Central America and Mexico",
+      "parts_used": [
+        "fruit",
+        "leaves",
+        "bark"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "lycopene (pink varieties)",
+        "tannins",
+        "flavonoids",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Fruit is rich in vitamin C and dietary fibre. Guava leaves have traditional uses, with some properties studied scientifically.",
+        "ecological": "Flowers attract pollinators and fruits provide food for birds and other wildlife.",
+        "agricultural": "Grown for fresh fruit, juice, jam, jelly and processing industries."
+      },
+      "cultivation": {
+        "watering": "Young trees: 2–3 waterings weekly in dry weather; established trees: deep watering once or twice weekly during dry spells.",
+        "fertilizers": "Compost or farmyard manure 1–2 times yearly; balanced fruit-tree fertilizer in split doses guided by soil and tree age.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Small evergreen tree; grafted or air-layered plants often bear in 2–3 years.",
+        "fruiting_season_and_pollination": "One or more seasonal crops; usually self-fruitful, insects help.",
+        "typical_lifespan": "Often 20–30+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Generally suitable. Choose a sunny, airy location, maintain drainage and prune dense growth to reduce disease."
+      },
+      "cautions": "Can become invasive outside its native range in some regions."
+    },
+    {
+      "id": 8,
+      "common_name": "Jackfruit",
+      "other_names": {
+        "hindi": "Kathal"
+      },
+      "scientific_name": "Artocarpus heterophyllus",
+      "family": "Moraceae",
+      "category": "Large fruit tree",
+      "plant_type": "Large evergreen tree",
+      "native_region": "Western Ghats, India",
+      "parts_used": [
+        "unripe fruit",
+        "ripe fruit",
+        "seeds",
+        "timber",
+        "leaves"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "carotenoids",
+        "potassium",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Provides fibre, vitamin C and carotenoids as part of a nutritious diet.",
+        "ecological": "Large trees provide shade, carbon storage and food for wildlife.",
+        "agricultural": "Used for vegetable-like unripe fruit, ripe fruit, seeds, timber and food processing."
+      },
+      "cultivation": {
+        "watering": "Young trees need deep watering 2–3 times weekly in dry weather; mature trees need water during long dry spells and fruit development.",
+        "fertilizers": "Annual compost or farmyard manure; balanced fruit-tree fertilizer in split doses based on soil test and tree age.",
+        "sunlight": "Full sun; shelter young trees from strong wind.",
+        "growth_habit_and_time_to_bearing": "Large evergreen tree; grafted plants may bear in 3–5 years, seedlings often 5–8+ years.",
+        "fruiting_season_and_pollination": "Seasonal crop; male and female flower structures occur on the same tree.",
+        "typical_lifespan": "Several decades; may live 50–100 years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Well suited to the humid coastal region. Allow ample space and ensure heavy monsoon rain drains away freely."
+      },
+      "cautions": "Sticky latex can irritate skin; people with birch pollen allergy may react to jackfruit."
+    },
+    {
+      "id": 9,
+      "common_name": "Lemon",
+      "other_names": {
+        "hindi": "Nimbu"
+      },
+      "scientific_name": "Citrus limon",
+      "family": "Rutaceae",
+      "category": "Citrus fruit tree",
+      "plant_type": "Small evergreen tree",
+      "native_region": "South and Southeast Asia (north-eastern India, Myanmar, China)",
+      "parts_used": [
+        "juice",
+        "peel",
+        "essential oil",
+        "leaves"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "citric acid",
+        "limonene",
+        "flavonoids"
+      ],
+      "uses": {
+        "medicinal": "Provides vitamin C and citric acid; commonly used in food and beverages.",
+        "ecological": "Flowers provide nectar and pollen for pollinators.",
+        "agricultural": "Cultivated for juice, essential oils, culinary products and food preservation."
+      },
+      "cultivation": {
+        "watering": "Young trees: 2–3 waterings weekly while establishing; established trees: water when top soil begins to dry, keeping moisture steady during fruit growth.",
+        "fertilizers": "Compost plus citrus-specific or balanced fertilizer with micronutrients in several small applications; follow soil test and label.",
+        "sunlight": "Full sun, at least 6 hours.",
+        "growth_habit_and_time_to_bearing": "Small evergreen tree; grafted plants often bear in 2–3 years.",
+        "fruiting_season_and_pollination": "Can flower and fruit in multiple flushes; many lemons are self-fruitful.",
+        "typical_lifespan": "Often 20–50 years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Grow in a sunny, airy, well-drained site. Humidity can increase citrus disease pressure; avoid waterlogged soil."
+      },
+      "cautions": "Acidic juice can wear down tooth enamel; rinse the mouth after frequent consumption."
+    },
+    {
+      "id": 10,
+      "common_name": "Mango",
+      "other_names": {
+        "hindi": "Aam"
+      },
+      "scientific_name": "Mangifera indica",
+      "family": "Anacardiaceae",
+      "category": "Fruit tree",
+      "plant_type": "Large evergreen tree",
+      "native_region": "South Asia (India and Myanmar)",
+      "parts_used": [
+        "fruit",
+        "seed kernel",
+        "leaves",
+        "timber"
+      ],
+      "key_compounds": [
+        "beta-carotene",
+        "vitamin C",
+        "mangiferin",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Provides vitamin A precursors, vitamin C and dietary fibre.",
+        "ecological": "Mature trees provide shade, shelter and food for birds, insects and other wildlife.",
+        "agricultural": "Used for fresh fruit, pickles, juice, pulp, dried products and commercial processing."
+      },
+      "cultivation": {
+        "watering": "Young trees: deep watering 2–3 times weekly in dry weather; mature trees need less frequent water, especially avoid excessive irrigation before flowering.",
+        "fertilizers": "Annual compost; balanced mango/fruit-tree fertilizer at locally recommended stage. Avoid heavy nitrogen just before flowering.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Large evergreen tree; grafted plants commonly bear in 3–5 years, seedlings take longer.",
+        "fruiting_season_and_pollination": "Usually seasonal; rain during flowering can affect pollination and fruit set.",
+        "typical_lifespan": "Often 50–100+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Suitable for many sites; choose a locally adapted variety. Humidity and rain during flowering can increase disease and affect fruit set; maintain an open canopy."
+      },
+      "cautions": "Sap and peel contain compounds related to those in poison ivy and can cause contact dermatitis in sensitive people."
+    },
+    {
+      "id": 11,
+      "common_name": "Neem",
+      "other_names": {
+        "hindi": "Neem"
+      },
+      "scientific_name": "Azadirachta indica",
+      "family": "Meliaceae",
+      "category": "Shade and multipurpose tree",
+      "plant_type": "Fast-growing evergreen tree",
+      "native_region": "Indian subcontinent",
+      "parts_used": [
+        "leaves",
+        "seeds",
+        "seed oil",
+        "bark",
+        "twigs",
+        "flowers"
+      ],
+      "key_compounds": [
+        "azadirachtin",
+        "nimbin",
+        "nimbidin",
+        "limonoids"
+      ],
+      "uses": {
+        "medicinal": "Traditionally used in various preparations; neem compounds have been studied for antimicrobial properties.",
+        "ecological": "Provides shade, supports biodiversity and helps improve degraded landscapes.",
+        "agricultural": "Neem seed extracts and neem cake are used in certain pest-management and soil-management practices."
+      },
+      "cultivation": {
+        "watering": "Young trees: deep water once or twice weekly in dry weather; established trees need little supplemental water except during drought.",
+        "fertilizers": "Usually low-maintenance; compost at planting and light annual top-dressing if needed. Routine chemical fertilizer is usually unnecessary.",
+        "sunlight": "Full sun.",
+        "growth_habit_and_time_to_bearing": "Medium to large tree; may begin flowering and fruiting in roughly 3–5 years.",
+        "fruiting_season_and_pollination": "Seasonal flowering and fruiting; insects pollinate flowers.",
+        "typical_lifespan": "Often 100–200 years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Can grow in warm coastal conditions if the site drains well. Allow ample space away from buildings, drains and overhead wires."
+      },
+      "cautions": "Neem seed oil can be toxic if swallowed, especially for infants and children. Seek professional advice before any internal use."
+    },
+    {
+      "id": 12,
+      "common_name": "Orange",
+      "other_names": {
+        "hindi": "Santara"
+      },
+      "scientific_name": "Citrus × sinensis",
+      "family": "Rutaceae",
+      "category": "Citrus fruit tree",
+      "plant_type": "Evergreen tree (hybrid citrus)",
+      "native_region": "Southern China, north-eastern India and Myanmar (hybrid origin)",
+      "parts_used": [
+        "fruit",
+        "juice",
+        "peel",
+        "essential oil",
+        "flowers"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "hesperidin",
+        "folate",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Provides vitamin C, fibre and flavonoids.",
+        "ecological": "Orange blossoms attract bees and other pollinating insects.",
+        "agricultural": "Grown for fresh fruit, juice, peel oil and food-processing products."
+      },
+      "cultivation": {
+        "watering": "Young trees: water 2–3 times weekly while establishing; established trees: deep water when upper soil begins to dry.",
+        "fertilizers": "Compost and citrus fertilizer with micronutrients in split doses during active growth; follow soil test and label.",
+        "sunlight": "Full sun, 6–8 hours.",
+        "growth_habit_and_time_to_bearing": "Small to medium evergreen tree; grafted trees commonly bear in 3–5 years.",
+        "fruiting_season_and_pollination": "Seasonal crop flushes; many sweet orange cultivars are self-fruitful.",
+        "typical_lifespan": "Often 30–50+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Possible with a locally suitable variety and rootstock. High humidity can increase citrus disease pressure; choose a sunny, airy, well-drained site."
+      },
+      "cautions": "Acidic juice may aggravate acid reflux in some people."
+    },
+    {
+      "id": 13,
+      "common_name": "Papaya",
+      "other_names": {
+        "hindi": "Papita"
+      },
+      "scientific_name": "Carica papaya",
+      "family": "Caricaceae",
+      "category": "Fruit tree",
+      "plant_type": "Fast-growing herbaceous tree",
+      "native_region": "Central America and southern Mexico",
+      "parts_used": [
+        "fruit",
+        "latex",
+        "leaves",
+        "seeds"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "carotenoids",
+        "papain",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Fruit provides vitamin C, vitamin A precursors and dietary fibre. Papain is an enzyme used in some digestive and food-processing products.",
+        "ecological": "Flowers provide resources for pollinators; fruits can provide food for wildlife.",
+        "agricultural": "Cultivated for fruit production, papain extraction and commercial food processing."
+      },
+      "cultivation": {
+        "watering": "2–3 deep waterings weekly while young in dry weather; established plants need regular moisture but never waterlogged soil.",
+        "fertilizers": "Compost at planting; balanced fruit-tree fertilizer in small split doses during active growth. Avoid excess nitrogen after flowering starts.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Fast-growing, soft-trunked plant; often bears 8–12 months after planting in suitable conditions.",
+        "fruiting_season_and_pollination": "May fruit through much of the year in warm climates; some types need a compatible pollinator.",
+        "typical_lifespan": "Usually 3–5 productive years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Can grow well in Mangaluru; use raised, very well-drained ground, protect from coastal winds and monitor monsoon fungal disease."
+      },
+      "cautions": "Raw latex can irritate skin and may trigger allergies. Unripe papaya is generally avoided during pregnancy."
+    },
+    {
+      "id": 14,
+      "common_name": "Pineapple",
+      "other_names": {
+        "hindi": "Ananas"
+      },
+      "scientific_name": "Ananas comosus",
+      "family": "Bromeliaceae",
+      "category": "Herbaceous fruit crop",
+      "plant_type": "Herbaceous perennial",
+      "native_region": "South America (Brazil and Paraguay region)",
+      "parts_used": [
+        "fruit",
+        "stem (bromelain source)",
+        "leaf fibre"
+      ],
+      "key_compounds": [
+        "bromelain",
+        "vitamin C",
+        "manganese",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Contains vitamin C, fibre and bromelain enzymes.",
+        "ecological": "Provides ground cover in cultivated areas and its flowers support some pollinators.",
+        "agricultural": "Used for fresh fruit, canned pineapple, juice, fibre and food processing."
+      },
+      "cultivation": {
+        "watering": "Keep lightly moist while crown or sucker roots; water during dry spells but allow free drainage.",
+        "fertilizers": "Compost before planting; balanced pineapple fertilizer in small split applications during vegetative growth.",
+        "sunlight": "Full sun to light shade; best with 6+ hours.",
+        "growth_habit_and_time_to_bearing": "Low spiny-leaved rosette; usually fruits 15–24 months after planting.",
+        "fruiting_season_and_pollination": "Usually one main fruit per plant per cycle; suckers can produce ratoon crops.",
+        "typical_lifespan": "Mother plant fruits once; suckers continue the planting for several years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Well suited to warm coastal conditions in raised beds or sloping, freely draining ground. Avoid standing monsoon water."
+      },
+      "cautions": "Bromelain can irritate the mouth and may interact with some medicines such as blood thinners."
+    },
+    {
+      "id": 15,
+      "common_name": "Pomegranate",
+      "other_names": {
+        "hindi": "Anar"
+      },
+      "scientific_name": "Punica granatum",
+      "family": "Lythraceae",
+      "category": "Fruit tree or shrub",
+      "plant_type": "Deciduous shrub or small tree",
+      "native_region": "Iran to northern India",
+      "parts_used": [
+        "arils",
+        "juice",
+        "rind",
+        "flowers",
+        "bark"
+      ],
+      "key_compounds": [
+        "punicalagins",
+        "anthocyanins",
+        "ellagic acid",
+        "vitamin C"
+      ],
+      "uses": {
+        "medicinal": "Contains polyphenols, antioxidants and vitamin C.",
+        "ecological": "Flowers provide resources for pollinators, while the shrub can provide habitat for small animals.",
+        "agricultural": "Grown for fresh fruit, juice, edible arils and commercial food processing."
+      },
+      "cultivation": {
+        "watering": "Young trees: deep watering 2–3 times weekly in dry weather; established plants tolerate drought but fruit better with steady moisture.",
+        "fertilizers": "Annual compost; balanced fruit-tree fertilizer in split doses based on soil test. Avoid excess nitrogen.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Deciduous or semi-evergreen shrub/small tree; grafted plants often bear in 2–3 years.",
+        "fruiting_season_and_pollination": "Seasonal; usually self-fruitful, insects help.",
+        "typical_lifespan": "Often 20–30+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Mangaluru's humid, rainy climate is less ideal than drier regions and may increase cracking and disease. Use a sunny, airy site with excellent drainage."
+      },
+      "cautions": "May interact with certain medicines; people on prescription drugs should check with a doctor before regular use of the juice."
+    },
+    {
+      "id": 16,
+      "common_name": "Strawberry",
+      "other_names": {
+        "hindi": "Strawberry"
+      },
+      "scientific_name": "Fragaria × ananassa",
+      "family": "Rosaceae",
+      "category": "Short-lived herbaceous fruit crop",
+      "plant_type": "Herbaceous perennial (hybrid)",
+      "native_region": "Hybrid of two American species, first bred in Europe in the 18th century",
+      "parts_used": [
+        "fruit",
+        "leaves"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "anthocyanins",
+        "ellagic acid",
+        "folate",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Provides vitamin C, fibre and anthocyanin pigments.",
+        "ecological": "Flowers provide nectar and pollen for bees and other pollinators.",
+        "agricultural": "Cultivated for fresh fruit, desserts, jams, juices and processed food products."
+      },
+      "cultivation": {
+        "watering": "Keep root zone consistently moist, often daily in warm dry weather; never let roots sit in water.",
+        "fertilizers": "Compost in bed preparation; balanced low-to-moderate nitrogen feed. Too much nitrogen encourages leaves over fruit.",
+        "sunlight": "Cool-season full sun; in warm weather use morning sun and light afternoon shade.",
+        "growth_habit_and_time_to_bearing": "Low-growing perennial herb with runners; may fruit 8–12 weeks after transplanting under suitable cool conditions.",
+        "fruiting_season_and_pollination": "Best in cool season; self-fertile flowers, bees improve fruit shape.",
+        "typical_lifespan": "Plants may live 2–3 years; beds often renewed every 1–2 years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Challenging in Mangaluru's warm, humid climate. Try only in the coolest season with airflow, morning sun, afternoon shade and raised, well-drained beds or containers."
+      },
+      "cautions": "Can trigger allergic reactions in some people; conventionally grown berries should be washed well."
+    },
+    {
+      "id": 17,
+      "common_name": "Watermelon",
+      "other_names": {
+        "hindi": "Tarbooz"
+      },
+      "scientific_name": "Citrullus lanatus",
+      "family": "Cucurbitaceae",
+      "category": "Annual fruiting vine",
+      "plant_type": "Annual trailing vine",
+      "native_region": "Southern Africa",
+      "parts_used": [
+        "fruit flesh",
+        "seeds",
+        "rind"
+      ],
+      "key_compounds": [
+        "lycopene",
+        "citrulline",
+        "vitamin C",
+        "water (about 90 percent)"
+      ],
+      "uses": {
+        "medicinal": "Provides water, lycopene and vitamin C as part of a balanced diet.",
+        "ecological": "Flowers attract bees and other pollinators.",
+        "agricultural": "Cultivated as a commercial fruit crop; seeds and fruit are also used in food products."
+      },
+      "cultivation": {
+        "watering": "Keep seedlings evenly moist; water deeply at the root zone, often every 2–4 days in dry weather. Avoid waterlogging.",
+        "fertilizers": "Compost before planting; balanced fertilizer early, then a potassium-supporting fruiting feed if needed. Avoid excess nitrogen.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Sprawling annual vine; usually 70–100 days from sowing to harvest.",
+        "fruiting_season_and_pollination": "Usually one crop cycle; bees pollinate flowers.",
+        "typical_lifespan": "One growing season, about 3–5 months.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Grow in a warm, relatively dry window rather than the wet monsoon. Use raised beds and avoid prolonged leaf and fruit wetness."
+      },
+      "cautions": "Generally safe; high intake may upset digestion in some people."
+    }
+  ]
+}

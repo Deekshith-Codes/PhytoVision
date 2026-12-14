@@ -1,0 +1,47 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Node / IDE / OS
+node_modules/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Datasets & image collections
+dataset/
+dataset_clean/
+dataset_incoming/
+dataset_training_incoming/
+dataset_stage7e/
+dataset_stage8b_training_incoming/
+dataset_stage8c/
+dataset_stage8f_training_incoming/
+dataset_stage8g/
+dataset_external_stage8a/
+dataset_team_blind_stage9/
+
+# Backups, experiments, old/duplicate models & logs
+backups/
+experiments/
+/models/
+submission_app/models/phytovision_17species_final.keras
+*.bak
+*.log
+logs/
+tmp/
+temp/
