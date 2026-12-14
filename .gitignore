@@ -10,6 +10,8 @@ __pycache__/
 
 # Node / IDE / OS
 node_modules/
+dist/
+build/
 .idea/
 .vscode/
 .DS_Store
@@ -35,7 +37,10 @@ dataset_stage8g/
 dataset_external_stage8a/
 dataset_team_blind_stage9/
 
-# Backups, experiments, old/duplicate models & logs
+# Non-runtime docs, reports, scripts, backups, experiments & duplicate models
+docs/
+reports/
+scripts/
 backups/
 experiments/
 /models/

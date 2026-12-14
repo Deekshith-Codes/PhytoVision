@@ -1,17 +1,53 @@
-# PhytoVision AI — Plant Species Identification System
+# PhytoVision — AI Plant Identification System
 
-AI-based 17-species plant identification system using **MobileNetV2** (Stage 8H) and **Streamlit**.
+AI-based 17-species plant identification and botanical information application built with **Python**, **Streamlit**, and **TensorFlow/Keras (MobileNetV2 Stage 8H)**.
 
-## Quick Start (Submission App)
+## Requirements
+
+- **Python:** `3.10` – `3.13` (tested on `Python 3.13`)
+- **Dependencies:** listed in [requirements.txt](requirements.txt) (`streamlit>=1.40.0`, `tensorflow>=2.18.0`, `pillow>=10.0.0`, `numpy>=1.26.0`)
+
+## Installation & Setup
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Deekshith-Codes/PhytoVision.git
+   cd PhytoVision
+   ```
+2. Create and activate a virtual environment:
+   ```powershell
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   ```
+   *(On macOS/Linux: `source .venv/bin/activate`)*
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+## Model Setup
+
+The trained Stage 8H MobileNetV2 checkpoint (`22.14 MB`) and 17-class label file are included directly in the repository:
+- `submission_app/models/stage8h_best_model.keras`
+- `submission_app/models/class_names_17.txt`
+- `submission_app/plants.json`
+
+## Launch Application
+
+```bash
+streamlit run submission_app/app.py
+```
+Or on Windows using the virtual environment directly:
 ```powershell
 .\.venv\Scripts\streamlit.exe run submission_app\app.py
 ```
 
-## Key Directories & Documentation
-- **`submission_app/`**: Standalone submission-ready Streamlit application using **Stage 8H** (`stage8h_best_model.keras`) with automatic fallback to `phytovision_17species_final.keras` and complete 17-species botanical knowledge (`submission_app/plants.json`, including `Banana`).
-- **`docs/FINAL_PROJECT_REPORT.md`**: Complete 17-section final project report.
-- **`docs/PRESENTATION_DEMO_GUIDE.md`**: Live demonstration and presentation guide.
-- **`docs/FINAL_SUBMISSION_CHECKLIST.md`**: Submission readiness checklist and status.
-- **`experiments/stage8h/`**: Stage 8H experimental training artifacts and evaluation reports (`92.69%` internal grouped test Top-1 on `n=2,148`; `49.21%` on `189` iNaturalist and `51.76%` on `85` Wikimedia previously consulted benchmarks).
+## Runtime Structure
 
-# PhytoVision
+- `submission_app/app.py` — Streamlit entry point
+- `submission_app/model_utils.py` — Model loading, 224×224 RGB preprocessing, softmax uncertainty, and `plants.json` lookup
+- `submission_app/pages_app/` — `home.py`, `identify.py`, `plant_info.py`, `about.py`
+- `submission_app/ui/` — `styles.py`, `sidebar.py`, `components.py`
+- `submission_app/.streamlit/config.toml` — Streamlit light theme configuration
+- `submission_app/models/` — Stage 8H Keras model and `class_names_17.txt`
+- `submission_app/plants.json` — Botanical profiles for all 17 supported species
