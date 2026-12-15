@@ -189,12 +189,8 @@ def render_botanical_cards(info: dict) -> None:
     cautions = info.get("cautions", "")
 
     other_name_html = (
-        f"""
-        <div class="info-item">
-            <span class="info-label">Other Names (Hindi)</span>
-            <span class="info-value">{hindi_name}</span>
-        </div>
-        """
+        f'<div class="info-item"><span class="info-label">Other Names (Hindi)</span>'
+        f'<span class="info-value">{hindi_name}</span></div>'
         if hindi_name
         else ""
     )
@@ -223,8 +219,7 @@ def render_botanical_cards(info: dict) -> None:
                 <div class="info-item">
                     <span class="info-label">Native Region</span>
                     <span class="info-value">{info.get('native_region', 'N/A')}</span>
-                </div>
-                {other_name_html}
+                </div>{other_name_html}
             </div>
         </div>
         """,

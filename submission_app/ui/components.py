@@ -22,13 +22,9 @@ def render_hero(
         else ""
     )
     st.markdown(
-        f"""
-        <div class="pv-hero">
-            {badge_html}
-            <h1 class="pv-hero-title">{escape(title)}</h1>
-            <p class="pv-hero-subtitle">{escape(subtitle)}</p>
-        </div>
-        """,
+        f'<div class="pv-hero">{badge_html}'
+        f'<h1 class="pv-hero-title">{escape(title)}</h1>'
+        f'<p class="pv-hero-subtitle">{escape(subtitle)}</p></div>',
         unsafe_allow_html=True,
     )
 
@@ -85,13 +81,9 @@ def render_card(
     if icon:
         top_html += f'<div style="font-size:1.65rem; margin-bottom:0.4rem;">{escape(icon)}</div>'
     st.markdown(
-        f"""
-        <div class="pv-card">
-            {top_html}
-            <h3>{escape(title)}</h3>
-            <p>{escape(body)}</p>
-        </div>
-        """,
+        f'<div class="pv-card">{top_html}'
+        f'<h3>{escape(title)}</h3>'
+        f'<p>{escape(body)}</p></div>',
         unsafe_allow_html=True,
     )
 
