@@ -2,7 +2,10 @@
 PhytoVision — About Project page
 """
 
+import html
 import streamlit as st
+
+from model_utils import get_active_model_metadata
 
 
 def render_about() -> None:
@@ -89,17 +92,36 @@ def render_about() -> None:
             unsafe_allow_html=True,
         )
 
+    meta = get_active_model_metadata()
+    model_filename = html.escape(str(meta["model_filename"]))
+    model_path = html.escape(str(meta["model_path"]))
+    class_path = html.escape(str(meta["class_path"]))
+
+    if meta["is_original_root"]:
+        metrics_html = (
+            "<p><b>Test accuracy:</b> 94.59% (2,257 evaluated images; 7 .webp files excluded by loader)</p>\n"
+            "<p><b>Test loss:</b> 0.2001</p>"
+        )
+    elif meta["is_stage8h_fallback"]:
+        metrics_html = (
+            "<p><b>Evaluation status:</b> Stage 8H checkpoint loaded — "
+            "evaluation metrics not independently verified.</p>"
+        )
+    else:
+        metrics_html = (
+            "<p><b>Evaluation status:</b> Model checkpoint unavailable on disk.</p>"
+        )
+
     with col_meth_b:
         st.markdown(
-            """
+            f"""
             <div class="info-card">
                 <h3>📊 Model Configuration</h3>
-                <p><b>Model file:</b> <code>models/phytovision_17species_final.keras</code></p>
-                <p><b>Class labels:</b> <code>models/class_names_17.txt</code> (17 species)</p>
+                <p><b>Model file:</b> <code>{model_filename}</code> (<code>{model_path}</code>)</p>
+                <p><b>Class labels:</b> <code>{class_path}</code> (17 species)</p>
                 <p><b>Input shape:</b> 224 × 224 × 3 (RGB)</p>
                 <p><b>Internal normalization:</b> <code>Rescaling(1/127.5, offset=-1)</code></p>
-                <p><b>Test accuracy:</b> 94.59% (2,257 evaluated images; 7 .webp files excluded by loader)</p>
-                <p><b>Test loss:</b> 0.2001</p>
+                {metrics_html}
             </div>
             """,
             unsafe_allow_html=True,

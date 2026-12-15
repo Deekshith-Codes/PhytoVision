@@ -47,6 +47,39 @@ def resolve_class_path(root: Optional[Path] = None) -> Path:
     return primary
 
 
+def _display_rel_path(target: Path, base: Path) -> str:
+    """Return a forward-slash path relative to base when possible."""
+    try:
+        return target.resolve().relative_to(base.resolve()).as_posix()
+    except ValueError:
+        return target.as_posix()
+
+
+def get_active_model_metadata(root: Optional[Path] = None) -> dict:
+    """Return metadata describing the active model checkpoint and class-names path."""
+    base = Path(root) if root is not None else _ROOT
+    if root is not None:
+        model_target = resolve_model_path(base)
+        class_target = resolve_class_path(base)
+    else:
+        model_target = MODEL_PATH if MODEL_PATH.is_file() else resolve_model_path(_ROOT)
+        class_target = CLASS_PATH if CLASS_PATH.is_file() else resolve_class_path(_ROOT)
+
+    available = model_target.is_file()
+    model_filename = model_target.name
+    is_original_root = available and model_filename == _PRIMARY_MODEL_REL.name
+    is_stage8h_fallback = available and model_filename == _FALLBACK_MODEL_REL.name
+
+    return {
+        "available": available,
+        "model_filename": model_filename,
+        "model_path": _display_rel_path(model_target, base),
+        "class_path": _display_rel_path(class_target, base),
+        "is_original_root": is_original_root,
+        "is_stage8h_fallback": is_stage8h_fallback,
+    }
+
+
 MODEL_PATH = resolve_model_path(_ROOT)
 CLASS_PATH = resolve_class_path(_ROOT)
 PLANTS_JSON = _ROOT / "plants.json"

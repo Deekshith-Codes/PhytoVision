@@ -164,3 +164,88 @@ def test_actual_root_and_fallback_prediction_and_hashes(monkeypatch: pytest.Monk
     assert _sha256(stage8h_model_file) == STAGE8H_MODEL_SHA256
     if root_model_file.is_file():
         assert _sha256(root_model_file) == ROOT_MODEL_SHA256
+
+
+def test_get_active_model_metadata_states(tmp_path: Path) -> None:
+    """Verify metadata helper distinguishes root, Stage 8H fallback, and missing states."""
+    # Neither exists
+    missing_meta = model_utils.get_active_model_metadata(tmp_path)
+    assert missing_meta["available"] is False
+    assert missing_meta["is_original_root"] is False
+    assert missing_meta["is_stage8h_fallback"] is False
+
+    # Fallback only
+    fb_model = tmp_path / "submission_app" / "models" / "stage8h_best_model.keras"
+    fb_cls = tmp_path / "submission_app" / "models" / "class_names_17.txt"
+    fb_model.parent.mkdir(parents=True, exist_ok=True)
+    fb_model.write_bytes(b"stub-stage8h")
+    fb_cls.write_text("\n".join(EXPECTED_CLASSES_17), encoding="utf-8")
+
+    fb_meta = model_utils.get_active_model_metadata(tmp_path)
+    assert fb_meta["available"] is True
+    assert fb_meta["is_original_root"] is False
+    assert fb_meta["is_stage8h_fallback"] is True
+    assert fb_meta["model_filename"] == "stage8h_best_model.keras"
+    assert fb_meta["model_path"] == "submission_app/models/stage8h_best_model.keras"
+    assert fb_meta["class_path"] == "submission_app/models/class_names_17.txt"
+
+    # Both root and fallback exist -> root wins
+    rt_model = tmp_path / "models" / "phytovision_17species_final.keras"
+    rt_cls = tmp_path / "models" / "class_names_17.txt"
+    rt_model.parent.mkdir(parents=True, exist_ok=True)
+    rt_model.write_bytes(b"stub-root")
+    rt_cls.write_text("\n".join(EXPECTED_CLASSES_17), encoding="utf-8")
+
+    rt_meta = model_utils.get_active_model_metadata(tmp_path)
+    assert rt_meta["available"] is True
+    assert rt_meta["is_original_root"] is True
+    assert rt_meta["is_stage8h_fallback"] is False
+    assert rt_meta["model_filename"] == "phytovision_17species_final.keras"
+    assert rt_meta["model_path"] == "models/phytovision_17species_final.keras"
+    assert rt_meta["class_path"] == "models/class_names_17.txt"
+
+
+def test_about_page_displays_original_and_fallback_metrics_accurately(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Verify About Project shows 94.59%/0.2001 only for root model and hides them for Stage 8H."""
+    from streamlit.testing.v1 import AppTest
+
+    def _run_about_page() -> None:
+        from pages_app.about import render_about
+
+        render_about()
+
+    # 1. Root original checkpoint active (verified on local workspace)
+    if (ROOT_DIR / "models" / "phytovision_17species_final.keras").is_file():
+        at_root = AppTest.from_function(_run_about_page, default_timeout=20)
+        at_root.run()
+        assert not at_root.exception
+        root_html = "\n".join(m.value for m in at_root.markdown)
+        assert "phytovision_17species_final.keras" in root_html
+        assert "models/phytovision_17species_final.keras" in root_html
+        assert "94.59%" in root_html
+        assert "0.2001" in root_html
+
+    # 2. Simulate Streamlit Cloud fallback (Stage 8H active)
+    monkeypatch.setattr(
+        model_utils,
+        "MODEL_PATH",
+        ROOT_DIR / "submission_app" / "models" / "stage8h_best_model.keras",
+    )
+    monkeypatch.setattr(
+        model_utils,
+        "CLASS_PATH",
+        ROOT_DIR / "submission_app" / "models" / "class_names_17.txt",
+    )
+    at_fb = AppTest.from_function(_run_about_page, default_timeout=20)
+    at_fb.run()
+    assert not at_fb.exception
+    fb_html = "\n".join(m.value for m in at_fb.markdown)
+    assert "stage8h_best_model.keras" in fb_html
+    assert "submission_app/models/stage8h_best_model.keras" in fb_html
+    assert "submission_app/models/class_names_17.txt" in fb_html
+    assert "Stage 8H checkpoint loaded" in fb_html
+    assert "evaluation metrics not independently verified." in fb_html
+    assert "94.59%" not in fb_html
+    assert "0.2001" not in fb_html

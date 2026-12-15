@@ -40,13 +40,16 @@ AI-based 17-species plant identification and botanical information application b
 
 ## Model Files
 
-`app.py` / `model_utils.py` expects the root model weights and class names locally at:
-- `models/phytovision_17species_final.keras`
-- `models/class_names_17.txt`
+`model_utils.py` resolves the model checkpoint and 17-class label file with automatic fallback:
 
-The preserved Stage 8H submission checkpoint and baseline app are also included in:
-- `submission_app/models/stage8h_best_model.keras`
-- `submission_app/models/class_names_17.txt`
+1. **Primary (local root `models/`):** Used automatically whenever present locally:
+   - `models/phytovision_17species_final.keras`
+   - `models/class_names_17.txt`
+2. **Automatic Fallback (Streamlit Cloud / fresh clones):** Because root `/models/` is gitignored, deployments automatically fall back to the committed compatible Stage 8H checkpoint and identical 17-class labels:
+   - `submission_app/models/stage8h_best_model.keras`
+   - `submission_app/models/class_names_17.txt`
+
+Both checkpoints use identical 224×224 RGB preprocessing (`[0, 255]` input to the internal `Rescaling(1/127.5, offset=-1)` layer) and identical 17-class ordering.
 
 ## Launch Application
 
