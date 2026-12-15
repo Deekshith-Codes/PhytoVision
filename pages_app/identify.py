@@ -571,6 +571,7 @@ def render_identify() -> None:
 
     enrichment_top = get_species_enrichment(top_class)
     ref_img = resolve_species_asset(enrichment_top.get("image_path"))
+    res_col, score_col = st.columns([1.1, 1], gap="medium")
     with res_col:
         _render_result_card(plant, conf, uncertainty_level)
         if ref_img is not None or info is not None:
