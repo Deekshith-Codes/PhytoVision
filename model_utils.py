@@ -17,8 +17,38 @@ from PIL import Image
 
 # ── Paths (always relative to this file's location) ────────────────────────
 _ROOT = Path(__file__).resolve().parent
-MODEL_PATH = _ROOT / "models" / "phytovision_17species_final.keras"
-CLASS_PATH = _ROOT / "models" / "class_names_17.txt"
+_PRIMARY_MODEL_REL = Path("models") / "phytovision_17species_final.keras"
+_FALLBACK_MODEL_REL = Path("submission_app") / "models" / "stage8h_best_model.keras"
+_PRIMARY_CLASS_REL = Path("models") / "class_names_17.txt"
+_FALLBACK_CLASS_REL = Path("submission_app") / "models" / "class_names_17.txt"
+
+
+def resolve_model_path(root: Optional[Path] = None) -> Path:
+    """Resolve the trained model path, preferring root models/ and falling back to Stage 8H."""
+    base = Path(root) if root is not None else _ROOT
+    primary = base / _PRIMARY_MODEL_REL
+    if primary.is_file():
+        return primary
+    fallback = base / _FALLBACK_MODEL_REL
+    if fallback.is_file():
+        return fallback
+    return primary
+
+
+def resolve_class_path(root: Optional[Path] = None) -> Path:
+    """Resolve class_names_17.txt, preferring root models/ and falling back to submission_app/models/."""
+    base = Path(root) if root is not None else _ROOT
+    primary = base / _PRIMARY_CLASS_REL
+    if primary.is_file():
+        return primary
+    fallback = base / _FALLBACK_CLASS_REL
+    if fallback.is_file():
+        return fallback
+    return primary
+
+
+MODEL_PATH = resolve_model_path(_ROOT)
+CLASS_PATH = resolve_class_path(_ROOT)
 PLANTS_JSON = _ROOT / "plants.json"
 ENRICHMENT_JSON = _ROOT / "data" / "species_enrichment.json"
 
@@ -43,31 +73,43 @@ def format_species_name(label: str) -> str:
 @st.cache_resource(show_spinner=False)
 def load_model():
     """Load the trained 17-species MobileNetV2 model once and cache it."""
-    if not MODEL_PATH.is_file():
+    target = MODEL_PATH if MODEL_PATH.is_file() else resolve_model_path(_ROOT)
+    if not target.is_file():
+        primary = _ROOT / _PRIMARY_MODEL_REL
+        fallback = _ROOT / _FALLBACK_MODEL_REL
         raise FileNotFoundError(
-            f"Trained model not found: {MODEL_PATH}\n"
-            "Make sure 'models/phytovision_17species_final.keras' exists."
+            "Trained model not found. Checked:\n"
+            f"  1. {primary}\n"
+            f"  2. {fallback}\n"
+            "Make sure either 'models/phytovision_17species_final.keras' or "
+            "'submission_app/models/stage8h_best_model.keras' exists."
         )
     import tensorflow as tf  # deferred import keeps startup fast
 
-    model = tf.keras.models.load_model(str(MODEL_PATH))
+    model = tf.keras.models.load_model(str(target))
     return model
 
 
 @st.cache_data(show_spinner=False)
 def load_class_names() -> list[str]:
-    """Load the 17 classification labels from models/class_names_17.txt."""
-    if not CLASS_PATH.is_file():
+    """Load the 17 classification labels from the resolved class_names_17.txt."""
+    target = CLASS_PATH if CLASS_PATH.is_file() else resolve_class_path(_ROOT)
+    if not target.is_file():
+        primary = _ROOT / _PRIMARY_CLASS_REL
+        fallback = _ROOT / _FALLBACK_CLASS_REL
         raise FileNotFoundError(
-            f"Class names file not found: {CLASS_PATH}\n"
-            "Make sure 'models/class_names_17.txt' exists."
+            "Class names file not found. Checked:\n"
+            f"  1. {primary}\n"
+            f"  2. {fallback}\n"
+            "Make sure either 'models/class_names_17.txt' or "
+            "'submission_app/models/class_names_17.txt' exists."
         )
-    names = CLASS_PATH.read_text(encoding="utf-8").splitlines()
+    names = target.read_text(encoding="utf-8").splitlines()
     names = [n.strip() for n in names if n.strip()]
     if len(names) != _N_CLASSES:
         raise ValueError(
             f"Expected {_N_CLASSES} class names, got {len(names)}. "
-            "Check 'models/class_names_17.txt'."
+            f"Check '{target}'."
         )
     return names
 
