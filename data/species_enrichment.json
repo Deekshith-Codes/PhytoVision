@@ -1,0 +1,1136 @@
+{
+  "metadata": {
+    "description": "Additive species enrichment (verified species hero images, verified 4-part plant photos, fruit varieties with separate fruit photos where available, and official botanical reference links).",
+    "species_count": 17
+  },
+  "species": {
+    "Apple": {
+      "image_path": "assets/species/apple.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Royal Delicious",
+          "characteristics": "Medium-large red striped fruit, crisp sweet flesh; widely grown in temperate Himalayan orchards.",
+          "image_path": "assets/varieties/apple/variety_1.jpg",
+          "image_caption": "Apple fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Granny Smith",
+          "characteristics": "Bright green skin, firm tart flesh; suited for fresh eating and baking.",
+          "image_path": "assets/varieties/apple/variety_2.jpg",
+          "image_caption": "Apple fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Anna (Low-Chill)",
+          "characteristics": "Early-ripening red-blushed apple bred for warmer, lower-chill subtropical regions.",
+          "image_path": "assets/varieties/apple/variety_3.jpg",
+          "image_caption": "Apple fruit specimen (species-level verified reference)"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Malus domestica",
+          "url": "https://powo.science.kew.org/results?q=Malus%20domestica"
+        },
+        {
+          "label": "GBIF — Malus domestica",
+          "url": "https://www.gbif.org/species/search?q=Malus%20domestica"
+        },
+        {
+          "label": "Wikipedia — Apple",
+          "url": "https://en.wikipedia.org/wiki/Apple"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/apple/leaf.jpg",
+          "title": "Ovate Serrated Foliage",
+          "description": "Simple alternate oval leaves with finely toothed margins and slightly downy undersides.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/apple/flower.jpg",
+          "title": "Pink-White Corymb Blossoms",
+          "description": "Five-petaled spring blossoms emerging in clusters with fragrant pale-pink buds.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/apple/stem.jpg",
+          "title": "Woody Deciduous Branches",
+          "description": "Grey-brown lenticel-marked woody twigs and spreading orchard scaffold branches.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/apple/fruit.jpg",
+          "title": "Fleshy Pome Fruit",
+          "description": "Rounded red, green, or bicoloured pome surrounding a papery five-carpellate core.",
+          "source_dataset": "dataset_stage8g"
+        }
+      }
+    },
+    "Banana": {
+      "image_path": "assets/species/banana.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Cavendish (Robusta / Grand Naine)",
+          "characteristics": "Medium-large curved yellow fruit, creamy sweet pulp; primary commercial dessert cultivar.",
+          "image_path": "assets/varieties/banana/variety_1.jpg",
+          "image_caption": "Banana fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Nendran",
+          "characteristics": "Large, thick-skinned dual-purpose plantain popular across Karnataka and Kerala for chips and cooking.",
+          "image_path": "assets/varieties/banana/variety_2.jpg",
+          "image_caption": "Banana fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Yelakki (Elakki Bale)",
+          "characteristics": "Small, thin-skinned, aromatic and very sweet dessert banana prized in Karnataka.",
+          "image_path": "assets/varieties/banana/variety_3.jpg",
+          "image_caption": "Banana fruit specimen (species-level verified reference)"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Musa acuminata",
+          "url": "https://powo.science.kew.org/results?q=Musa%20acuminata"
+        },
+        {
+          "label": "GBIF — Musa acuminata",
+          "url": "https://www.gbif.org/species/search?q=Musa%20acuminata"
+        },
+        {
+          "label": "Wikipedia — Banana",
+          "url": "https://en.wikipedia.org/wiki/Banana"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/banana/leaf.jpg",
+          "title": "Broad Oblong Lamina",
+          "description": "Massive paddle-shaped green leaves with a thick central midrib and parallel venation.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/banana/flower.jpg",
+          "title": "Pendulous Inflorescence Bracts",
+          "description": "Purplish-maroon overlapping bracts sheltering rows of tubular banana florets.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/banana/stem.jpg",
+          "title": "Sheathing Pseudostem",
+          "description": "Succulent upright pseudostem formed by tightly overlapping leaf-sheath bases.",
+          "source_dataset": "team_verified_stage9"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/banana/fruit.jpg",
+          "title": "Elongated Curved Berry Hands",
+          "description": "Clustered elongated fruits arranged in hands with peelable rind and starchy-sweet pulp.",
+          "source_dataset": "team_verified_stage9"
+        }
+      }
+    },
+    "Chikku (Sapodilla)": {
+      "image_path": "assets/species/chikku.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Kalipatti",
+          "characteristics": "Oval brown fruit with smooth, sweet, less-gritty pulp; leading commercial cultivar in India.",
+          "image_path": "assets/varieties/chikku/variety_1.jpg",
+          "image_caption": "Chikku (Sapodilla) fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Cricket Ball",
+          "characteristics": "Large round fruit with granular sweet flesh; performs well in humid coastal climates.",
+          "image_path": null,
+          "image_caption": "Cultivar-specific photograph unavailable"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Manilkara zapota",
+          "url": "https://powo.science.kew.org/results?q=Manilkara%20zapota"
+        },
+        {
+          "label": "GBIF — Manilkara zapota",
+          "url": "https://www.gbif.org/species/search?q=Manilkara%20zapota"
+        },
+        {
+          "label": "Wikipedia — Manilkara zapota",
+          "url": "https://en.wikipedia.org/wiki/Manilkara_zapota"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/chikku/leaf.jpg",
+          "title": "Clustered Glossy Leaves",
+          "description": "Spirally arranged, leathery oblong-elliptic evergreen leaves with distinct midvein.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/chikku/flower.jpg",
+          "title": "Small Bell-Shaped Blossoms",
+          "description": "Creamy-white, inconspicuous solitary axillary flowers borne along young shoots.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/chikku/stem.jpg",
+          "title": "Milky-Latex Bark & Twigs",
+          "description": "Rough brown fissured bark and sturdy woody shoots containing white chicle latex.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/chikku/fruit.jpg",
+          "title": "Russet-Brown Berry",
+          "description": "Round to ovoid dull-brown rough-skinned fruit with granular sweet translucent pulp.",
+          "source_dataset": "verified_external_wikimedia"
+        }
+      }
+    },
+    "Coconut": {
+      "image_path": "assets/species/coconut.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "West Coast Tall (WCT)",
+          "characteristics": "Hardy tall palm yielding high copra and oil content; widely grown along coastal Karnataka.",
+          "image_path": "assets/varieties/coconut/variety_1.jpg",
+          "image_caption": "Coconut fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Chowghat Orange Dwarf (COD)",
+          "characteristics": "Early-bearing dwarf palm with bright orange nuts valued for sweet tender coconut water.",
+          "image_path": "assets/varieties/coconut/variety_2.jpg",
+          "image_caption": "Coconut fruit specimen (species-level verified reference)"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Cocos nucifera",
+          "url": "https://powo.science.kew.org/results?q=Cocos%20nucifera"
+        },
+        {
+          "label": "GBIF — Cocos nucifera",
+          "url": "https://www.gbif.org/species/search?q=Cocos%20nucifera"
+        },
+        {
+          "label": "Wikipedia — Coconut",
+          "url": "https://en.wikipedia.org/wiki/Coconut"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/coconut/leaf.jpg",
+          "title": "Pinnate Palm Fronds",
+          "description": "Arching feather-like fronds up to 4-6 m long bearing narrow glossy leaflets.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/coconut/flower.jpg",
+          "title": "Branched Spadix Inflorescence",
+          "description": "Creamy yellow monoecious spikelet clusters bearing small male and rounded female flowers.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/coconut/stem.jpg",
+          "title": "Ringed Solitary Palm Trunk",
+          "description": "Slender unbranched cylindrical trunk marked with horizontal leaf-scar rings.",
+          "source_dataset": "team_verified_stage9"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/coconut/fruit.jpg",
+          "title": "Fibrous Drupe (Nut)",
+          "description": "Large green or golden-brown husk enclosing a hard endocarp, coconut water, and white kernel.",
+          "source_dataset": "team_verified_stage9"
+        }
+      }
+    },
+    "Dragon Fruit": {
+      "image_path": "assets/species/dragon_fruit.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "White-Fleshed (Selenicereus undatus)",
+          "characteristics": "Bright pink skin with mildly sweet white pulp dotted with edible black seeds.",
+          "image_path": "assets/varieties/dragon_fruit/variety_1.jpg",
+          "image_caption": "Dragon Fruit fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Red-Fleshed (Selenicereus costaricensis)",
+          "characteristics": "Magenta skin and deep crimson antioxidant-rich flesh with higher sweetness.",
+          "image_path": "assets/varieties/dragon_fruit/variety_2.jpg",
+          "image_caption": "Dragon Fruit fruit specimen (species-level verified reference)"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Selenicereus undatus",
+          "url": "https://powo.science.kew.org/results?q=Selenicereus%20undatus"
+        },
+        {
+          "label": "GBIF — Selenicereus undatus",
+          "url": "https://www.gbif.org/species/search?q=Selenicereus%20undatus"
+        },
+        {
+          "label": "Wikipedia — Pitaya",
+          "url": "https://en.wikipedia.org/wiki/Pitaya"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": false,
+          "not_applicable": true,
+          "image_path": null,
+          "title": "Leafless Cactus Habit",
+          "description": "True leaves are absent or vestigial; photosynthesis occurs in green succulent stems (cladodes).",
+          "source_dataset": null
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/dragon_fruit/flower.jpg",
+          "title": "Large Nocturnal White Blossom",
+          "description": "Showy trumpet-shaped white night-blooming flower with overlapping greenish-yellow bracts.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/dragon_fruit/stem.jpg",
+          "title": "Three-Ribbed Climbing Cladodes",
+          "description": "Fleshy bright-green triangular jointed stems bearing small spine clusters and aerial roots.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/dragon_fruit/fruit.jpg",
+          "title": "Scaled Magenta Berry",
+          "description": "Oval pinkish-magenta fruit covered in green-tipped leaf-like bracts with seeded pulp.",
+          "source_dataset": "verified_external_wikimedia"
+        }
+      }
+    },
+    "Grapes": {
+      "image_path": "assets/species/grapes.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Thompson Seedless",
+          "characteristics": "Seedless pale-green elongated berries used for table eating and raisins.",
+          "image_path": null,
+          "image_caption": "Cultivar-specific photograph unavailable"
+        },
+        {
+          "name": "Bangalore Blue",
+          "characteristics": "Dark purple seeded berries with musky sweetness grown around Bengaluru for fresh use and juice.",
+          "image_path": null,
+          "image_caption": "Cultivar-specific photograph unavailable"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Vitis vinifera",
+          "url": "https://powo.science.kew.org/results?q=Vitis%20vinifera"
+        },
+        {
+          "label": "GBIF — Vitis vinifera",
+          "url": "https://www.gbif.org/species/search?q=Vitis%20vinifera"
+        },
+        {
+          "label": "Wikipedia — Vitis vinifera",
+          "url": "https://en.wikipedia.org/wiki/Vitis_vinifera"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/grapes/leaf.jpg",
+          "title": "Palmately Lobed Leaves",
+          "description": "Broad serrated leaves with 3 to 5 distinct lobes arranged along flexible shoots.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/grapes/flower.jpg",
+          "title": "Panicle Florets",
+          "description": "Dense greenish clusters of tiny flowers blooming along woody and herbaceous shoots.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/grapes/stem.jpg",
+          "title": "Woody Climbing Canes & Tendrils",
+          "description": "Fibrous twisting woody vines with peeling bark and coiled gripping tendrils.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Fruit": {
+          "available": false,
+          "not_applicable": false,
+          "image_path": null,
+          "title": "Clustered Vineyard Berries",
+          "description": "Juicy spherical to oblong berries borne in compact hanging bunches.",
+          "source_dataset": null
+        }
+      }
+    },
+    "Guava": {
+      "image_path": "assets/species/guava.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Allahabad Safeda",
+          "characteristics": "Round smooth-skinned fruit with creamy white sweet flesh and soft seeds.",
+          "image_path": "assets/varieties/guava/variety_1.jpg",
+          "image_caption": "Guava fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "L-49 (Sardar)",
+          "characteristics": "High-yielding prolific cultivar with crisp whitish-cream pulp and rich vitamin C content.",
+          "image_path": null,
+          "image_caption": "Cultivar-specific photograph unavailable"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Psidium guajava",
+          "url": "https://powo.science.kew.org/results?q=Psidium%20guajava"
+        },
+        {
+          "label": "GBIF — Psidium guajava",
+          "url": "https://www.gbif.org/species/search?q=Psidium%20guajava"
+        },
+        {
+          "label": "Wikipedia — Guava",
+          "url": "https://en.wikipedia.org/wiki/Guava"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/guava/leaf.jpg",
+          "title": "Opposite Elliptic Leaves",
+          "description": "Opposite leathery oblong leaves with sunken parallel lateral veins and aromatic oils.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/guava/flower.jpg",
+          "title": "White Multi-Stamen Blossoms",
+          "description": "Fragrant four-to-five-petaled white flowers featuring a dense tuft of pale stamens.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/guava/stem.jpg",
+          "title": "Smooth Mottled Bark & Shoots",
+          "description": "Four-angled green young twigs maturing into smooth peeling copper-grey bark.",
+          "source_dataset": "team_verified_stage9"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/guava/fruit.jpg",
+          "title": "Aromatic Many-Seeded Berry",
+          "description": "Round or pear-shaped green-to-yellow fruit containing fragrant white or pink pulp.",
+          "source_dataset": "verified_external_wikimedia"
+        }
+      }
+    },
+    "Jackfruit": {
+      "image_path": "assets/species/jackfruit.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Varikka (Firm-Fleshed)",
+          "characteristics": "Thick, crunchy, aromatic golden bulbs preferred for fresh dessert eating.",
+          "image_path": "assets/varieties/jackfruit/variety_1.jpg",
+          "image_caption": "Jackfruit fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Koozha (Soft-Fleshed)",
+          "characteristics": "Soft, juicy, fibrous sweet bulbs suited for preserves, payasam, and processed products.",
+          "image_path": "assets/varieties/jackfruit/variety_2.jpg",
+          "image_caption": "Jackfruit fruit specimen (species-level verified reference)"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Artocarpus heterophyllus",
+          "url": "https://powo.science.kew.org/results?q=Artocarpus%20heterophyllus"
+        },
+        {
+          "label": "GBIF — Artocarpus heterophyllus",
+          "url": "https://www.gbif.org/species/search?q=Artocarpus%20heterophyllus"
+        },
+        {
+          "label": "Wikipedia — Jackfruit",
+          "url": "https://en.wikipedia.org/wiki/Jackfruit"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/jackfruit/leaf.jpg",
+          "title": "Glossy Oblong Evergreen Leaves",
+          "description": "Thick dark-green leathery leaves with milky sap when petiole is broken.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/jackfruit/flower.jpg",
+          "title": "Cauliflorous Catkin Spikes",
+          "description": "Dense oblong greenish male and female flower heads emerging from trunk and main limbs.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/jackfruit/stem.jpg",
+          "title": "Stout Cauliflorous Trunk",
+          "description": "Dark fissured woody trunk and heavy branches that directly support giant fruit stalks.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/jackfruit/fruit.jpg",
+          "title": "Giant Compound Syncarp",
+          "description": "Massive oval spiky-rind multiple fruit enclosing golden aromatic edible bulbs.",
+          "source_dataset": "verified_external_wikimedia"
+        }
+      }
+    },
+    "Lemon": {
+      "image_path": "assets/species/lemon.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Eureka",
+          "characteristics": "Classic yellow oblong fruit with high juice acidity and few seeds.",
+          "image_path": null,
+          "image_caption": "Cultivar-specific photograph unavailable"
+        },
+        {
+          "name": "Baramasi / Assam Lemon",
+          "characteristics": "Seedless or nearly seedless elongated citrus suited to humid Indian regions with year-round bearing.",
+          "image_path": null,
+          "image_caption": "Cultivar-specific photograph unavailable"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Citrus × limon",
+          "url": "https://powo.science.kew.org/results?q=Citrus%20limon"
+        },
+        {
+          "label": "GBIF — Citrus × limon",
+          "url": "https://www.gbif.org/species/search?q=Citrus%20limon"
+        },
+        {
+          "label": "Wikipedia — Lemon",
+          "url": "https://en.wikipedia.org/wiki/Lemon"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/lemon/leaf.jpg",
+          "title": "Citrus Aromatic Foliage",
+          "description": "Oval glossy green leaves releasing citrus oil aroma when bruised, on lightly winged petioles.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": false,
+          "not_applicable": false,
+          "image_path": null,
+          "title": "Fragrant White Citrus Blossoms",
+          "description": "Five-petaled waxy white flowers often tinged purple in bud.",
+          "source_dataset": null
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/lemon/stem.jpg",
+          "title": "Spiny Green-Brown Twigs",
+          "description": "Angular green young shoots turning woody grey-brown, typically bearing sharp axillary thorns.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Fruit": {
+          "available": false,
+          "not_applicable": false,
+          "image_path": null,
+          "title": "Oval Yellow Hesperidium",
+          "description": "Bright yellow acidic citrus fruit with oil-glandular rind and juicy segmented pulp.",
+          "source_dataset": null
+        }
+      }
+    },
+    "Mango": {
+      "image_path": "assets/species/mango.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Alphonso (Hapus)",
+          "characteristics": "Rich saffron-colored fibreless pulp with intense aroma; prized coastal western Indian cultivar.",
+          "image_path": "assets/varieties/mango/variety_1.jpg",
+          "image_caption": "Mango fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Kesar",
+          "characteristics": "Sweet, bright orange pulp with pleasant fragrance; strong commercial and processing cultivar.",
+          "image_path": "assets/varieties/mango/variety_2.jpg",
+          "image_caption": "Mango fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Mallika",
+          "characteristics": "Hybrid of Neelum and Dasheri; large apricot-sweet fibreless fruit.",
+          "image_path": "assets/varieties/mango/variety_3.jpg",
+          "image_caption": "Mango fruit specimen (species-level verified reference)"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Mangifera indica",
+          "url": "https://powo.science.kew.org/results?q=Mangifera%20indica"
+        },
+        {
+          "label": "GBIF — Mangifera indica",
+          "url": "https://www.gbif.org/species/search?q=Mangifera%20indica"
+        },
+        {
+          "label": "Wikipedia — Mango",
+          "url": "https://en.wikipedia.org/wiki/Mango"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/mango/leaf.jpg",
+          "title": "Lanceolate Leathery Foliage",
+          "description": "Narrow pointed evergreen leaves spirally clustered; coppery-pink when young, dark green mature.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/mango/flower.jpg",
+          "title": "Terminal Panicle Inflorescence",
+          "description": "Broad branched clusters of tiny yellowish-pink fragrant flowers at shoot tips.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/mango/stem.jpg",
+          "title": "Sturdy Grey-Brown Canopy Bark",
+          "description": "Thick rough grey-brown trunk and spreading woody branches forming a dense crown.",
+          "source_dataset": "team_verified_stage9"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/mango/fruit.jpg",
+          "title": "Fleshy Single-Seed Drupe",
+          "description": "Oblong flattened drupe ripening green to yellow-orange with juicy pulp around a fibrous stone.",
+          "source_dataset": "verified_external_wikimedia"
+        }
+      }
+    },
+    "Neem": {
+      "image_path": "assets/species/neem.jpg",
+      "is_fruit_crop": false,
+      "variety_note": "Neem is a medicinal and agroforestry tree rather than a commercial table-fruit crop; its small drupes are harvested primarily for azadirachtin-rich neem oil.",
+      "fruit_varieties": [],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Azadirachta indica",
+          "url": "https://powo.science.kew.org/results?q=Azadirachta%20indica"
+        },
+        {
+          "label": "GBIF — Azadirachta indica",
+          "url": "https://www.gbif.org/species/search?q=Azadirachta%20indica"
+        },
+        {
+          "label": "Wikipedia — Azadirachta indica",
+          "url": "https://en.wikipedia.org/wiki/Azadirachta_indica"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/neem/leaf.jpg",
+          "title": "Pinnate Serrated Compound Leaves",
+          "description": "Alternating feathery compound leaves with asymmetric sickle-shaped toothed leaflets.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/neem/flower.jpg",
+          "title": "Tiny White Fragrant Panicles",
+          "description": "Drooping axillary clusters of small honey-scented five-petaled white flowers.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/neem/stem.jpg",
+          "title": "Rough Fissured Timber Bark",
+          "description": "Hard dark grey-brown fissured bark and straight spreading agroforestry branches.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/neem/fruit.jpg",
+          "title": "Smooth Ellipsoid Drupe",
+          "description": "Small olive-like yellow-green drupes containing oil-rich neem kernels (non-table fruit).",
+          "source_dataset": "verified_external_wikimedia"
+        }
+      }
+    },
+    "Orange": {
+      "image_path": "assets/species/orange.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Nagpur Mandarin",
+          "characteristics": "Loose-skinned juicy segments with balanced sweet-tart flavor; flagship Indian citrus cultivar.",
+          "image_path": "assets/varieties/orange/variety_1.jpg",
+          "image_caption": "Orange fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Coorg Mandarin",
+          "characteristics": "Aromatic easy-peel mandarin traditionally grown in Karnataka hill and coffee-shade zones.",
+          "image_path": "assets/varieties/orange/variety_2.jpg",
+          "image_caption": "Orange fruit specimen (species-level verified reference)"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Citrus × sinensis",
+          "url": "https://powo.science.kew.org/results?q=Citrus%20sinensis"
+        },
+        {
+          "label": "GBIF — Citrus × sinensis",
+          "url": "https://www.gbif.org/species/search?q=Citrus%20sinensis"
+        },
+        {
+          "label": "Wikipedia — Orange (fruit)",
+          "url": "https://en.wikipedia.org/wiki/Orange_(fruit)"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/orange/leaf.jpg",
+          "title": "Ovate Glossy Evergreen Leaves",
+          "description": "Dark green elliptic citrus leaves with slightly winged petioles and fragrant oil glands.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/orange/flower.jpg",
+          "title": "Waxy White Orange Blossoms",
+          "description": "Sweetly fragrant five-petaled white citrus flowers borne singly or in small clusters.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": false,
+          "not_applicable": false,
+          "image_path": null,
+          "title": "Woody Citrus Branches",
+          "description": "Slender green twigs maturing into grey woody orchard stems, sometimes sparsely thorned.",
+          "source_dataset": null
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/orange/fruit.jpg",
+          "title": "Bright Orange Hesperidium",
+          "description": "Rounded oil-pitted peel enclosing sweet-tart segmented citrus carpels.",
+          "source_dataset": "dataset_stage8g"
+        }
+      }
+    },
+    "Papaya": {
+      "image_path": "assets/species/papaya.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Red Lady (Taiwan 786)",
+          "characteristics": "Gynodioecious vigorous cultivar yielding sweet, firm red-orange fleshed fruits with good keeping quality.",
+          "image_path": "assets/varieties/papaya/variety_1.jpg",
+          "image_caption": "Papaya fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Coorg Honey Dew",
+          "characteristics": "Oblong sweet fruit developed in Karnataka with sparse seeds and thick juicy flesh.",
+          "image_path": "assets/varieties/papaya/variety_2.jpg",
+          "image_caption": "Papaya fruit specimen (species-level verified reference)"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Carica papaya",
+          "url": "https://powo.science.kew.org/results?q=Carica%20papaya"
+        },
+        {
+          "label": "GBIF — Carica papaya",
+          "url": "https://www.gbif.org/species/search?q=Carica%20papaya"
+        },
+        {
+          "label": "Wikipedia — Papaya",
+          "url": "https://en.wikipedia.org/wiki/Papaya"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/papaya/leaf.jpg",
+          "title": "Deeply Palmate Crown Leaves",
+          "description": "Large seven-lobed umbrella leaves held on long hollow horizontal petioles.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/papaya/flower.jpg",
+          "title": "Creamy Waxy Axillary Blossoms",
+          "description": "Five-petaled creamy-white trumpet or star-shaped flowers clustered at leaf axils.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/papaya/stem.jpg",
+          "title": "Hollow Soft-Woody Trunk",
+          "description": "Single upright herbaceous trunk marked with prominent diamond-shaped leaf scars.",
+          "source_dataset": "team_verified_stage9"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/papaya/fruit.jpg",
+          "title": "Large Melon-Like Berry",
+          "description": "Smooth green-to-amber pyriform fruit with orange flesh surrounding a central cavity of black seeds.",
+          "source_dataset": "team_verified_stage9"
+        }
+      }
+    },
+    "Pineapple": {
+      "image_path": "assets/species/pineapple.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Kew (Smooth Cayenne)",
+          "characteristics": "Large cylindrical fruit with low fibre and pale-yellow juicy flesh; ideal for fresh use and canning.",
+          "image_path": "assets/varieties/pineapple/variety_1.jpg",
+          "image_caption": "Pineapple fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Queen",
+          "characteristics": "Smaller golden-yellow fruit with crisp, fragrant, very sweet flesh.",
+          "image_path": null,
+          "image_caption": "Cultivar-specific photograph unavailable"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Ananas comosus",
+          "url": "https://powo.science.kew.org/results?q=Ananas%20comosus"
+        },
+        {
+          "label": "GBIF — Ananas comosus",
+          "url": "https://www.gbif.org/species/search?q=Ananas%20comosus"
+        },
+        {
+          "label": "Wikipedia — Pineapple",
+          "url": "https://en.wikipedia.org/wiki/Pineapple"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/pineapple/leaf.jpg",
+          "title": "Sword-Shaped Rosette Leaves",
+          "description": "Stiff channelled spiny-margined strap leaves arranged in a tight ground rosette.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/pineapple/flower.jpg",
+          "title": "Tight Conical Inflorescence",
+          "description": "Dense spiral head of purplish-blue tubular florets framed by reddish-green bracts.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": false,
+          "not_applicable": false,
+          "image_path": null,
+          "title": "Short Central Leaf-Core Stem",
+          "description": "Compact fibrous central stem hidden inside the dense basal rosette.",
+          "source_dataset": null
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/pineapple/fruit.jpg",
+          "title": "Scaled Golden Multiple Fruit",
+          "description": "Fused hexagonal berry fruitlets topped by a leafy crown enclosing sweet yellow core flesh.",
+          "source_dataset": "dataset_stage8g"
+        }
+      }
+    },
+    "Pomegranate": {
+      "image_path": "assets/species/pomegranate.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Bhagwa",
+          "characteristics": "Glossy dark-red rind with soft, sweet, deep-red arils; leading Indian export variety.",
+          "image_path": "assets/varieties/pomegranate/variety_1.jpg",
+          "image_caption": "Pomegranate fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Ganesh",
+          "characteristics": "Soft-seeded pink-red arils with sweet juice; prolific commercial cultivar.",
+          "image_path": "assets/varieties/pomegranate/variety_2.jpg",
+          "image_caption": "Pomegranate fruit specimen (species-level verified reference)"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Punica granatum",
+          "url": "https://powo.science.kew.org/results?q=Punica%20granatum"
+        },
+        {
+          "label": "GBIF — Punica granatum",
+          "url": "https://www.gbif.org/species/search?q=Punica%20granatum"
+        },
+        {
+          "label": "Wikipedia — Pomegranate",
+          "url": "https://en.wikipedia.org/wiki/Pomegranate"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/pomegranate/leaf.jpg",
+          "title": "Opposite Glossy Narrow Leaves",
+          "description": "Small lance-shaped shiny green leaves clustered along slender arching branchlets.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/pomegranate/flower.jpg",
+          "title": "Scarlet-Orange Bell Blossoms",
+          "description": "Showy crinkled scarlet petals emerging from thick tubular reddish-orange calyces.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/pomegranate/stem.jpg",
+          "title": "Multi-Stemmed Arching Shrub Bark",
+          "description": "Slender grey-brown spiny twigs and multi-trunked woody shrub stems.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/pomegranate/fruit.jpg",
+          "title": "Leathery Berry with Jewel Arils",
+          "description": "Crowned red-pink rind divided into chambers packed with ruby juicy seed arils.",
+          "source_dataset": "verified_external_wikimedia"
+        }
+      }
+    },
+    "Strawberry": {
+      "image_path": "assets/species/strawberry.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Chandler",
+          "characteristics": "Large, bright red, glossy berries with balanced flavor suited to Indian hill regions.",
+          "image_path": null,
+          "image_caption": "Cultivar-specific photograph unavailable"
+        },
+        {
+          "name": "Camarosa",
+          "characteristics": "Firm, deep-red early-bearing fruit with good transport durability.",
+          "image_path": null,
+          "image_caption": "Cultivar-specific photograph unavailable"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Fragaria × ananassa",
+          "url": "https://powo.science.kew.org/results?q=Fragaria%20ananassa"
+        },
+        {
+          "label": "GBIF — Fragaria × ananassa",
+          "url": "https://www.gbif.org/species/search?q=Fragaria%20ananassa"
+        },
+        {
+          "label": "Wikipedia — Strawberry",
+          "url": "https://en.wikipedia.org/wiki/Strawberry"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/strawberry/leaf.jpg",
+          "title": "Trifoliate Toothed Leaves",
+          "description": "Three-leaflet bright green basal leaves with coarse serrated edges on hairy petioles.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/strawberry/flower.jpg",
+          "title": "White Five-Petal Blossoms",
+          "description": "Flat white flowers with golden-yellow central stamen/receptacle rings.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Stem": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/strawberry/stem.jpg",
+          "title": "Low Crown & Creeping Runners",
+          "description": "Compact basal crown producing slender horizontal stolons (runners) near the soil.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Fruit": {
+          "available": false,
+          "not_applicable": false,
+          "image_path": null,
+          "title": "Accessory Red Berry Receptacle",
+          "description": "Swollen bright-red juicy receptacle studded across the surface with tiny golden achenes.",
+          "source_dataset": null
+        }
+      }
+    },
+    "Watermelon": {
+      "image_path": "assets/species/watermelon.jpg",
+      "is_fruit_crop": true,
+      "fruit_varieties": [
+        {
+          "name": "Sugar Baby",
+          "characteristics": "Compact dark-green round fruit with very sweet deep-red crisp flesh.",
+          "image_path": "assets/varieties/watermelon/variety_1.jpg",
+          "image_caption": "Watermelon fruit specimen (species-level verified reference)"
+        },
+        {
+          "name": "Arka Manik",
+          "characteristics": "Disease-resistant Indian cultivar with oval striped rind and sweet crimson flesh.",
+          "image_path": null,
+          "image_caption": "Cultivar-specific photograph unavailable"
+        }
+      ],
+      "reference_links": [
+        {
+          "label": "Kew POWO — Citrullus lanatus",
+          "url": "https://powo.science.kew.org/results?q=Citrullus%20lanatus"
+        },
+        {
+          "label": "GBIF — Citrullus lanatus",
+          "url": "https://www.gbif.org/species/search?q=Citrullus%20lanatus"
+        },
+        {
+          "label": "Wikipedia — Watermelon",
+          "url": "https://en.wikipedia.org/wiki/Watermelon"
+        }
+      ],
+      "plant_parts": {
+        "Leaf": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/watermelon/leaf.jpg",
+          "title": "Pinnately Lobed Vine Leaves",
+          "description": "Deeply cut rough-hairy green vine leaves branching along trailing ground runners.",
+          "source_dataset": "verified_external_wikimedia"
+        },
+        "Flower": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/watermelon/flower.jpg",
+          "title": "Yellow Solitary Vine Blossoms",
+          "description": "Five-lobed bright yellow funnel-shaped male and female flowers at leaf axils.",
+          "source_dataset": "dataset_stage8g"
+        },
+        "Stem": {
+          "available": false,
+          "not_applicable": false,
+          "image_path": null,
+          "title": "Prostrate Hairy Trailing Vines",
+          "description": "Slender angled green herbaceous stems bearing branched coiling tendrils.",
+          "source_dataset": null
+        },
+        "Fruit": {
+          "available": true,
+          "not_applicable": false,
+          "image_path": "assets/species_parts/watermelon/fruit.jpg",
+          "title": "Large Striped Pepo Fruit",
+          "description": "Thick smooth green-striped rind enclosing crisp watery crimson flesh and dark seeds.",
+          "source_dataset": "dataset_stage8g"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2260 @@
+{
+  "metadata": {
+    "title": "Botanical Knowledge: Uses and Cultivation Guide",
+    "description": "Reference data on 17 fruit and tree species, combining medicinal, ecological and agricultural uses with cultivation and maintenance guidance for Mangaluru (Mangalore). Plants are sorted alphabetically by common name.",
+    "version": "3.0",
+    "total_entries": 17,
+    "sort_order": "Alphabetical by common_name",
+    "region_context": "Mangaluru (Mangalore), coastal Karnataka, India",
+    "fields": {
+      "id": "Unique numeric identifier (follows alphabetical order)",
+      "common_name": "Common English name",
+      "other_names": "Local names (Hindi)",
+      "scientific_name": "Binomial name (x marks a hybrid)",
+      "family": "Botanical family",
+      "category": "Crop or growth category used in cultivation guidance",
+      "plant_type": "Growth form of the plant",
+      "native_region": "Region of origin",
+      "parts_used": "Plant parts with practical uses",
+      "key_compounds": "Notable nutrients and bioactive compounds",
+      "uses": "Medicinal, ecological and agricultural uses",
+      "cultivation": "Watering, fertilizing, sunlight, growth, fruiting, lifespan, pruning and local climate guidance",
+      "cautions": "Safety notes for consumption or handling",
+      "identification": "Structured botanical identification traits for leaf, flower, stem/trunk, and fruit",
+      "fruit_varieties": "Verified cultivar list (for edible fruit crops) with botanical vs culinary fruit distinction",
+      "plant_care": "Common pests, diseases, prevention/IPM practices, and cultivation issues",
+      "safety": "Known toxic parts/irritants, food-handling considerations, and medical disclaimer",
+      "references": "Authoritative Kew POWO, GBIF, Wikipedia, ICAR, and agricultural university URLs"
+    },
+    "disclaimer": "The medicinal entries describe nutritional value and traditional or studied uses. They are for general information only and are not medical advice. Consult a qualified health professional before using any plant for treatment."
+  },
+  "climate_context": {
+    "conditions": "Warm, humid coastal climate with a strong southwest monsoon and high seasonal rainfall.",
+    "general_care_adjustments": [
+      "Prioritize excellent drainage and raised planting areas; prolonged monsoon waterlogging can damage roots.",
+      "Reduce or pause irrigation when monsoon rainfall keeps the root zone moist.",
+      "High humidity and leaf wetness can increase disease pressure; space plants for airflow and remove diseased material.",
+      "Protect young plants and trellised crops from strong coastal winds.",
+      "Avoid applying fertilizer immediately before heavy rain, which can wash nutrients away."
+    ]
+  },
+  "units_and_assumptions": {
+    "watering": "Frequencies are starting points. Adjust for rainfall, temperature, plant age, soil texture, pot size and drainage.",
+    "fertilizers": "Use soil-test results and fertilizer-label directions for exact products and quantities.",
+    "sunlight": "Hours refer to approximate direct sunlight per day unless otherwise stated.",
+    "growth_and_fruiting": "Time ranges are approximate and vary by cultivar, propagation method, climate and care."
+  },
+  "plants": [
+    {
+      "id": 1,
+      "common_name": "Apple",
+      "other_names": {
+        "hindi": "Seb"
+      },
+      "scientific_name": "Malus domestica",
+      "family": "Rosaceae",
+      "category": "Fruit tree",
+      "plant_type": "Deciduous tree",
+      "native_region": "Central Asia (Tien Shan region)",
+      "parts_used": [
+        "fruit"
+      ],
+      "key_compounds": [
+        "pectin",
+        "vitamin C",
+        "quercetin",
+        "other polyphenols"
+      ],
+      "uses": {
+        "medicinal": "Contains dietary fibre, vitamin C and polyphenols that contribute to a healthy diet.",
+        "ecological": "Apple blossoms provide nectar and pollen for bees and other pollinators.",
+        "agricultural": "Grown commercially for fresh fruit, juice, cider and processed food products.",
+        "culinary": "Eaten fresh or prepared into juice, cider, applesauce, pies, dried rings, and pectin-rich jams.",
+        "traditional_uses": "Used traditionally as a gentle cooked fruit food for digestion and hydration.",
+        "scientific_evidence_note": "Dietary trials associate whole apple fibre (pectin) and polyphenols with general cardiovascular and gut-health nutrition; whole fruit is a food source, not a medical treatment."
+      },
+      "cultivation": {
+        "watering": "Water deeply 2–3 times weekly while establishing; keep moderately moist thereafter, never waterlogged.",
+        "fertilizers": "Annual compost and balanced fertilizer at active growth; base rates on soil test and label.",
+        "sunlight": "Full sun, 6–8 hours.",
+        "growth_habit_and_time_to_bearing": "Grafted trees often bear in 3–5 years; requires a cultivar with suitable chill requirements.",
+        "fruiting_season_and_pollination": "Seasonal; many cultivars need a compatible pollinating variety.",
+        "typical_lifespan": "Often 30–50+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Most standard apples are poorly suited to Mangaluru's warm, humid, low-chill climate. Growing apples is generally not recommended.",
+        "climate_requirements": "Temperate climate with distinct winter chill (typically 800–1,500 chilling hours below 7 °C for standard cultivars; lower for Anna).",
+        "soil_preferences": "Deep, fertile, well-drained loamy soil rich in organic matter; pH 5.8–6.8.",
+        "propagation_methods": "Tongue grafting or chip budding onto clonal or seedling apple rootstocks.",
+        "harvesting_and_maturity": "Harvest when background green turns cream/yellow, seeds turn brown, and fruit detaches with a gentle upward twist."
+      },
+      "cautions": "Seeds contain small amounts of amygdalin; avoid chewing large quantities of seeds.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Simple, alternately arranged oval to ovate leaves with a pointed tip.",
+          "texture_and_features": "Finely serrated (toothed) margins; matte dark green above and softly pubescent (downy) underneath."
+        },
+        "flower": {
+          "appearance_and_structure": "Five-petaled white to pale-pink blossoms emerging in terminal corymb clusters (usually 4–6 flowers per cluster).",
+          "flowering_characteristics": "Insect-pollinated spring flowers opening alongside young leaf shoots after winter chill dormancy breaks."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Spreading deciduous woody branches; grey-brown bark with visible pale lenticels on young shoots.",
+          "distinguishing_features": "Short fruiting spurs develop along two-year-old and older wood where blossom clusters form."
+        },
+        "fruit": {
+          "botanical_type": "Pome (fleshy accessory fruit formed largely from the swollen floral receptacle surrounding a five-carpel core).",
+          "appearance_and_structure": "Rounded fruit with smooth red, green, yellow, or striped skin, crisp pale flesh, and glossy brown seeds in the core.",
+          "botanical_vs_culinary_note": "Classified botanically as a pome and widely consumed as a sweet-tart culinary table fruit."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Requires winter chilling hours in temperate regions; low-chill selections perform marginally in warmer foothills.",
+        "cultivars": [
+          {
+            "name": "Royal Delicious",
+            "colour_and_size": "Medium to large, red-striped skin over creamy background.",
+            "flavour_and_texture": "Crisp, juicy, aromatic sweet flesh.",
+            "distinguishing_features": "Classic conical shape with five subtle lobes near the calyx end.",
+            "cultivation_regions": "Himachal Pradesh, Jammu & Kashmir, and Uttarakhand hill orchards.",
+            "common_uses": "Fresh dessert eating and gift fruit."
+          },
+          {
+            "name": "Granny Smith",
+            "colour_and_size": "Medium-large, uniform bright green skin with faint lenticels.",
+            "flavour_and_texture": "Firm, crisp texture with noticeably tart acidity.",
+            "distinguishing_features": "Retains green colour at maturity and holds shape well under cooking.",
+            "cultivation_regions": "Temperate orchards worldwide and cool Himalayan valleys.",
+            "common_uses": "Baking, pies, salads, and fresh crisp eating."
+          },
+          {
+            "name": "Anna",
+            "colour_and_size": "Medium size, greenish-yellow base with bright red blush.",
+            "flavour_and_texture": "Sweet-tart flavour with softer, juicy cream flesh.",
+            "distinguishing_features": "Low-chill cultivar needing fewer winter chilling hours than standard temperate apples.",
+            "cultivation_regions": "Mild subtropical / warm-winter transition zones.",
+            "common_uses": "Fresh consumption and home preserves."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Codling moth (larvae tunnel fruit)",
+          "Woolly apple aphid",
+          "San Jose scale",
+          "European red mite"
+        ],
+        "common_diseases": [
+          "Apple scab (Venturia inaequalis)",
+          "Powdery mildew",
+          "Fire blight (bacterial shoot dieback)",
+          "Collar/root rot"
+        ],
+        "prevention_and_management": "Prune dormant wood for open airflow, rake fallen scabbed leaves, select disease-tolerant rootstocks, and apply horticultural oils during dormancy when advised locally.",
+        "common_cultivation_problems": "Lack of winter chill causes delayed/erratic budbreak; calcium deficiency or irregular watering leads to bitter pit."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Seeds contain trace amygdalin (cyanogenic glycoside); occasional accidental swallowing of whole seeds is harmless, while chewing large amounts of seeds should be avoided.",
+        "food_safety_considerations": "Wash skin thoroughly before raw consumption; raw apple cider is unpasteurized unless heat-treated.",
+        "medical_caution": "Consumed safely as food; people with oral allergy syndrome related to birch pollen may experience mild mouth itching from raw apples."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Malus domestica",
+          "url": "https://powo.science.kew.org/results?q=Malus%20domestica"
+        },
+        {
+          "label": "GBIF — Malus domestica",
+          "url": "https://www.gbif.org/species/search?q=Malus%20domestica"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Apple"
+        },
+        {
+          "label": "TNAU Agritech — Temperate & Tropical Fruits",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "common_name": "Banana",
+      "other_names": {
+        "hindi": "Kela"
+      },
+      "scientific_name": "Musa acuminata",
+      "family": "Musaceae",
+      "category": "Fruit crop",
+      "plant_type": "Large herbaceous perennial (pseudostem)",
+      "native_region": "Southeast Asia and Indo-Malayan region",
+      "parts_used": [
+        "fruit",
+        "flower",
+        "leaf",
+        "pseudostem"
+      ],
+      "key_compounds": [
+        "potassium",
+        "vitamin B6",
+        "dietary fibre",
+        "vitamin C"
+      ],
+      "uses": {
+        "medicinal": "Provides dietary potassium, vitamin B6, vitamin C and soluble fibre as part of a balanced diet.",
+        "ecological": "Large flowers produce nectar visited by sunbirds, bats and insects; dense foliage provides ground shade.",
+        "agricultural": "Widely cultivated for edible fruit; leaves are also used as natural food-wrapping material.",
+        "culinary": "Ripe fruit eaten raw or in shakes/desserts; unripe fruit cooked as plantain vegetables/chips; banana flower bracts and tender pith core eaten in South Indian curries.",
+        "traditional_uses": "Ripe mashed banana traditionally used as an easily digested energy source and mild bland food.",
+        "scientific_evidence_note": "Well established as a dietary source of potassium, vitamin B6, vitamin C, and resistant starch (especially unripe plantain); not a standalone medical remedy."
+      },
+      "cultivation": {
+        "watering": "Requires regular, generous watering; keep soil evenly moist with good drainage and avoid standing water.",
+        "fertilizers": "Heavy feeder; apply organic compost and potassium-rich balanced fertilizer in split doses based on soil test.",
+        "sunlight": "Full sun, 6-8 hours.",
+        "growth_habit_and_time_to_bearing": "Fast-growing herbaceous clump propagated by suckers; typically flowers and fruits within 9-14 months.",
+        "fruiting_season_and_pollination": "Cultivated edible bananas are parthenocarpic (develop fruit without pollination) and bear year-round in warm climates.",
+        "typical_lifespan": "Individual pseudostem fruits once and dies back; the underground rhizome/clump persists for many years.",
+        "pruning_and_care": "Remove dried leaves and spent pseudostems after harvest; retain 1-2 healthy follower suckers per clump.",
+        "mangalore_climate_note": "Well suited to Mangaluru warm humid coastal climate; provide windbreaks and raised drainage during heavy monsoon.",
+        "climate_requirements": "Warm, frost-free humid tropics/subtropics (optimum 22–32 °C) with high light and shelter from severe winds.",
+        "soil_preferences": "Deep, fertile, moisture-retentive yet well-drained loamy soil rich in organic matter; pH 6.0–7.5.",
+        "propagation_methods": "Sword suckers (basal shoots with narrow leaves) or virus-indexed tissue-culture plantlets.",
+        "harvesting_and_maturity": "Harvest bunches when fruit angles round out, floral remnants dry, and fingers reach 75–85% maturity (about 11–14 weeks after shooting)."
+      },
+      "cautions": "Sap from cut pseudostems and green peels can stain clothing; ensure good drainage to prevent root rot.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Very large oblong-lanceolate blades spirally arranged atop a central petiole sheath.",
+          "texture_and_features": "Smooth, waxy surface with a stout central midrib and parallel lateral veins; blades split easily along veins in wind."
+        },
+        "flower": {
+          "appearance_and_structure": "Large hanging inflorescence (bud/heart) wrapped in deep maroon-purple leathery bracts protecting rows of pale tubular florets.",
+          "flowering_characteristics": "Female flowers appear at the base of the spike and develop into fruit hands, followed distally by neutral and persistent male flowers."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Herbaceous pseudostem — NOT true woody bark — built from tightly overlapping fleshy green-brown leaf sheaths.",
+          "distinguishing_features": "True stem grows underground as a starch-rich rhizome (corm) from which side suckers emerge."
+        },
+        "fruit": {
+          "botanical_type": "Berry (elongated, seedless parthenocarpic berry in cultivated varieties).",
+          "appearance_and_structure": "Curved finger-like fruits clustered in stacked 'hands' along the fruiting stalk; green unripe peel turns yellow or reddish with soft creamy flesh.",
+          "botanical_vs_culinary_note": "Botanically a berry even though grouped culinarily into dessert bananas (eaten raw ripe) and cooking plantains."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Well adapted to coastal Karnataka and tropical India across dessert and plantain types.",
+        "cultivars": [
+          {
+            "name": "Grand Naine / Cavendish (Robusta)",
+            "colour_and_size": "Large curved fruits, green ripening to bright uniform yellow.",
+            "flavour_and_texture": "Sweet, soft, creamy dessert pulp.",
+            "distinguishing_features": "High-yielding semi-dwarf plant commonly propagated via disease-free tissue culture.",
+            "cultivation_regions": "Pan-India commercial belts, Maharashtra, Tamil Nadu, and Karnataka.",
+            "common_uses": "Fresh table fruit, smoothies, and puree."
+          },
+          {
+            "name": "Nendran",
+            "colour_and_size": "Long, thick-peel fruits with angular ridges ripening golden-yellow.",
+            "flavour_and_texture": "Firm, mildly sweet-starchy flesh holding texture during cooking.",
+            "distinguishing_features": "Spaced fingers with a pronounced beak tip.",
+            "cultivation_regions": "Kerala, coastal Karnataka, and western Tamil Nadu.",
+            "common_uses": "Deep-fried banana chips, steamed plantain dishes, and infant cereal powder (needs verification per preparation)."
+          },
+          {
+            "name": "Yelakki (Elakki Bale / Ney Poovan)",
+            "colour_and_size": "Small, slender, thin-skinned bright yellow fruits.",
+            "flavour_and_texture": "Richly aromatic, firm, very sweet ivory flesh.",
+            "distinguishing_features": "Delicate thin peel and compact bunch geometry.",
+            "cultivation_regions": "Southern & coastal Karnataka (Bengaluru, Mysuru, Mangaluru).",
+            "common_uses": "Prized daily fresh dessert fruit and religious/festive offerings."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Banana rhizome weevil (Cosmopolites sordidus)",
+          "Banana aphid (vector of Bunchy Top virus)",
+          "Burrowing nematode"
+        ],
+        "common_diseases": [
+          "Fusarium wilt (Panama disease)",
+          "Sigatoka leaf spot (yellow/black)",
+          "Banana Bunchy Top Virus (BBTV)"
+        ],
+        "prevention_and_management": "Plant certified disease-free tissue culture plants, remove old infected leaves cleanly, maintain weed-free mats, and rogue virus-affected clumps early.",
+        "common_cultivation_problems": "Monsoon waterlogging rapidly rots roots; heavy fruit bunches can lodge (topple) in coastal wind without wooden/bamboo propping."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Clear/brown pseudostem and unripe-peel sap stains fabric permanently and can feel mildly astringent on skin.",
+        "food_safety_considerations": "Patients advised on potassium-restricted renal diets should moderate high-potassium banana intake under medical advice.",
+        "medical_caution": "People with severe latex-fruit cross-reactivity syndrome should consume cautiously."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Musa acuminata",
+          "url": "https://powo.science.kew.org/results?q=Musa%20acuminata"
+        },
+        {
+          "label": "GBIF — Musa acuminata",
+          "url": "https://www.gbif.org/species/search?q=Musa%20acuminata"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Banana"
+        },
+        {
+          "label": "ICAR-NRCB — National Research Centre for Banana",
+          "url": "https://nrcb.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Horticulture Fruits",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "common_name": "Chikku (Sapodilla)",
+      "other_names": {
+        "hindi": "Chikoo"
+      },
+      "scientific_name": "Manilkara zapota",
+      "family": "Sapotaceae",
+      "category": "Fruit tree",
+      "plant_type": "Slow-growing evergreen tree",
+      "native_region": "Southern Mexico and Central America",
+      "parts_used": [
+        "fruit",
+        "latex",
+        "bark",
+        "timber"
+      ],
+      "key_compounds": [
+        "natural sugars",
+        "dietary fibre",
+        "tannins",
+        "potassium"
+      ],
+      "uses": {
+        "medicinal": "Fruit provides dietary fibre, natural sugars and minerals.",
+        "ecological": "Flowers support insects, and the tree provides food and shelter for wildlife.",
+        "agricultural": "Cultivated for sweet fruit; historically also used as a source of natural latex called chicle.",
+        "culinary": "Eaten fresh chilled, blended into milkshakes, ice creams, or dried fruit slices.",
+        "traditional_uses": "Ripe fruit eaten as a calorie-rich energy food; bark decoctions appear in folk traditions (unverified clinically).",
+        "scientific_evidence_note": "Nutritional value as a source of natural fructose/glucose, dietary fibre, and tannins is documented; medicinal bark/seed claims lack controlled human trial validation."
+      },
+      "cultivation": {
+        "watering": "Young trees: water 2–3 times weekly in dry weather; established trees need deep watering in extended dry periods.",
+        "fertilizers": "Annual compost or farmyard manure; balanced fruit-tree fertilizer in split doses guided by soil test and age.",
+        "sunlight": "Full sun, 6–8 hours.",
+        "growth_habit_and_time_to_bearing": "Slow to moderate-growing evergreen; grafted plants often bear in 3–5 years.",
+        "fruiting_season_and_pollination": "May produce more than one crop flush; insect pollination is important.",
+        "typical_lifespan": "Several decades; may live 50+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Generally suited to the warm coast. Ensure drainage during monsoon and protect young plants from strong winds.",
+        "climate_requirements": "Warm tropical coastal and sub-tropical plains (11–34 °C); frost-sensitive when young.",
+        "soil_preferences": "Deep alluvial, sandy loam, or well-drained lateritic soils; tolerates mild coastal salinity better than many fruit trees.",
+        "propagation_methods": "Approach/inarch or veneer grafting onto Khirni (Manilkara hexandra) rootstock for uniform fruiting.",
+        "harvesting_and_maturity": "Pick mature-hard when scratching the brown scurf reveals yellowish-tan (not bright green) tissue underneath; fruits soften off-tree in 3–5 days."
+      },
+      "cautions": "Unripe fruit is high in tannins and latex, causing an astringent, mouth-drying effect.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Simple glossy oblong-elliptic leaves spirally clustered in rosette tufts near twig tips.",
+          "texture_and_features": "Stiff, leathery texture with prominent pale midrib, faint parallel lateral veins, and smooth entire margins."
+        },
+        "flower": {
+          "appearance_and_structure": "Small bell-shaped creamy-white flowers (about 1–1.5 cm wide) on brownish hairy stalks arising singly in leaf axils.",
+          "flowering_characteristics": "Inconspicuous blossoms opening over extended warm flushes, accompanied by faint sweet scent."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Broad dome-shaped evergreen canopy with deeply fissured dark grey-brown bark.",
+          "distinguishing_features": "Cut twigs and bark exude sticky milky white latex (chicle)."
+        },
+        "fruit": {
+          "botanical_type": "Berry (round to ovoid fleshy berry containing 2–10 glossy flat black seeds).",
+          "appearance_and_structure": "Dull sandy-brown scaly skin (scurf rubs off when ripe) enclosing soft amber-brown granular sweet flesh.",
+          "botanical_vs_culinary_note": "Both botanically a berry and prized as a soft sweet dessert culinary fruit."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Very productive in warm coastal climates like Mangaluru across multiple harvest seasons.",
+        "cultivars": [
+          {
+            "name": "Kalipatti",
+            "colour_and_size": "Oval, medium-sized, thin dull-brown skin.",
+            "flavour_and_texture": "Smooth, very sweet, minimally gritty mellow-flavoured pulp.",
+            "distinguishing_features": "Dark green broad leaves; fruits mostly borne singly rather than heavy clusters.",
+            "cultivation_regions": "Gujarat, Maharashtra, coastal & northern Karnataka.",
+            "common_uses": "Fresh table fruit, milkshakes, and desserts."
+          },
+          {
+            "name": "Cricket Ball",
+            "colour_and_size": "Large rounded spherical brown fruit resembling a cricket ball.",
+            "flavour_and_texture": "Sweet with slightly coarser, granular pulp texture.",
+            "distinguishing_features": "Distinct round fruit geometry; performs consistently in warm humid zones.",
+            "cultivation_regions": "Tamil Nadu, coastal Andhra Pradesh, and Karnataka.",
+            "common_uses": "Fresh market dessert eating."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Sapota leaf webber (Nephopteryx eugraphella)",
+          "Bud borer",
+          "Mealybugs and scale insects"
+        ],
+        "common_diseases": [
+          "Leaf spot (Phaeophleospora indica)",
+          "Flat limb / fasciation",
+          "Post-harvest anthracnose rot"
+        ],
+        "prevention_and_management": "Prune dense interior shoots after harvest for sunlight penetration, remove webbed larval nests promptly, and avoid wounding fruit peel during picking.",
+        "common_cultivation_problems": "Heavy fruit drop if soil dries sharply during flowering; immature picked fruit stays rubbery and astringent."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Milky white latex and high tannins in unripe fruit can irritate sensitive mouths; glossy hard black seeds have a hooked margin and should never be swallowed.",
+        "food_safety_considerations": "Wait until fruit yields slightly to thumb pressure before eating; remove seeds carefully when serving children.",
+        "medical_caution": "Consume ripe pulp as food; avoid internal use of unverified bark or seed preparations."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Manilkara zapota",
+          "url": "https://powo.science.kew.org/results?q=Manilkara%20zapota"
+        },
+        {
+          "label": "GBIF — Manilkara zapota",
+          "url": "https://www.gbif.org/species/search?q=Manilkara%20zapota"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manilkara_zapota"
+        },
+        {
+          "label": "ICAR-IIHR — Horticultural Crops",
+          "url": "https://iihr.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Sapota & Tropical Fruits",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "common_name": "Coconut",
+      "other_names": {
+        "hindi": "Nariyal"
+      },
+      "scientific_name": "Cocos nucifera",
+      "family": "Arecaceae",
+      "category": "Palm",
+      "plant_type": "Tall palm tree",
+      "native_region": "Indo-Pacific region (exact origin debated)",
+      "parts_used": [
+        "water",
+        "kernel",
+        "oil",
+        "husk",
+        "shell",
+        "leaves",
+        "trunk"
+      ],
+      "key_compounds": [
+        "potassium",
+        "medium-chain fatty acids",
+        "manganese",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Coconut water provides electrolytes; coconut products provide dietary energy.",
+        "ecological": "Provides habitat and food for certain animals and helps protect coastal landscapes.",
+        "agricultural": "Used to produce coconut oil, copra, coir fibre, coconut milk and other products.",
+        "culinary": "Tender coconut water as refreshing drink; fresh grated kernel, coconut milk/cream for curries and sweets; coconut oil for cooking; coir/shell for household utility.",
+        "traditional_uses": "Tender coconut water traditionally used for mild oral hydration in warm weather.",
+        "scientific_evidence_note": "Tender water supplies potassium, sodium, and sugars for mild hydration (though not formulated as clinical ORS for severe dehydration); coconut oil is high in saturated fatty acids (chiefly lauric acid)."
+      },
+      "cultivation": {
+        "watering": "Water young palms regularly in dry weather; mature palms need irrigation during prolonged dry spells. Ensure drainage in monsoon.",
+        "fertilizers": "Apply organic manure several times yearly and a palm/coconut fertilizer with potassium, nitrogen and magnesium as locally advised.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Tall single-trunk palm; dwarf types may bear in 5–7 years, tall types in 6–10+ years.",
+        "fruiting_season_and_pollination": "Can produce bunches throughout the year once mature.",
+        "typical_lifespan": "Often 60–80+ years; productive for several decades.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Very well suited to the warm, humid coast. Ensure drainage during heavy monsoon rain and protect young palms from strong winds.",
+        "climate_requirements": "Warm humid equatorial/coastal tropics (24–32 °C) with well-distributed rainfall or dry-season irrigation.",
+        "soil_preferences": "Deep coastal sandy loam, red loamy, or alluvial soils with good drainage; tolerates slight salt spray.",
+        "propagation_methods": "Seed nuts selected from healthy high-yielding mother palms sprouted in nursery beds for 9–12 months.",
+        "harvesting_and_maturity": "Harvest tender nuts 7–8 months after pollination for drinking water, and fully mature nuts at 11–12 months (brown drying husk) for copra and oil."
+      },
+      "cautions": "Coconut oil is high in saturated fat; use in moderation.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Massive arched pinnate fronds (4–6 m long) radiating in a terminal spiral crown.",
+          "texture_and_features": "Tough leathery long sword-shaped leaflets with a rigid yellow-green central rachis (midrib stem)."
+        },
+        "flower": {
+          "appearance_and_structure": "Cream-coloured branched spadix emerging from a boat-shaped woody spathe in frond axils.",
+          "flowering_characteristics": "Monoecious palm bearing hundreds of small pollen-rich male flowers toward spike tips and fewer rounded female button flowers near bases."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Tall, slender, unbranched fibrous trunk ringed with horizontal crescent leaf-scar bands.",
+          "distinguishing_features": "No true woody bark or lateral limbs; flexible enough to sway in coastal winds."
+        },
+        "fruit": {
+          "botanical_type": "Fibrous drupe (three-layered fruit: smooth outer exocarp, thick fibrous mesocarp husk, hard woody endocarp shell enclosing endosperm water and white kernel).",
+          "appearance_and_structure": "Large green, bronze, or bright orange-yellow three-sided oblong drupe.",
+          "botanical_vs_culinary_note": "Botanically a drupe rather than a true botanical nut, even though culinarily used for tender water and mature kernel/milk/oil."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Divided broadly into hardy Tall copra types, early-bearing Dwarf tender-water types, and high-yielding Tall×Dwarf hybrids.",
+        "cultivars": [
+          {
+            "name": "West Coast Tall (WCT)",
+            "colour_and_size": "Green to yellowish-bronze large oval nuts.",
+            "flavour_and_texture": "Thick, oil-rich firm mature kernel; refreshing tender water.",
+            "distinguishing_features": "Vigorous tall trunk, 60–80+ year productive lifespan, strong wind resilience.",
+            "cultivation_regions": "Coastal Karnataka (Mangaluru/Udupi), Kerala, Goa, and Konkan.",
+            "common_uses": "Copra, virgin/cooking coconut oil, grated culinary coconut, and coir."
+          },
+          {
+            "name": "Chowghat Orange Dwarf (COD)",
+            "colour_and_size": "Compact bright orange smooth-husked round nuts.",
+            "flavour_and_texture": "Abundant, noticeably sweet tender coconut water.",
+            "distinguishing_features": "Short trunk height allowing easy harvest and early flowering (~3.5–4 years).",
+            "cultivation_regions": "Kerala, coastal Karnataka gardens, and south India.",
+            "common_uses": "Tender coconut beverage and ornamental home-yard palm."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Rhinoceros beetle (chews emerging crown fronds)",
+          "Red palm weevil",
+          "Coconut eriophyid mite",
+          "Black-headed caterpillar"
+        ],
+        "common_diseases": [
+          "Bud rot (Phytophthora palmivora during monsoon)",
+          "Root (wilt) disease",
+          "Stem bleeding",
+          "Basal stem rot"
+        ],
+        "prevention_and_management": "Clean crown debris regularly, seal cut wounds, apply organic neem-cake soil enrichment against grubs, and maintain basin drainage during heavy rains.",
+        "common_cultivation_problems": "Boron/magnesium deficiency produces crinkled leaflets or yellowing older fronds; severe dry-season moisture stress causes premature button shedding."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "No systemic poison; falling mature coconuts from tall crowns pose significant physical impact hazard.",
+        "food_safety_considerations": "Drink fresh tender coconut immediately once opened; chill cut fresh kernel promptly to prevent rapid spoilage.",
+        "medical_caution": "Because coconut oil is ~80–90% saturated fat, dietary guidelines recommend moderate intake alongside unsaturated fats."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Cocos nucifera",
+          "url": "https://powo.science.kew.org/results?q=Cocos%20nucifera"
+        },
+        {
+          "label": "GBIF — Cocos nucifera",
+          "url": "https://www.gbif.org/species/search?q=Cocos%20nucifera"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Coconut"
+        },
+        {
+          "label": "ICAR-CPCRI — Central Plantation Crops Research Institute",
+          "url": "https://cpcri.gov.in/"
+        },
+        {
+          "label": "TNAU Agritech — Coconut & Plantation Crops",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "common_name": "Dragon Fruit",
+      "other_names": {
+        "hindi": "Kamalam",
+        "also_known_as": "Pitaya"
+      },
+      "scientific_name": "Selenicereus undatus",
+      "family": "Cactaceae",
+      "category": "Climbing cactus fruit",
+      "plant_type": "Climbing cactus",
+      "native_region": "Mexico and Central America",
+      "parts_used": [
+        "fruit",
+        "flowers"
+      ],
+      "key_compounds": [
+        "betalains",
+        "vitamin C",
+        "dietary fibre",
+        "magnesium"
+      ],
+      "uses": {
+        "medicinal": "Provides vitamin C, fibre and betalain pigments.",
+        "ecological": "Its flowers provide nectar for nocturnal pollinators such as bats and moths.",
+        "agricultural": "Cultivated as a high-value fruit crop; suitable for trellis-based farming in suitable climates.",
+        "culinary": "Scooped fresh chilled, blended into smoothies/juices, fruit salads, or natural food colouring (red flesh); tender unopened buds occasionally cooked in salads.",
+        "traditional_uses": "Valued primarily as a hydrating dietary fruit with soluble fibre and small seed oils.",
+        "scientific_evidence_note": "Red-fleshed fruits contain documented betalain antioxidant pigments and prebiotic oligosaccharides; clinical therapeutic claims remain preliminary."
+      },
+      "cultivation": {
+        "watering": "Water deeply but infrequently; allow upper soil to dry between watering. Reduce in rainy weather; waterlogging causes rot.",
+        "fertilizers": "Compost at planting; light balanced fertilizer during active growth, with potassium support if soil test indicates need.",
+        "sunlight": "Full sun to light afternoon shade; about 6–8 hours.",
+        "growth_habit_and_time_to_bearing": "Climbing cactus needing a strong post; often bears 1–2 years from mature cutting.",
+        "fruiting_season_and_pollination": "Warm-season flushes; some varieties need cross-pollination, others are self-fertile.",
+        "typical_lifespan": "Can remain productive 15–20+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Use a raised, sharply draining site and protect from prolonged monsoon saturation. Provide sturdy support against coastal winds.",
+        "climate_requirements": "Warm tropical/subtropical climate (20–32 °C) with moderate rainfall; tolerates dry heat better than soggy waterlogged conditions.",
+        "soil_preferences": "Sharply draining sandy loam rich in compost/organic matter on raised beds; pH 5.5–7.0.",
+        "propagation_methods": "Cured mature stem cuttings (25–40 cm cladode segments calloused in shade for 5–7 days before planting against concrete/wood trellis posts).",
+        "harvesting_and_maturity": "Harvest 28–35 days after flowering when skin turns evenly bright pink-red and bract tips begin drying slightly."
+      },
+      "cautions": "Red-fleshed varieties can temporarily colour urine or stool due to betalain pigments.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Not applicable — Dragon Fruit is an epiphytic climbing cactus without persistent true leaves.",
+          "texture_and_features": "Minute scales appear only briefly at seedling stage; all photosynthesis takes place inside its succulent green cladode stems."
+        },
+        "flower": {
+          "appearance_and_structure": "Large showy white trumpet-shaped flower (up to 25–30 cm long) ringed by greenish-yellow overlapping outer bracts and numerous golden stamens.",
+          "flowering_characteristics": "Nocturnal 'moonflower' — opens cleanly for one single night and closes shortly after sunrise."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Triangular, three-winged fleshy green segmented stems (cladodes) climbing up to 3–5 m via aerial anchor roots.",
+          "distinguishing_features": "Wavy rib margins punctuated with tiny clusters of 1–4 short spines (areoles)."
+        },
+        "fruit": {
+          "botanical_type": "Many-seeded fleshy berry.",
+          "appearance_and_structure": "Oval pink-magenta skin covered in fleshy triangular green-tipped bracts (scales), enclosing juicy white or crimson pulp speckled with edible black seeds.",
+          "botanical_vs_culinary_note": "Botanically a cactus berry eaten chilled fresh as a refreshing low-acid culinary fruit."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "White-fleshed (Selenicereus undatus) and red-fleshed (S. costaricensis) types differ in self-fertility and pigment density.",
+        "cultivars": [
+          {
+            "name": "White-Fleshed Pitaya (Selenicereus undatus)",
+            "colour_and_size": "Pink-red scaly skin, medium-large (300–500 g), crisp translucent-white flesh.",
+            "flavour_and_texture": "Mildly sweet, subtle kiwi-pear taste with soft tiny black seeds.",
+            "distinguishing_features": "Generally vigorous climber with pale green cladode edges.",
+            "cultivation_regions": "Maharashtra, Gujarat, Karnataka, Telangana, and tropical home gardens.",
+            "common_uses": "Fresh chilled halves, fruit salads, and smoothie bowls."
+          },
+          {
+            "name": "Red / Magenta-Fleshed Pitaya (Selenicereus costaricensis)",
+            "colour_and_size": "Deep magenta skin enclosing intense crimson-purple pulp.",
+            "flavour_and_texture": "Sweeter, richer berry-like flavour and softer flesh.",
+            "distinguishing_features": "Some selections require hand cross-pollination at night if self-incompatible.",
+            "cultivation_regions": "Dry/semi-arid & coastal Indian commercial trellis farms.",
+            "common_uses": "Fresh fruit, vibrant natural juices, and sorbets."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Aphids on tender buds",
+          "Mealybugs",
+          "Ants attracted to extrafloral nectar",
+          "Fruit flies on overripe split fruit"
+        ],
+        "common_diseases": [
+          "Stem canker (Neoscytalidium)",
+          "Soft bacterial/fungal basal rot in wet soil",
+          "Anthracnose brown spots"
+        ],
+        "prevention_and_management": "Avoid overhead watering during monsoon, build raised porous mounds, sterilize pruning shears between posts, and remove sunburned or cankered stem sections early.",
+        "common_cultivation_problems": "Intense midday summer sun bleaches stems yellow (sunscald); night flowers fail to set fruit if pollinators are scarce."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Small stem spines can prick skin during pruning/harvest; wear thick gloves when training cladodes.",
+        "food_safety_considerations": "Betalain pigments in red-fleshed types can harmlessly tint urine or stool pink/red (pseudohematuria).",
+        "medical_caution": "Generally well tolerated as a fruit food; rare allergic reactions have been reported."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Selenicereus undatus",
+          "url": "https://powo.science.kew.org/results?q=Selenicereus%20undatus"
+        },
+        {
+          "label": "GBIF — Selenicereus undatus",
+          "url": "https://www.gbif.org/species/search?q=Selenicereus%20undatus"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pitaya"
+        },
+        {
+          "label": "ICAR-IIHR — Dragon Fruit Production Guidelines",
+          "url": "https://iihr.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Horticulture Fruits",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "common_name": "Grapes",
+      "other_names": {
+        "hindi": "Angoor"
+      },
+      "scientific_name": "Vitis vinifera",
+      "family": "Vitaceae",
+      "category": "Fruit vine",
+      "plant_type": "Woody climbing vine",
+      "native_region": "Mediterranean region and western Asia",
+      "parts_used": [
+        "fruit",
+        "seeds",
+        "skin",
+        "leaves"
+      ],
+      "key_compounds": [
+        "resveratrol",
+        "anthocyanins",
+        "flavonoids",
+        "vitamin K",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Contain polyphenols and antioxidants; grapes also provide dietary fibre and vitamins.",
+        "ecological": "Flowers support insects, while vineyard vegetation can provide habitat for beneficial organisms.",
+        "agricultural": "Used for fresh fruit, raisins, juice and wine production.",
+        "culinary": "Fresh snack fruit, dried raisins/currants, unfermented grape juice, jams, grape-seed oil, and vine leaves in Mediterranean wraps.",
+        "traditional_uses": "Fresh grapes and soaked raisins traditionally used as energy-rich foods.",
+        "scientific_evidence_note": "Contains dietary antioxidants (resveratrol in dark skins, anthocyanins, vitamin K); concentrated polyphenol extract supplements should not replace prescribed care."
+      },
+      "cultivation": {
+        "watering": "Water regularly while establishing; deep water during active growth and fruit development, avoiding wet foliage.",
+        "fertilizers": "Annual compost; balanced fertilizer at active growth. Adjust potassium and nutrients by soil/leaf test; avoid excess nitrogen.",
+        "sunlight": "Full sun, 7–8+ hours; good airflow.",
+        "growth_habit_and_time_to_bearing": "Woody climbing vine needing trellis; often bears in 2–3 years from healthy planting material.",
+        "fruiting_season_and_pollination": "Season depends on cultivar and pruning; most common cultivated varieties are self-fruitful.",
+        "typical_lifespan": "Often 20–50+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Humidity and monsoon rains make fungal disease control and fruit quality challenging. Select varieties carefully; use an airy trellis and rain protection where feasible.",
+        "climate_requirements": "Warm sunny summers and dry ripening periods (15–35 °C); prolonged rain during bloom or harvest splits berries and promotes mildew.",
+        "soil_preferences": "Well-drained gravelly, sandy-loam, or light red soils; pH 6.5–7.5.",
+        "propagation_methods": "Hardwood stem cuttings or bench-grafting onto salt/nematode-tolerant Dogridge rootstock.",
+        "harvesting_and_maturity": "Harvest full clusters carefully by stem peduncle once berries reach cultivar Brix sweetness and characteristic colour (grapes do not sweeten further after harvest)."
+      },
+      "cautions": "Grapes and raisins are toxic to dogs and should be kept away from them.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Alternately arranged broad palmately 3- to 5-lobed leaves with cordate (heart-shaped) bases and coarsely toothed margins.",
+          "texture_and_features": "Thin crisp leaf blade often pale cobwebby-hairy below when young; opposite tendrils emerge across from leaves."
+        },
+        "flower": {
+          "appearance_and_structure": "Dense branching panicles of tiny green florets lacking showy petals (fused petal cap 'calyptra' drops at bloom).",
+          "flowering_characteristics": "Wind and insect aided pollination of hermaphroditic cultivar flowers."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Climbing deciduous woody vine with coiled forked tendrils and swollen nodes.",
+          "distinguishing_features": "Mature perennial trunks develop fibrous shreddy brown-grey peeling bark."
+        },
+        "fruit": {
+          "botanical_type": "Berry (true botanical berry growing in hanging clusters).",
+          "appearance_and_structure": "Spherical to elongated translucent green, amber, red, or blue-black berries with pale dusty waxy bloom on the skin.",
+          "botanical_vs_culinary_note": "True botanical berry used fresh as table fruit, dried into raisins, pressed for juice, or fermented into wine."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Best fruit quality develops in warm dry sunny ripening seasons (coastal heavy rains sharply raise fungal pressure).",
+        "cultivars": [
+          {
+            "name": "Thompson Seedless",
+            "colour_and_size": "Pale greenish-yellow elongated oval berries, seedless.",
+            "flavour_and_texture": "Crisp, high sugar-to-acid sweetness.",
+            "distinguishing_features": "Small rudimentary seed traces; responsive to bunch-thinning management.",
+            "cultivation_regions": "Nashik, Sangli, Solapur (Maharashtra), and Vijayapura (Karnataka).",
+            "common_uses": "Fresh table grapes, golden/green raisins, and fresh juice."
+          },
+          {
+            "name": "Bangalore Blue",
+            "colour_and_size": "Deep purple-black round medium berries with thick slip-skin.",
+            "flavour_and_texture": "Distinct musky foxy aroma and sweet-tart juicy pulp (seeded).",
+            "distinguishing_features": "Slip-skin pulls easily off inner pulp; comparatively tolerant of warm South Indian humidity.",
+            "cultivation_regions": "Bengaluru Rural, Chikkaballapur, and southern Karnataka.",
+            "common_uses": "Fresh juice, squashes, jams, and local dessert wines."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Grape thrips",
+          "Flea beetle",
+          "Mealybugs on bunches",
+          "Stem girdler"
+        ],
+        "common_diseases": [
+          "Downy mildew (Plasmopara viticola)",
+          "Powdery mildew (white floury coating)",
+          "Anthracnose"
+        ],
+        "prevention_and_management": "Train vines on open airy pergolas/Y-trellises, prune twice yearly in tropical Indian systems for sun/airflow, and inspect undersides of leaves during humid spells.",
+        "common_cultivation_problems": "Excess nitrogen causes dense leafy shade that promotes mildew; heavy monsoon rain cracks thin-skinned berries."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Grapes, raisins, and currants are strictly toxic to dogs (can cause acute kidney failure even in small amounts) — keep away from pets.",
+        "food_safety_considerations": "Rinse grape bunches thoroughly under running water just prior to eating; watch whole berries as a choking hazard for toddlers.",
+        "medical_caution": "High sugar density in raisins requires portion moderation for blood-glucose management."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Vitis vinifera",
+          "url": "https://powo.science.kew.org/results?q=Vitis%20vinifera"
+        },
+        {
+          "label": "GBIF — Vitis vinifera",
+          "url": "https://www.gbif.org/species/search?q=Vitis%20vinifera"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vitis_vinifera"
+        },
+        {
+          "label": "ICAR-NRCG — National Research Centre for Grapes",
+          "url": "https://www.nrcgrapes.in/"
+        },
+        {
+          "label": "TNAU Agritech — Grape Production Guide",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "common_name": "Guava",
+      "other_names": {
+        "hindi": "Amrood"
+      },
+      "scientific_name": "Psidium guajava",
+      "family": "Myrtaceae",
+      "category": "Fruit tree",
+      "plant_type": "Small evergreen tree or shrub",
+      "native_region": "Central America and Mexico",
+      "parts_used": [
+        "fruit",
+        "leaves",
+        "bark"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "lycopene (pink varieties)",
+        "tannins",
+        "flavonoids",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Fruit is rich in vitamin C and dietary fibre. Guava leaves have traditional uses, with some properties studied scientifically.",
+        "ecological": "Flowers attract pollinators and fruits provide food for birds and other wildlife.",
+        "agricultural": "Grown for fresh fruit, juice, jam, jelly and processing industries.",
+        "culinary": "Eaten fresh whole (with or without chilli-salt), blended into guava nectar/cheese, and cooked into pectin-rich jellies and jams.",
+        "traditional_uses": "Young guava leaf teas used traditionally in several cultures for mild digestive discomfort.",
+        "scientific_evidence_note": "Exceptionally high vitamin C and soluble fibre content in fruit is clinically established; leaf-extract antidiarrheal/antispasmodic properties have preliminary research support but are not medical therapy."
+      },
+      "cultivation": {
+        "watering": "Young trees: 2–3 waterings weekly in dry weather; established trees: deep watering once or twice weekly during dry spells.",
+        "fertilizers": "Compost or farmyard manure 1–2 times yearly; balanced fruit-tree fertilizer in split doses guided by soil and tree age.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Small evergreen tree; grafted or air-layered plants often bear in 2–3 years.",
+        "fruiting_season_and_pollination": "One or more seasonal crops; usually self-fruitful, insects help.",
+        "typical_lifespan": "Often 20–30+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Generally suitable. Choose a sunny, airy location, maintain drainage and prune dense growth to reduce disease.",
+        "climate_requirements": "Hardy across tropical and subtropical regions (15–38 °C); performs reliably in coastal humidity with open spacing.",
+        "soil_preferences": "Adaptable across sandy loam to light clay soils (pH 5.0–7.5) as long as water does not stagnate.",
+        "propagation_methods": "Air-layering (gootee), mound stooling, or wedge grafting onto seedling guava rootstocks.",
+        "harvesting_and_maturity": "Pick at colour-break when dark-green skin lightens to pale green-yellow and fruit emits faint musky aroma."
+      },
+      "cautions": "Can become invasive outside its native range in some regions.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Opposite pairs of oblong-elliptic leaves (7–15 cm long) along young square stems.",
+          "texture_and_features": "Leathery texture with deeply impressed parallel side veins above, softly hairy undersides, and characteristic aromatic scent when crushed."
+        },
+        "flower": {
+          "appearance_and_structure": "White solitary or paired axillary flowers (2.5–3 cm wide) with 4–5 white petals and a prominent brush-like crown of white stamens.",
+          "flowering_characteristics": "Insect-pollinated fragrant blooms appearing along new shoot growth in spring and post-monsoon flushes."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Low-branching spreading evergreen small tree or multi-stemmed shrub.",
+          "distinguishing_features": "Four-angled green young twigs transitioning into smooth, mottled copper-brown bark that flakes off in thin curled strips."
+        },
+        "fruit": {
+          "botanical_type": "Berry (many-seeded aromatic berry).",
+          "appearance_and_structure": "Round, ovoid, or pear-shaped skin ripening lime-green to pale yellow over white, cream, or pink flesh packed with small edible stony seeds.",
+          "botanical_vs_culinary_note": "Both botanically a berry and widely eaten fresh as a crunchy-to-soft aromatic culinary fruit."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Popular across Indian backyard and commercial orchards; winter-crop fruit generally has higher sweetness and fewer fruit-fly stings than monsoon fruit.",
+        "cultivars": [
+          {
+            "name": "Allahabad Safeda",
+            "colour_and_size": "Medium round smooth green-to-pale-yellow skin, creamy white flesh.",
+            "flavour_and_texture": "Sweet aromatic flavour with few soft seeds.",
+            "distinguishing_features": "Vigorous upright-spreading canopy; benchmark white-flesh Indian cultivar.",
+            "cultivation_regions": "Uttar Pradesh, Karnataka, Maharashtra, and across India.",
+            "common_uses": "Fresh table eating, guava juice, and clear pectin jelly."
+          },
+          {
+            "name": "L-49 (Sardar)",
+            "colour_and_size": "Large roundish-ovate fruit, pale yellowish-green slightly warty skin, creamy-white flesh.",
+            "flavour_and_texture": "Crisp sub-acidic sweet taste with rich vitamin C concentration.",
+            "distinguishing_features": "Prolific dwarfing-habit selection developed from Allahabad Safeda seedlings in Pune.",
+            "cultivation_regions": "Maharashtra, Karnataka, Andhra Pradesh, and Tamil Nadu.",
+            "common_uses": "Fresh fruit, commercial pulp, and nectars."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Guava fruit fly (Bactrocera spp. — worst in rainy season)",
+          "Spiraling whitefly",
+          "Bark-eating caterpillar",
+          "Mealybugs"
+        ],
+        "common_diseases": [
+          "Guava wilt (Fusarium/soil fungal complex)",
+          "Anthracnose canker spots on fruit",
+          "Stylarend rot"
+        ],
+        "prevention_and_management": "Bag developing fruits cleanly or hang methyl-eugenol fruit fly traps, regulate monsoon vs winter crop via pruning/bahar treatment, and improve root drainage against wilt.",
+        "common_cultivation_problems": "Excessively wet soils trigger irreversible tree wilt; unpruned shaded branches yield small poorly coloured fruit."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "No major known human toxin in ripe fruit or leaves; tiny hard seeds can catch between teeth or challenge sensitive digestion if eaten unchewed in bulk.",
+        "food_safety_considerations": "Wash skin well and discard fruit-fly-punctured or soft-rotted portions.",
+        "medical_caution": "Concentrated guava leaf extracts should not replace oral rehydration salts or clinical treatment in infectious diarrhea; tree can spread aggressively if unmanaged in some islands."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Psidium guajava",
+          "url": "https://powo.science.kew.org/results?q=Psidium%20guajava"
+        },
+        {
+          "label": "GBIF — Psidium guajava",
+          "url": "https://www.gbif.org/species/search?q=Psidium%20guajava"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guava"
+        },
+        {
+          "label": "ICAR-CISH — Central Institute for Subtropical Horticulture",
+          "url": "https://www.cish.org.in"
+        },
+        {
+          "label": "ICAR-IIHR — Guava Breeding & Varieties",
+          "url": "https://iihr.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Horticulture Fruits",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "common_name": "Jackfruit",
+      "other_names": {
+        "hindi": "Kathal"
+      },
+      "scientific_name": "Artocarpus heterophyllus",
+      "family": "Moraceae",
+      "category": "Large fruit tree",
+      "plant_type": "Large evergreen tree",
+      "native_region": "Western Ghats, India",
+      "parts_used": [
+        "unripe fruit",
+        "ripe fruit",
+        "seeds",
+        "timber",
+        "leaves"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "carotenoids",
+        "potassium",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Provides fibre, vitamin C and carotenoids as part of a nutritious diet.",
+        "ecological": "Large trees provide shade, carbon storage and food for wildlife.",
+        "agricultural": "Used for vegetable-like unripe fruit, ripe fruit, seeds, timber and food processing.",
+        "culinary": "Unripe young tender jackfruit cooked as plant-based savoury curry/biryani ('kathal'); ripe bulbs eaten fresh or made into chips, papad, and halwas; boiled or roasted seeds eaten like chestnuts.",
+        "traditional_uses": "Ripe bulbs and boiled seeds valued traditionally as filling rural staples; dense yellow heartwood used for furniture and musical instruments.",
+        "scientific_evidence_note": "Recognized nutritionally for carbohydrates, vitamin C, potassium, carotenoids, and seed protein/starch; folk leaf or latex medical claims lack clinical trials."
+      },
+      "cultivation": {
+        "watering": "Young trees need deep watering 2–3 times weekly in dry weather; mature trees need water during long dry spells and fruit development.",
+        "fertilizers": "Annual compost or farmyard manure; balanced fruit-tree fertilizer in split doses based on soil test and tree age.",
+        "sunlight": "Full sun; shelter young trees from strong wind.",
+        "growth_habit_and_time_to_bearing": "Large evergreen tree; grafted plants may bear in 3–5 years, seedlings often 5–8+ years.",
+        "fruiting_season_and_pollination": "Seasonal crop; male and female flower structures occur on the same tree.",
+        "typical_lifespan": "Several decades; may live 50–100 years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Well suited to the humid coastal region. Allow ample space and ensure heavy monsoon rain drains away freely.",
+        "climate_requirements": "Warm humid tropical lowlands up to 1,200 m elevation; sensitive to frost and prolonged cold.",
+        "soil_preferences": "Deep well-drained sandy-loam or red lateritic soils; roots fail quickly in standing stagnant water.",
+        "propagation_methods": "Epicotyl or softwood cleft grafting for true-to-type cultivars (Varikka), though seedlings are also widely planted.",
+        "harvesting_and_maturity": "Mature unripe fruit gives a dull hollow sound when tapped and spines flatten slightly; ripe harvest emits intense sweet aroma and skin tints yellowish."
+      },
+      "cautions": "Sticky latex can irritate skin; people with birch pollen allergy may react to jackfruit.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Alternate stiff oblong-obovate leaves (10–20 cm long), sometimes 3-lobed on young seedlings.",
+          "texture_and_features": "Dark glossy green leather-smooth blade; petiole exudes sticky white milky latex when snapped."
+        },
+        "flower": {
+          "appearance_and_structure": "Oblong greenish cauliflorous flower spikes emerging directly from thick trunks and major interior limbs.",
+          "flowering_characteristics": "Separate male spikes (smooth, shedding pollen then dropping) and stouter prickly female flower heads on the same tree."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Tall broad-crowned evergreen timber tree with thick rough grey-brown bark.",
+          "distinguishing_features": "Cauliflorous fruiting habit — short thick wood stalks grow right off the main trunk to support 5–25+ kg fruit."
+        },
+        "fruit": {
+          "botanical_type": "Compound syncarp (largest tree-borne multiple fruit formed from hundreds of fused female flowers).",
+          "appearance_and_structure": "Massive oval green-to-brownish-yellow fruit studded in hexagonal pyramidal spines enclosing fibrous core and dozens of golden-yellow fleshy bulbs around large smooth seeds.",
+          "botanical_vs_culinary_note": "Botanical multiple syncarp harvested both unripe (green savoury vegetable) and ripe (sweet fragrant tropical dessert bulbs)."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Coastal Karnataka and Kerala traditionally classify jackfruits into crisp firm Varikka and juicy soft Koozha groups.",
+        "cultivars": [
+          {
+            "name": "Varikka (Firm-Fleshed Type)",
+            "colour_and_size": "Medium-large green-amber fruit with thick firm golden-orange bulbs.",
+            "flavour_and_texture": "Crunchy, honey-sweet, low-fibre aromatic carpels.",
+            "distinguishing_features": "Bulbs separate cleanly without mushiness; retains crisp bite when ripe.",
+            "cultivation_regions": "Coastal Karnataka (Dakshina Kannada/Udupi), Kerala, and Western Ghats.",
+            "common_uses": "Fresh ripe dessert eating, vacuum-fried jackfruit chips, and ice cream."
+          },
+          {
+            "name": "Koozha (Soft-Fleshed Type)",
+            "colour_and_size": "Medium-large fruit with paler soft juicy fibrous bulbs.",
+            "flavour_and_texture": "Very sweet, meltingly soft silky-fibrous texture.",
+            "distinguishing_features": "Quick-ripening aromatic pulp ideal for mashing and cooking.",
+            "cultivation_regions": "Kerala, coastal & Malnad Karnataka.",
+            "common_uses": "Traditional jackfruit halwa (chakka varatti), payasam, papads, and preserves."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Jackfruit shoot and fruit borer (Diaphania caesalis)",
+          "Spittlebugs",
+          "Bark-eating caterpillar",
+          "Mealybugs"
+        ],
+        "common_diseases": [
+          "Rhizopus fruit rot (black moldy drop of young female heads)",
+          "Pink limb disease",
+          "Leaf spot"
+        ],
+        "prevention_and_management": "Remove rotted young fruits early to lower Rhizopus spore spread, ensure good branch spacing, and bag low-hanging trunk fruits against borers.",
+        "common_cultivation_problems": "Poor pollination leaves misshapen partial fruits; trunk splitting or root rot under standing monsoon floods."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Thick white latex gums up knives and hands intensely and can cause mild contact irritation (lightly coat hands and blade in cooking oil before cutting).",
+        "food_safety_considerations": "Raw jackfruit seeds contain anti-nutrients/trypsin inhibitors and must ALWAYS be thoroughly boiled or roasted before eating.",
+        "medical_caution": "Individuals with birch-pollen or latex allergies can experience cross-reactive allergic reactions to raw jackfruit."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Artocarpus heterophyllus",
+          "url": "https://powo.science.kew.org/results?q=Artocarpus%20heterophyllus"
+        },
+        {
+          "label": "GBIF — Artocarpus heterophyllus",
+          "url": "https://www.gbif.org/species/search?q=Artocarpus%20heterophyllus"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jackfruit"
+        },
+        {
+          "label": "ICAR-IIHR — Jackfruit Selections & Propagation",
+          "url": "https://iihr.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Horticulture Fruits",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "common_name": "Lemon",
+      "other_names": {
+        "hindi": "Nimbu"
+      },
+      "scientific_name": "Citrus limon",
+      "family": "Rutaceae",
+      "category": "Citrus fruit tree",
+      "plant_type": "Small evergreen tree",
+      "native_region": "South and Southeast Asia (north-eastern India, Myanmar, China)",
+      "parts_used": [
+        "juice",
+        "peel",
+        "essential oil",
+        "leaves"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "citric acid",
+        "limonene",
+        "flavonoids"
+      ],
+      "uses": {
+        "medicinal": "Provides vitamin C and citric acid; commonly used in food and beverages.",
+        "ecological": "Flowers provide nectar and pollen for pollinators.",
+        "agricultural": "Cultivated for juice, essential oils, culinary products and food preservation.",
+        "culinary": "Juice for beverages, marinades, salads, pickles, chutneys, and curd; aromatic grated peel zest for baking and spice blends.",
+        "traditional_uses": "Diluted warm lemon water traditionally used as a refreshing vitamin-C drink.",
+        "scientific_evidence_note": "Well established dietary source of vitamin C (ascorbic acid) and citrate (supporting iron absorption from plant foods and reducing calcium-stone risk as dietary citrate under physician guidance); not a cure-all."
+      },
+      "cultivation": {
+        "watering": "Young trees: 2–3 waterings weekly while establishing; established trees: water when top soil begins to dry, keeping moisture steady during fruit growth.",
+        "fertilizers": "Compost plus citrus-specific or balanced fertilizer with micronutrients in several small applications; follow soil test and label.",
+        "sunlight": "Full sun, at least 6 hours.",
+        "growth_habit_and_time_to_bearing": "Small evergreen tree; grafted plants often bear in 2–3 years.",
+        "fruiting_season_and_pollination": "Can flower and fruit in multiple flushes; many lemons are self-fruitful.",
+        "typical_lifespan": "Often 20–50 years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Grow in a sunny, airy, well-drained site. Humidity can increase citrus disease pressure; avoid waterlogged soil.",
+        "climate_requirements": "Sunny tropical-to-mild-subtropical climate (15–35 °C); prefers distinct airflow to suppress citrus leaf canker in wet monsoons.",
+        "soil_preferences": "Deep well-drained loamy or sandy loam soils (pH 5.5–7.0); intolerance to heavy poorly drained clay.",
+        "propagation_methods": "Air-layering, semi-hardwood cuttings, or T-budding onto hardy rootstocks such as Rangpur lime or Rough lemon.",
+        "harvesting_and_maturity": "Pick when smooth skin turns greenish-yellow to bright yellow and feels slightly yielding with high juice yield; clip rather than yank stems."
+      },
+      "cautions": "Acidic juice can wear down tooth enamel; rinse the mouth after frequent consumption.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Alternate oval-elliptic citrus leaves with slightly serrated margins and very narrow/wingless petioles (unlike broad-winged pomelo/bitter orange petioles).",
+          "texture_and_features": "Glossy bright-to-dark green upper surface studded with translucent essential-oil glands releasing crisp lemon scent when crushed."
+        },
+        "flower": {
+          "appearance_and_structure": "Five-petaled waxy white blossoms tinged reddish-purple on outer petal backs and unopened buds.",
+          "flowering_characteristics": "Fragrant flowers borne singly or in short clusters, often overlapping with developing fruit in warm climates."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Small spreading evergreen tree with angular green young shoots maturing into smooth grey-brown woody limbs.",
+          "distinguishing_features": "Stout sharp axillary thorns commonly present along fruiting shoots and upright water sprouts."
+        },
+        "fruit": {
+          "botanical_type": "Hesperidium (specialized citrus berry with leathery oil-glandular rind separating cleanly from juice-vesicle segments).",
+          "appearance_and_structure": "Oblong-oval fruit with a noticeable terminal nipple/umbo, ripening green to bright lemon-yellow.",
+          "botanical_vs_culinary_note": "Botanical citrus hesperidium valued primarily for culinary acidulant juice, zest, and essential oil rather than sweet table eating."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "In India, true Eureka/Assam lemons (*Citrus limon*) are grown alongside closely related Acid Lime (*Citrus aurantifolia* 'Kagzi Nimbu') for sour culinary juice.",
+        "cultivars": [
+          {
+            "name": "Eureka",
+            "colour_and_size": "Medium oblong bright-yellow fruit with prominent nipple and medium rind.",
+            "flavour_and_texture": "High clear citric acidity, strong clean citrus aroma, relatively few seeds.",
+            "distinguishing_features": "Nearly thornless open-growing branches flowering across multiple flushes.",
+            "cultivation_regions": "Subtropical plains, hill foothills, and dry-season citrus orchards.",
+            "common_uses": "Fresh culinary juice, lemonade, zest, baking, and pickles."
+          },
+          {
+            "name": "Baramasi / Assam Lemon",
+            "colour_and_size": "Elongated larger oblong green-to-yellow fruit.",
+            "flavour_and_texture": "Fragrant, juicy, tart, nearly seedless pulp.",
+            "distinguishing_features": "Everbearing ('Baramasi' = 12 months) tendency suited to humid Indian regions.",
+            "cultivation_regions": "Northeast India (Assam), West Bengal, and humid home gardens.",
+            "common_uses": "Daily culinary juice, pickles, and aromatic zest."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Citrus leaf miner (silvery serpentine mines on new flush)",
+          "Citrus butterfly caterpillars",
+          "Asian citrus psyllid (vector of HLB greening)",
+          "Aphids & scale"
+        ],
+        "common_diseases": [
+          "Citrus canker (raised corky scabs on leaves/fruit)",
+          "Gummosis / Phytophthora foot rot",
+          "Citrus greening (HLB)"
+        ],
+        "prevention_and_management": "Keep trunk graft union well above soil/water splash, sanitize pruning tools, manage flush leaf miners early, and select disease-free certified nursery stock.",
+        "common_cultivation_problems": "Interveinal yellowing of young leaves indicates zinc/iron micronutrient deficiency common in alkaline soils; excess rain induces corky canker."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Sharp axillary thorns can cause puncture wounds; essential oil from peel can cause mild phototoxic skin reaction under intense UV sun.",
+        "food_safety_considerations": "High citric acid erodes tooth enamel if sipped undiluted frequently; rinse mouth with plain water afterwards.",
+        "medical_caution": "May worsen gastroesophageal acid reflux (GERD) or mouth ulcers in sensitive individuals."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Citrus limon",
+          "url": "https://powo.science.kew.org/results?q=Citrus%20limon"
+        },
+        {
+          "label": "GBIF — Citrus limon",
+          "url": "https://www.gbif.org/species/search?q=Citrus%20limon"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lemon"
+        },
+        {
+          "label": "TNAU Agritech — Citrus & Acid Lime Guide",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "common_name": "Mango",
+      "other_names": {
+        "hindi": "Aam"
+      },
+      "scientific_name": "Mangifera indica",
+      "family": "Anacardiaceae",
+      "category": "Fruit tree",
+      "plant_type": "Large evergreen tree",
+      "native_region": "South Asia (India and Myanmar)",
+      "parts_used": [
+        "fruit",
+        "seed kernel",
+        "leaves",
+        "timber"
+      ],
+      "key_compounds": [
+        "beta-carotene",
+        "vitamin C",
+        "mangiferin",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Provides vitamin A precursors, vitamin C and dietary fibre.",
+        "ecological": "Mature trees provide shade, shelter and food for birds, insects and other wildlife.",
+        "agricultural": "Used for fresh fruit, pickles, juice, pulp, dried products and commercial processing.",
+        "culinary": "Ripe pulp eaten fresh, in mango lassi/smoothies, desserts, and jams; raw green fruit pickled (avakai), dried into sour amchoor powder, or brewed into summer panna.",
+        "traditional_uses": "Mango leaves used culturally at doorways; ripe fruit eaten for quick energy and vitamin A/C nutrition.",
+        "scientific_evidence_note": "Well documented dietary source of beta-carotene (vitamin A precursor), vitamin C, and mangiferin polyphenol; high-dose herbal mangiferin claims are not clinical medical treatments."
+      },
+      "cultivation": {
+        "watering": "Young trees: deep watering 2–3 times weekly in dry weather; mature trees need less frequent water, especially avoid excessive irrigation before flowering.",
+        "fertilizers": "Annual compost; balanced mango/fruit-tree fertilizer at locally recommended stage. Avoid heavy nitrogen just before flowering.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Large evergreen tree; grafted plants commonly bear in 3–5 years, seedlings take longer.",
+        "fruiting_season_and_pollination": "Usually seasonal; rain during flowering can affect pollination and fruit set.",
+        "typical_lifespan": "Often 50–100+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Suitable for many sites; choose a locally adapted variety. Humidity and rain during flowering can increase disease and affect fruit set; maintain an open canopy.",
+        "climate_requirements": "Warm frost-free tropics/subtropics with a relatively dry pre-flowering period (24–30 °C) to induce bloom and fruit set.",
+        "soil_preferences": "Deep well-drained alluvial or lateritic loam; pH 5.5–7.5; avoid poorly drained clay.",
+        "propagation_methods": "Veneer grafting, softwood cleft grafting, or stone grafting onto polyembryonic coastal rootstocks.",
+        "harvesting_and_maturity": "Harvest when fruit shoulders rise above the stem cavity, skin shifts dull-green to lighter olive/yellowish blush, and fruit sinks in plain water (leaves stem stub of ~1–2 cm to reduce sap burn)."
+      },
+      "cautions": "Sap and peel contain compounds related to those in poison ivy and can cause contact dermatitis in sensitive people.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Simple narrow lanceolate-oblong evergreen leaves (15–30 cm) spirally crowded in terminal rosettes.",
+          "texture_and_features": "Firm glossy leathery blade; new leaf flushes emerge limp and coppery-red/pink before turning dark green with subtle turpentine scent when crushed."
+        },
+        "flower": {
+          "appearance_and_structure": "Large branched pyramidal terminal panicles bearing thousands of tiny yellowish-pink 5-petaled flowers.",
+          "flowering_characteristics": "Panicles hold mixed male and hermaphroditic flowers pollinated mainly by flies and bees; high humidity during bloom harms pollen."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Tall spreading dome-crowned evergreen tree with stout furrowed dark grey-brown trunk and thick canopy limbs.",
+          "distinguishing_features": "Broken twigs/fruit pedicels exude clear/milky resinous sap."
+        },
+        "fruit": {
+          "botanical_type": "Drupe (fleshy single-stone fruit with resinous skin, juicy mesocarp pulp, and flat fibrous stony pit).",
+          "appearance_and_structure": "Kidney, oval, or oblong fruit ripening green to saffron-yellow or blushed red.",
+          "botanical_vs_culinary_note": "True botanical drupe consumed both green unripe (sour pickles/chutneys) and ripe (sweet aromatic dessert fruit)."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Over 1,000 Indian cultivars exist; humid coastal sites do best with cultivars adapted to coastal moisture like Alphonso or Mallika rather than arid northern types.",
+        "cultivars": [
+          {
+            "name": "Alphonso (Hapus)",
+            "colour_and_size": "Medium ovate fruit (220–300 g), golden-yellow skin often with red cheek blush.",
+            "flavour_and_texture": "Intensely aromatic, rich saffron-orange fibreless smooth pulp.",
+            "distinguishing_features": "Recognized geographic specialty along India's western coast; susceptible to spongy tissue if exposed to intense heat.",
+            "cultivation_regions": "Ratnagiri/Sindhudurg (Konkan Maharashtra), Goa, and coastal Karnataka.",
+            "common_uses": "Fresh dessert fruit, mango pulp, amras, and premium ice cream."
+          },
+          {
+            "name": "Kesar",
+            "colour_and_size": "Medium-oblong fruit, dull green turning golden saffron yellow.",
+            "flavour_and_texture": "Bright orange sweet juicy pulp with pleasant fragrance and fine texture.",
+            "distinguishing_features": "Regular heavy bearer with good shelf life for transport.",
+            "cultivation_regions": "Saurashtra (Gir, Gujarat) and Deccan plains.",
+            "common_uses": "Fresh dessert eating, commercial pulp, and milkshakes."
+          },
+          {
+            "name": "Mallika",
+            "colour_and_size": "Large elongated flattened oval fruit (300–450 g), apricot-yellow skin.",
+            "flavour_and_texture": "Completely fibreless, honey-apricot sweet firm orange pulp with thin stone.",
+            "distinguishing_features": "Hybrid of Neelum × Dasheri developed at ICAR-IARI; high pulp-to-stone ratio.",
+            "cultivation_regions": "Karnataka, Andhra Pradesh, Tamil Nadu, and central India.",
+            "common_uses": "Fresh sliced fruit, desserts, and preserves."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Mango hopper (sucks blossom sap causing flower drop)",
+          "Mango nut/stone weevil",
+          "Fruit fly",
+          "Stem borer"
+        ],
+        "common_diseases": [
+          "Powdery mildew (white coating on panicles)",
+          "Anthracnose (black tear-stain spots in wet climates)",
+          "Mango malformation"
+        ],
+        "prevention_and_management": "Lightly prune crowded canopy centres after harvest, keep orchard clean of fallen dropped fruits to cut fruit fly cycles, and avoid excessive nitrogen/watering before bloom.",
+        "common_cultivation_problems": "Alternate/irregular bearing (heavy year followed by light year); unseasonal monsoon showers during flowering wash away pollen and fuel powdery mildew."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Mango sap, stem latex, and fruit peel contain urushiol-related alkylresorcinols (same botanical family Anacardiaceae as poison ivy/cashew) that can burn skin ('sap burn') or trigger lip/face contact dermatitis.",
+        "food_safety_considerations": "Wash harvested fruits gently in water to remove sap; peel carefully before giving to allergy-prone individuals.",
+        "medical_caution": "Those allergic to cashew or poison ivy may cross-react to mango skin."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Mangifera indica",
+          "url": "https://powo.science.kew.org/results?q=Mangifera%20indica"
+        },
+        {
+          "label": "GBIF — Mangifera indica",
+          "url": "https://www.gbif.org/species/search?q=Mangifera%20indica"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mango"
+        },
+        {
+          "label": "ICAR-CISH — Central Institute for Subtropical Horticulture",
+          "url": "https://www.cish.org.in"
+        },
+        {
+          "label": "ICAR-IIHR — Mango Varieties & Crop Management",
+          "url": "https://iihr.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Mango Production Guide",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "common_name": "Neem",
+      "other_names": {
+        "hindi": "Neem"
+      },
+      "scientific_name": "Azadirachta indica",
+      "family": "Meliaceae",
+      "category": "Shade and multipurpose tree",
+      "plant_type": "Fast-growing evergreen tree",
+      "native_region": "Indian subcontinent",
+      "parts_used": [
+        "leaves",
+        "seeds",
+        "seed oil",
+        "bark",
+        "twigs",
+        "flowers"
+      ],
+      "key_compounds": [
+        "azadirachtin",
+        "nimbin",
+        "nimbidin",
+        "limonoids"
+      ],
+      "uses": {
+        "medicinal": "Traditionally used in various preparations; neem compounds have been studied for antimicrobial properties.",
+        "ecological": "Provides shade, supports biodiversity and helps improve degraded landscapes.",
+        "agricultural": "Neem seed extracts and neem cake are used in certain pest-management and soil-management practices.",
+        "culinary": "Not a staple food fruit; tender young leaves/blossoms are consumed sparingly only in regional seasonal bitterness dishes (e.g., Ugadi Pachadi / Neem Begun) in tiny amounts.",
+        "traditional_uses": "Leaves, bark, twigs, and flowers widely used in traditional Ayurveda/Unani topical skin washes, tooth-cleaning twigs (datun), and seasonal bitters.",
+        "scientific_evidence_note": "Azadirachtin is scientifically proven as a biodegradable botanical antifeedant/insect-growth regulator in organic agriculture; internal therapeutic medicinal claims require rigorous human clinical evidence and should never replace medical treatment."
+      },
+      "cultivation": {
+        "watering": "Young trees: deep water once or twice weekly in dry weather; established trees need little supplemental water except during drought.",
+        "fertilizers": "Usually low-maintenance; compost at planting and light annual top-dressing if needed. Routine chemical fertilizer is usually unnecessary.",
+        "sunlight": "Full sun.",
+        "growth_habit_and_time_to_bearing": "Medium to large tree; may begin flowering and fruiting in roughly 3–5 years.",
+        "fruiting_season_and_pollination": "Seasonal flowering and fruiting; insects pollinate flowers.",
+        "typical_lifespan": "Often 100–200 years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Can grow in warm coastal conditions if the site drains well. Allow ample space away from buildings, drains and overhead wires.",
+        "climate_requirements": "Hardy warm tropical/arid-to-semi-humid climates (up to 45 °C); tolerates prolonged drought once established though dislikes freezing frost or stagnant marshland.",
+        "soil_preferences": "Adaptable to dry stony, sandy, black cotton, or lateritic soils (pH 5.5–8.5) provided drainage is adequate.",
+        "propagation_methods": "Freshly collected ripe seeds (viability drops rapidly within 2–4 weeks, so sow fresh!).",
+        "harvesting_and_maturity": "Mature yellow drupes drop or are collected 12 weeks after flowering, depulped cleanly, and shade-dried for neem kernel/oil extraction."
+      },
+      "cautions": "Neem seed oil can be toxic if swallowed, especially for infants and children. Seek professional advice before any internal use.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Alternate imparipinnate compound leaves (20–40 cm long) bearing 9–15 sickle-shaped (falcate) asymmetric serrated leaflets.",
+          "texture_and_features": "Smooth bright-green mature leaflets (young shoots often reddish-purple), distinctly bitter when chewed."
+        },
+        "flower": {
+          "appearance_and_structure": "Drooping open axillary panicles of small star-like five-petaled creamy-white flowers (~5 mm wide).",
+          "flowering_characteristics": "Honey-fragrant blossoms appearing in spring/pre-monsoon attracting bees and beneficial insects."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Rounded dense shade crown with straight stout trunk and deeply fissured dark grey-brown woody bark.",
+          "distinguishing_features": "Tough bitter aromatic timber highly resistant to decay and borers."
+        },
+        "fruit": {
+          "botanical_type": "Small smooth ellipsoid drupe (~1.5–2 cm long).",
+          "appearance_and_structure": "Green when young, ripening pale golden-yellow with thin bittersweet pulp surrounding a hard whitish endocarp containing 1–2 oil-rich kernels.",
+          "botanical_vs_culinary_note": "IMPORTANT DISTINCTION: Although Neem produces small botanical drupes, it is NOT an edible culinary table fruit tree; fruit kernels are harvested industrially for neem oil and azadirachtin cake."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": false,
+        "note": "Not applicable — Neem (*Azadirachta indica*) is a medicinal, shade, and agroforestry tree rather than a table-fruit crop, so edible fruit cultivars are not applicable.",
+        "cultivars": []
+      },
+      "plant_care": {
+        "common_pests": [
+          "Tea mosquito bug (shoot dieback)",
+          "Neem scale insect",
+          "Mealybugs on dense urban shade trees"
+        ],
+        "common_diseases": [
+          "Powdery mildew on seedlings",
+          "Twig dieback/canker in waterlogged soil",
+          "Bacterial leaf spot"
+        ],
+        "prevention_and_management": "Avoid waterlogged planting basins, prune dead congested branches before monsoon, and space trees well clear of buildings and drains.",
+        "common_cultivation_problems": "Seeds lose germination fast if stored hot; newly transplanted saplings fail if planted into stagnant monsoon mud."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "NEEM SEED OIL IS TOXIC IF SWALLOWED — especially hazardous for infants and young children (linked to Reye-like vomiting, drowsiness, metabolic acidosis, and encephalopathy).",
+        "food_safety_considerations": "Keep extracted neem oil strictly away from cooking oils, children, and pets; use only labelled agricultural or topical external products.",
+        "medical_caution": "Avoid internal consumption of neem oil or concentrated bark/seed extracts during pregnancy, breastfeeding, or in children; consult a physician before any internal use."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Azadirachta indica",
+          "url": "https://powo.science.kew.org/results?q=Azadirachta%20indica"
+        },
+        {
+          "label": "GBIF — Azadirachta indica",
+          "url": "https://www.gbif.org/species/search?q=Azadirachta%20indica"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Azadirachta_indica"
+        },
+        {
+          "label": "ICAR — Agricultural Agroforestry & Botanical Pest Control",
+          "url": "https://icar.org.in"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "common_name": "Orange",
+      "other_names": {
+        "hindi": "Santara"
+      },
+      "scientific_name": "Citrus × sinensis",
+      "family": "Rutaceae",
+      "category": "Citrus fruit tree",
+      "plant_type": "Evergreen tree (hybrid citrus)",
+      "native_region": "Southern China, north-eastern India and Myanmar (hybrid origin)",
+      "parts_used": [
+        "fruit",
+        "juice",
+        "peel",
+        "essential oil",
+        "flowers"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "hesperidin",
+        "folate",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Provides vitamin C, fibre and flavonoids.",
+        "ecological": "Orange blossoms attract bees and other pollinating insects.",
+        "agricultural": "Grown for fresh fruit, juice, peel oil and food-processing products.",
+        "culinary": "Eaten fresh in segments, pressed into orange juice, grated peel zest for baking/chocolates, and bitter-sweet peel marmalades.",
+        "traditional_uses": "Valued in seasonal diets for hydration, vitamin C, and refreshing aroma.",
+        "scientific_evidence_note": "Established dietary source of vitamin C, folate, potassium, and citrus flavanones (hesperidin); whole fruit is part of a balanced diet rather than medicine."
+      },
+      "cultivation": {
+        "watering": "Young trees: water 2–3 times weekly while establishing; established trees: deep water when upper soil begins to dry.",
+        "fertilizers": "Compost and citrus fertilizer with micronutrients in split doses during active growth; follow soil test and label.",
+        "sunlight": "Full sun, 6–8 hours.",
+        "growth_habit_and_time_to_bearing": "Small to medium evergreen tree; grafted trees commonly bear in 3–5 years.",
+        "fruiting_season_and_pollination": "Seasonal crop flushes; many sweet orange cultivars are self-fruitful.",
+        "typical_lifespan": "Often 30–50+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Possible with a locally suitable variety and rootstock. High humidity can increase citrus disease pressure; choose a sunny, airy, well-drained site.",
+        "climate_requirements": "Subtropical to mild humid hills (15–32 °C); bright light improves sugar levels and rind colour.",
+        "soil_preferences": "Deep well-drained loamy soils (pH 5.5–7.0); shallow hardpan or waterlogging induces root dieback.",
+        "propagation_methods": "Shield/T-budding onto certified disease-free rootstocks like Rangpur lime or Trifoliate hybrids.",
+        "harvesting_and_maturity": "Pick when juice sugar-acid ratio tastes sweet-tart and rind shifts from dark green to yellow-orange (citrus does not ripen sweeter off the tree)."
+      },
+      "cautions": "Acidic juice may aggravate acid reflux in some people.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Alternate ovate-elliptic evergreen citrus leaves with rounded base and narrowly winged petioles.",
+          "texture_and_features": "Firm glossy dark green lamina dotted with aromatic oil glands."
+        },
+        "flower": {
+          "appearance_and_structure": "Waxy pure-white five-petaled citrus blossoms (1.5–2.5 cm) with golden-yellow anthers.",
+          "flowering_characteristics": "Intensely fragrant flowers borne singly or in small axillary racemes in spring/post-monsoon flushes."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Compact-to-medium rounded evergreen orchard tree with smooth greyish-brown trunk bark.",
+          "distinguishing_features": "Young twigs slightly angled green; small blunt-to-sharp spines may occur on vigorous shoots."
+        },
+        "fruit": {
+          "botanical_type": "Hesperidium (segmented leathery citrus berry).",
+          "appearance_and_structure": "Spherical to slightly flattened loose- or tight-skinned fruit ripening green-amber to bright orange with juicy carpels.",
+          "botanical_vs_culinary_note": "Botanical citrus hesperidium celebrated globally as a sweet-tart culinary fresh fruit and juice crop (Note: in India, both loose-skinned Mandarins *C. reticulata* and sweet oranges *C. × sinensis* are commonly called oranges/santara/mosambi)."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "In Karnataka and central India, easy-peel mandarin oranges (*C. reticulata*) such as Nagpur & Coorg Mandarins are major commercial 'Santara' cultivars alongside tight-skinned Sweet Oranges (*C. × sinensis*).",
+        "cultivars": [
+          {
+            "name": "Nagpur Mandarin",
+            "colour_and_size": "Medium oblate fruit with loose bright-orange thin pebbled rind.",
+            "flavour_and_texture": "Tender juicy segments with balanced honey-sweet and gentle tartness.",
+            "distinguishing_features": "Easy hand-peeling skin separating cleanly from pith.",
+            "cultivation_regions": "Vidarbha (Nagpur, Amravati, Maharashtra) and Madhya Pradesh.",
+            "common_uses": "Fresh segment eating and chilled orange juice."
+          },
+          {
+            "name": "Coorg Mandarin",
+            "colour_and_size": "Medium bright orange-yellow loose-skinned fruit with slightly puffy shoulders.",
+            "flavour_and_texture": "Rich aromatic sweet-tart juice vesicles.",
+            "distinguishing_features": "Adapted to humid hill coffee-estate shade systems in the Western Ghats.",
+            "cultivation_regions": "Kodagu (Coorg), Chikkamagaluru, and Hassan districts of Karnataka.",
+            "common_uses": "Fresh fruit, marmalades, and estate squashes."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Citrus psylla (vector of greening/HLB)",
+          "Citrus leaf miner",
+          "Black citrus aphid",
+          "Bark borer"
+        ],
+        "common_diseases": [
+          "Phytophthora root & collar rot (gummosis)",
+          "Citrus greening / Huanglongbing (HLB)",
+          "Citrus canker",
+          "Powdery mildew"
+        ],
+        "prevention_and_management": "Use high-budded certified disease-free nursery saplings, protect trunk base from stagnant water, correct zinc/boron deficiencies, and control psyllid vectors.",
+        "common_cultivation_problems": "Heavy tropical coastal rains promote fruit drop and corky scabbing; poor winter cool nights leave ripe fruit skin partly greenish even when pulp is sweet."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Bitter peel essential oils (limonene) can mildly irritate sensitive skin during zesting; generally low hazard.",
+        "food_safety_considerations": "Rinse outer peel thoroughly before grating zest; fresh unpasteurized juice should be refrigerated and consumed promptly.",
+        "medical_caution": "Citrus acidity may aggravate heartburn or GERD in sensitive individuals (sweet orange unlike grapefruit rarely interacts strongly with statins, though severe prescriptions warrant pharmacist check)."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Citrus sinensis",
+          "url": "https://powo.science.kew.org/results?q=Citrus%20sinensis"
+        },
+        {
+          "label": "GBIF — Citrus sinensis",
+          "url": "https://www.gbif.org/species/search?q=Citrus%20sinensis"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Orange_(fruit)"
+        },
+        {
+          "label": "ICAR-IIHR — Citrus Research & Mandarins",
+          "url": "https://iihr.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Citrus Crops",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "common_name": "Papaya",
+      "other_names": {
+        "hindi": "Papita"
+      },
+      "scientific_name": "Carica papaya",
+      "family": "Caricaceae",
+      "category": "Fruit tree",
+      "plant_type": "Fast-growing herbaceous tree",
+      "native_region": "Central America and southern Mexico",
+      "parts_used": [
+        "fruit",
+        "latex",
+        "leaves",
+        "seeds"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "carotenoids",
+        "papain",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Fruit provides vitamin C, vitamin A precursors and dietary fibre. Papain is an enzyme used in some digestive and food-processing products.",
+        "ecological": "Flowers provide resources for pollinators; fruits can provide food for wildlife.",
+        "agricultural": "Cultivated for fruit production, papain extraction and commercial food processing.",
+        "culinary": "Ripe fruit eaten fresh with lime juice, in fruit salads/shakes; unripe green papaya shredded into spicy Thai/Indian salads or pickled/candied into tutti-frutti; commercial papain acts as natural meat tenderizer.",
+        "traditional_uses": "Ripe fruit traditionally eaten as gentle morning fruit; papaya leaf teas appear in folk regional practices (require clinical oversight).",
+        "scientific_evidence_note": "Ripe papaya is well established for vitamin C, carotenoids, folate, and papain digestive-protease activity in food processing; papaya leaf extract claims for dengue platelet elevation show mixed early trial findings and are NOT a substitute for hospital dengue care."
+      },
+      "cultivation": {
+        "watering": "2–3 deep waterings weekly while young in dry weather; established plants need regular moisture but never waterlogged soil.",
+        "fertilizers": "Compost at planting; balanced fruit-tree fertilizer in small split doses during active growth. Avoid excess nitrogen after flowering starts.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Fast-growing, soft-trunked plant; often bears 8–12 months after planting in suitable conditions.",
+        "fruiting_season_and_pollination": "May fruit through much of the year in warm climates; some types need a compatible pollinator.",
+        "typical_lifespan": "Usually 3–5 productive years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Can grow well in Mangaluru; use raised, very well-drained ground, protect from coastal winds and monitor monsoon fungal disease.",
+        "climate_requirements": "Frost-free warm tropics (22–34 °C); shallow soft roots collapse quickly in stagnant cold/waterlogged mud.",
+        "soil_preferences": "Raised well-drained loamy or sandy-loam beds rich in organic matter; pH 6.0–7.0.",
+        "propagation_methods": "Fresh clean seed sown in raised polybags (planted out at 45 days; avoid damaging delicate taproots).",
+        "harvesting_and_maturity": "Pick when blossom-end skin develops a yellow-amber streak ('colour-break'); handle gently so latex/skin does not bruise."
+      },
+      "cautions": "Raw latex can irritate skin and may trigger allergies. Unripe papaya is generally avoided during pregnancy.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Very large palmate deeply 7- to 9-lobed leaves (up to 60 cm wide) carried on long hollow horizontal petioles forming a crown umbrella.",
+          "texture_and_features": "Smooth thin matte green blades with conspicuous pale yellow-green palmate veins."
+        },
+        "flower": {
+          "appearance_and_structure": "Waxy creamy-white five-petaled fragrant blossoms borne directly in leaf axils along the upper trunk.",
+          "flowering_characteristics": "Trees may be female (large short-stalked solitary flowers), male (long drooping flower panicles), or gynodioecious bisexual/hermaphrodite types."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Soft semi-woody usually unbranched upright hollow-cored trunk (not true hard timber).",
+          "distinguishing_features": "Covered systematically in prominent spiral diamond-shaped scars left by fallen leaf stalks; oozes white latex when nicked."
+        },
+        "fruit": {
+          "botanical_type": "Large fleshy berry (pepo-like unilocular berry).",
+          "appearance_and_structure": "Smooth oblong or pear-shaped skin ripening dark green to yellow-orange, enclosing thick sweet salmon-orange flesh around a hollow cavity packed with gelatinous round black seeds.",
+          "botanical_vs_culinary_note": "True botanical berry eaten both raw-green (pickles/papain/curries) and ripe-sweet as a breakfast dessert fruit."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Gynodioecious cultivars (like Red Lady 786 and Coorg Honey Dew) produce only female and hermaphrodite plants, guaranteeing fruiting on every tree without extra unproductive males.",
+        "cultivars": [
+          {
+            "name": "Red Lady (Taiwan 786)",
+            "colour_and_size": "Medium-large (1.5–2.0 kg) oblong to short-oval orange fruit with thick bright red-orange pulp.",
+            "flavour_and_texture": "Very sweet (12–13° Brix), firm aromatic flesh with superior post-harvest keeping quality.",
+            "distinguishing_features": "Gynodioecious vigorous hybrid bearing low on the trunk (~7–9 months after planting) with some PRSV tolerance.",
+            "cultivation_regions": "Across Karnataka, Maharashtra, Tamil Nadu, Andhra Pradesh, and India.",
+            "common_uses": "Fresh dessert fruit, salads, smoothies, and fruit markets."
+          },
+          {
+            "name": "Coorg Honey Dew",
+            "colour_and_size": "Large oblong fruit (1.8–2.5 kg), greenish-yellow skin and deep yellow-orange flesh.",
+            "flavour_and_texture": "Honey-sweet, succulent tender texture with relatively sparse seeds.",
+            "distinguishing_features": "Historic gynodioecious cultivar selected at Chettalli (Kodagu, Karnataka); requires no separate male pollinator.",
+            "cultivation_regions": "Coorg/Karnataka and humid southern orchards.",
+            "common_uses": "Fresh breakfast consumption, jams, and processed tutti-frutti (unripe)."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Papaya mealybug (Paracoccus marginatus)",
+          "Aphids (vectors of Papaya Ringspot Virus)",
+          "Red spider mites"
+        ],
+        "common_diseases": [
+          "Papaya Ringspot Virus (PRSV — distorted shoestring leaves & ring spots)",
+          "Damping-off & collar rot (Pythium/Phytophthora in monsoon)"
+        ],
+        "prevention_and_management": "Raise seedlings under insect-proof net houses, strictly mound/drain beds before coastal monsoons, control mealybugs via biological parasitoids (Acerophagus papayae), and rogue PRSV-infected plants early.",
+        "common_cultivation_problems": "Even 24–48 hours of stagnant monsoon flooding triggers fatal trunk base collar rot; strong coastal gusts snap fruit-laden shallow-rooted trees."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Milky white latex in green skin, trunk, and leaves contains papain protease which irritates skin, eyes, and oral mucosa and causes allergic reactions in latex-sensitive people.",
+        "food_safety_considerations": "Avoid consuming raw unripe green papaya and concentrated papaya latex/seed preparations during pregnancy (traditionally and clinically cautioned due to papain/carpaine uterine-stimulant concerns; fully ripe yellow-orange fruit in normal food portions is generally safe).",
+        "medical_caution": "Do not rely on papaya leaf extracts to self-treat viral fevers such as dengue; always seek qualified medical care."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Carica papaya",
+          "url": "https://powo.science.kew.org/results?q=Carica%20papaya"
+        },
+        {
+          "label": "GBIF — Carica papaya",
+          "url": "https://www.gbif.org/species/search?q=Carica%20papaya"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Papaya"
+        },
+        {
+          "label": "ICAR-IIHR — Papaya Varieties & Viral Management",
+          "url": "https://iihr.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Papaya Cultivation",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "common_name": "Pineapple",
+      "other_names": {
+        "hindi": "Ananas"
+      },
+      "scientific_name": "Ananas comosus",
+      "family": "Bromeliaceae",
+      "category": "Herbaceous fruit crop",
+      "plant_type": "Herbaceous perennial",
+      "native_region": "South America (Brazil and Paraguay region)",
+      "parts_used": [
+        "fruit",
+        "stem (bromelain source)",
+        "leaf fibre"
+      ],
+      "key_compounds": [
+        "bromelain",
+        "vitamin C",
+        "manganese",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Contains vitamin C, fibre and bromelain enzymes.",
+        "ecological": "Provides ground cover in cultivated areas and its flowers support some pollinators.",
+        "agricultural": "Used for fresh fruit, canned pineapple, juice, fibre and food processing.",
+        "culinary": "Fresh slices, grilled rings, pineapple juice, jams, chutneys, and fruit desserts.",
+        "traditional_uses": "Fresh ripe fruit valued for refreshing taste and bromelain protease activity aiding meat tenderization.",
+        "scientific_evidence_note": "Rich dietary source of vitamin C and manganese; bromelain enzymes (concentrated mostly in inedible stems, used in commercial digestive/meat-tenderizing preparations) have studied anti-inflammatory properties in standardized medical contexts but fresh juice is not a clinical drug."
+      },
+      "cultivation": {
+        "watering": "Keep lightly moist while crown or sucker roots; water during dry spells but allow free drainage.",
+        "fertilizers": "Compost before planting; balanced pineapple fertilizer in small split applications during vegetative growth.",
+        "sunlight": "Full sun to light shade; best with 6+ hours.",
+        "growth_habit_and_time_to_bearing": "Low spiny-leaved rosette; usually fruits 15–24 months after planting.",
+        "fruiting_season_and_pollination": "Usually one main fruit per plant per cycle; suckers can produce ratoon crops.",
+        "typical_lifespan": "Mother plant fruits once; suckers continue the planting for several years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Well suited to warm coastal conditions in raised beds or sloping, freely draining ground. Avoid standing monsoon water.",
+        "climate_requirements": "Warm frost-free tropics (20–32 °C); thrives in coastal laterites and tolerates partial coconut-canopy shade.",
+        "soil_preferences": "Light acidic well-drained sandy loam or gravelly laterite rich in humus; pH 4.5–6.0.",
+        "propagation_methods": "Vegetative suckers (arise at stem base, fruit fastest in ~15–18 months), slips (below fruit), or fruit top crowns.",
+        "harvesting_and_maturity": "Pick when basal 'eyes' flatten and shift from dark green to golden-yellow (~1–2 rows yellowed for local market); starch stops turning to sugar once picked."
+      },
+      "cautions": "Bromelain can irritate the mouth and may interact with some medicines such as blood thinners.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Long narrow sword-like strap leaves arranged tightly in a spiral ground rosette.",
+          "texture_and_features": "Thick stiff waxy water-channeling leaves with smooth (Smooth Cayenne/Kew) or spiny-serrated margins (Queen)."
+        },
+        "flower": {
+          "appearance_and_structure": "Compact pinecone-like terminal spike of 100–200 small blue-purple tubular flowers tucked behind overlapping reddish bracts.",
+          "flowering_characteristics": "Successive flowers bloom upward over 2–3 weeks and fuse together after bloom without needing seeds."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Short stout fibrous central stem (~30–50 cm) hidden inside the dense basal rosette.",
+          "distinguishing_features": "Produces clonal side shoots ('suckers', 'slips', and fruit top 'crown') used for propagation."
+        },
+        "fruit": {
+          "botanical_type": "Multiple fruit / coenocarpic syncarp (fused berries of an entire floral spike topped by a leafy vegetative crown).",
+          "appearance_and_structure": "Cylindrical or conical golden-brown eye-patterned rind enclosing juicy fibrous pale-to-deep-yellow flesh around a firmer fibrous central core.",
+          "botanical_vs_culinary_note": "Botanically a fused multiple fruit (not a single berry or pine-nut) celebrated culinarily as a sweet-tart dessert and canning fruit."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Well adapted to coastal Karnataka/Kerala in raised porous beds, especially grown as intercrop under young coconut/arecanut palms.",
+        "cultivars": [
+          {
+            "name": "Kew (Smooth Cayenne)",
+            "colour_and_size": "Large cylindrical fruit (1.5–2.5 kg), greenish-yellow ripening golden with shallow broad eyes.",
+            "flavour_and_texture": "Low-fibre juicy pale-yellow flesh with crisp sweet-tart balance.",
+            "distinguishing_features": "Smooth nearly spineless leaf margins except tiny tip spines, making hand weeding far easier.",
+            "cultivation_regions": "Kerala (Vazhakulam), Karnataka, Assam, and Meghalaya.",
+            "common_uses": "Commercial canning, pineapple rings, fresh juice, and table fruit."
+          },
+          {
+            "name": "Queen",
+            "colour_and_size": "Smaller conical-ovoid fruit (0.9–1.3 kg), deep golden-yellow rind with prominent deep eyes.",
+            "flavour_and_texture": "Intensely fragrant, crisp, richly sweet deep-yellow flesh with edible tender core.",
+            "distinguishing_features": "Dwarf spiny bluish-green leaves with saw-toothed margins.",
+            "cultivation_regions": "Northeast India (Tripura, Manipur), West Bengal, and parts of South India.",
+            "common_uses": "Premium fresh dessert fruit."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Pineapple mealybug (Dysmicoccus brevipes — spreads wilt)",
+          "Scale insects",
+          "Rodents/monkeys damaging ripening fruits"
+        ],
+        "common_diseases": [
+          "Mealybug wilt disease",
+          "Heart and root rot (Phytophthora in soggy mud)",
+          "Black rot / base rot of planting suckers"
+        ],
+        "prevention_and_management": "Cure/sun-dry suckers 3–5 days cut-side-up before planting, control mealybug-tending ants cleanly, and construct well-drained raised beds before monsoon rains.",
+        "common_cultivation_problems": "Exposed developing fruit tops scald in intense summer heat unless loosely tied with outer leaves or paper caps; stagnant water rots root crowns."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Fresh pineapple bromelain enzyme and microscopic calcium oxalate needle raphides mildly prick tongue/mouth lining when eaten unripe or in large amounts; spiny varieties prick skin.",
+        "food_safety_considerations": "Avoid eating green unripe pineapple (excessively sour and irritating to throat/stomach).",
+        "medical_caution": "Concentrated bromelain supplements may interact with anticoagulant (blood-thinning) or certain antibiotic medications; normal food servings are generally safe for healthy adults."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Ananas comosus",
+          "url": "https://powo.science.kew.org/results?q=Ananas%20comosus"
+        },
+        {
+          "label": "GBIF — Ananas comosus",
+          "url": "https://www.gbif.org/species/search?q=Ananas%20comosus"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pineapple"
+        },
+        {
+          "label": "ICAR-IIHR — Pineapple Cultivation & Varieties",
+          "url": "https://iihr.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Horticulture Fruits",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "common_name": "Pomegranate",
+      "other_names": {
+        "hindi": "Anar"
+      },
+      "scientific_name": "Punica granatum",
+      "family": "Lythraceae",
+      "category": "Fruit tree or shrub",
+      "plant_type": "Deciduous shrub or small tree",
+      "native_region": "Iran to northern India",
+      "parts_used": [
+        "arils",
+        "juice",
+        "rind",
+        "flowers",
+        "bark"
+      ],
+      "key_compounds": [
+        "punicalagins",
+        "anthocyanins",
+        "ellagic acid",
+        "vitamin C"
+      ],
+      "uses": {
+        "medicinal": "Contains polyphenols, antioxidants and vitamin C.",
+        "ecological": "Flowers provide resources for pollinators, while the shrub can provide habitat for small animals.",
+        "agricultural": "Grown for fresh fruit, juice, edible arils and commercial food processing.",
+        "culinary": "Fresh arils eaten plain or sprinkled over chaat/salads/raita, fresh ruby juice, pomegranate molasses, and sun-dried sour arils (anardana) in spice mixes.",
+        "traditional_uses": "Sweet aril juice used as refreshing fruit beverage; dried rind/bark decoctions used traditionally as astringents (external/folk).",
+        "scientific_evidence_note": "Arils and juice are rich dietary sources of vitamin C, potassium, punicalagins, and anthocyanins; concentrated extract/root-bark products must NOT be used for medical self-treatment."
+      },
+      "cultivation": {
+        "watering": "Young trees: deep watering 2–3 times weekly in dry weather; established plants tolerate drought but fruit better with steady moisture.",
+        "fertilizers": "Annual compost; balanced fruit-tree fertilizer in split doses based on soil test. Avoid excess nitrogen.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Deciduous or semi-evergreen shrub/small tree; grafted plants often bear in 2–3 years.",
+        "fruiting_season_and_pollination": "Seasonal; usually self-fruitful, insects help.",
+        "typical_lifespan": "Often 20–30+ years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Mangaluru's humid, rainy climate is less ideal than drier regions and may increase cracking and disease. Use a sunny, airy site with excellent drainage.",
+        "climate_requirements": "Semi-arid warm summers with low humidity during fruiting and cool winters (15–38 °C); wet coastal monsoons impair rind finish.",
+        "soil_preferences": "Deep well-drained alluvial or medium black/loamy soils; tolerates mild alkalinity (pH 6.0–8.0) better than stagnant drainage.",
+        "propagation_methods": "Hardwood stem cuttings or air-layering (gootee) treated with mild rooting hormone.",
+        "harvesting_and_maturity": "Harvest 135–185 days after flowering when shiny rind turns waxy matte, calyx tips dry inward, and tapping fruit emits a crisp metallic ring."
+      },
+      "cautions": "May interact with certain medicines; people on prescription drugs should check with a doctor before regular use of the juice.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Opposite or clustered narrow oblong glossy leaves (3–7 cm long) with smooth entire margins.",
+          "texture_and_features": "Thin crisp hairless leaves emerging reddish-bronze before turning deep glossy green (turning yellow before dropping in deciduous climates)."
+        },
+        "flower": {
+          "appearance_and_structure": "Showy bright orange-scarlet crinkled petals protruding from a thick fleshy tubular red calyx.",
+          "flowering_characteristics": "Solitary or small terminal clusters bearing bisexual vases-shaped fertile flowers and shorter bell-shaped sterile male flowers."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Multi-stemmed deciduous-to-semi-evergreen shrub or small tree with slender arching shoots.",
+          "distinguishing_features": "Young stems often slightly 4-angled with short branch-tip thorns and flaky grey bark."
+        },
+        "fruit": {
+          "botanical_type": "Balausta (specialized leathery-walled berry crowned by a persistent 5- to 7-lobed woody calyx).",
+          "appearance_and_structure": "Spherical yellowish-red to deep crimson leather-like husk divided internally by pale bitter pith membranes into compartments packed with glistening jewel-like ruby seed arils.",
+          "botanical_vs_culinary_note": "Botanical balausta berry whose sweet-tart juicy seed coverings (arils) are consumed culinarily."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Thrives best in hot dry semi-arid regions; prolonged heavy rain during ripening (as in coastal Mangaluru) easily triggers fruit cracking and bacterial blight.",
+        "cultivars": [
+          {
+            "name": "Bhagwa",
+            "colour_and_size": "Medium-large glossy bright saffron-red to deep red rind with bold ruby-red arils.",
+            "flavour_and_texture": "Sweet juicy arils with very soft, easily chewed seeds.",
+            "distinguishing_features": "India's premier export cultivar (~180–190 days from bloom to harvest) prized for deep crimson colour.",
+            "cultivation_regions": "Solapur, Nashik, Pune (Maharashtra), Bagalkot/Koppal (northern Karnataka), Gujarat, Rajasthan.",
+            "common_uses": "Fresh arils, juices, salads, and export markets."
+          },
+          {
+            "name": "Ganesh",
+            "colour_and_size": "Medium yellow-pinkish rind enclosing soft pinkish-red arils.",
+            "flavour_and_texture": "Sweet agreeable juice with soft edible seeds.",
+            "distinguishing_features": "Historic selection by Dr. G. S. Cheema in Pune; reliable heavy cropper in dry Deccan zones.",
+            "cultivation_regions": "Maharashtra and northern Karnataka dryland orchards.",
+            "common_uses": "Fresh consumption and home juicing."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Anar butterfly / pomegranate fruit borer (Deudorix isocrates)",
+          "Thrips (russeting skin)",
+          "Aphids",
+          "Shot-hole borer"
+        ],
+        "common_diseases": [
+          "Bacterial blight ('oily spot' Xanthomonas axonopodis pv. punicae)",
+          "Wilt (Ceratocystis fimbriata)",
+          "Cercospora fruit spot"
+        ],
+        "prevention_and_management": "Maintain sanitary orchard pruning (burn blighted twigs cleanly), choose disease-free tissue/layered plants, avoid flood irrigation against wilt, and keep steady soil moisture.",
+        "common_cultivation_problems": "Sudden heavy rain or irrigation after dry stress causes ugly vertical fruit cracking/splitting."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "Root bark and stem bark contain pelletierine alkaloids and should NEVER be consumed internally; inner papery white pith membranes are harmlessly bitter.",
+        "food_safety_considerations": "Rinse whole fruit before cutting; avoid cracked fruits infected by surface mold.",
+        "medical_caution": "Regular heavy pomegranate juice intake may interact with certain liver-metabolized prescription drugs (similar caution checks with statins, blood-pressure ACE inhibitors, or warfarin under physician advice)."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Punica granatum",
+          "url": "https://powo.science.kew.org/results?q=Punica%20granatum"
+        },
+        {
+          "label": "GBIF — Punica granatum",
+          "url": "https://www.gbif.org/species/search?q=Punica%20granatum"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pomegranate"
+        },
+        {
+          "label": "ICAR-NRCP — National Research Centre on Pomegranate",
+          "url": "https://nrcpomegranate.in/"
+        },
+        {
+          "label": "ICAR-IIHR — Pomegranate Research",
+          "url": "https://iihr.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Pomegranate Guide",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "common_name": "Strawberry",
+      "other_names": {
+        "hindi": "Strawberry"
+      },
+      "scientific_name": "Fragaria × ananassa",
+      "family": "Rosaceae",
+      "category": "Short-lived herbaceous fruit crop",
+      "plant_type": "Herbaceous perennial (hybrid)",
+      "native_region": "Hybrid of two American species, first bred in Europe in the 18th century",
+      "parts_used": [
+        "fruit",
+        "leaves"
+      ],
+      "key_compounds": [
+        "vitamin C",
+        "anthocyanins",
+        "ellagic acid",
+        "folate",
+        "dietary fibre"
+      ],
+      "uses": {
+        "medicinal": "Provides vitamin C, fibre and anthocyanin pigments.",
+        "ecological": "Flowers provide nectar and pollen for bees and other pollinators.",
+        "agricultural": "Cultivated for fresh fruit, desserts, jams, juices and processed food products.",
+        "culinary": "Eaten fresh whole, sliced with yogurt/cream, blended in milkshakes/smoothies, cooked into jams, compotes, and pastries.",
+        "traditional_uses": "Consumed traditionally as a light spring/summer vitamin-C fruit.",
+        "scientific_evidence_note": "Well documented nutritional source of vitamin C, folate, manganese, and ellagitannin/anthocyanin polyphenols; dietary berry intake supports balanced nutrition, not medical treatment."
+      },
+      "cultivation": {
+        "watering": "Keep root zone consistently moist, often daily in warm dry weather; never let roots sit in water.",
+        "fertilizers": "Compost in bed preparation; balanced low-to-moderate nitrogen feed. Too much nitrogen encourages leaves over fruit.",
+        "sunlight": "Cool-season full sun; in warm weather use morning sun and light afternoon shade.",
+        "growth_habit_and_time_to_bearing": "Low-growing perennial herb with runners; may fruit 8–12 weeks after transplanting under suitable cool conditions.",
+        "fruiting_season_and_pollination": "Best in cool season; self-fertile flowers, bees improve fruit shape.",
+        "typical_lifespan": "Plants may live 2–3 years; beds often renewed every 1–2 years.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Challenging in Mangaluru's warm, humid climate. Try only in the coolest season with airflow, morning sun, afternoon shade and raised, well-drained beds or containers.",
+        "climate_requirements": "Cool sunny climate (12–24 °C ideal); prolonged high heat above 30 °C halts flower bud initiation and scorches soft berries.",
+        "soil_preferences": "Light well-drained sandy-loam beds enriched with compost and straw/plastic mulch to keep berries off damp mud; pH 5.5–6.5.",
+        "propagation_methods": "Rooted daughter runner plantlets harvested from clean mother beds (avoid old diseased crowns).",
+        "harvesting_and_maturity": "Pick early morning with stems/green caps attached once 90–100% red (berries stop ripening after picking)."
+      },
+      "cautions": "Can trigger allergic reactions in some people; conventionally grown berries should be washed well.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Basal rosette of trifoliate (3-leaflet) compound leaves carried on slender hairy upright petioles.",
+          "texture_and_features": "Bright green prominently veined obovate leaflets with coarse tooth-serrated upper edges."
+        },
+        "flower": {
+          "appearance_and_structure": "Flat star-like white blossoms (2–3 cm) with 5 rounded white petals encircling a bright golden-yellow dome receptacle and ring of stamens.",
+          "flowering_characteristics": "Self-fertile flowers in clusters; thorough bee visitation ensures evenly filled berry tips."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Compact low herbaceous crown hugging the soil surface without woody stems.",
+          "distinguishing_features": "Produces long horizontal arching runners (stolons) that root new daughter plantlets at nodes."
+        },
+        "fruit": {
+          "botanical_type": "Aggregate accessory fruit (NOT a true botanical berry — swollen fleshy flower receptacle bearing dozens of dry single-seeded achenes across its surface).",
+          "appearance_and_structure": "Heart-shaped bright crimson-red juicy fruit capped by a green leafy calyx and speckled with tiny golden-brown achenes.",
+          "botanical_vs_culinary_note": "Classic textbook distinction: botanically an aggregate accessory fruit whose tiny surface 'seeds' are the true fruits (achenes), while culinarily cherished as a sweet summer berry."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Cool-season hill crop (Mahabaleshwar, Nainital, Ooty, Himachal); in hot coastal lowlands only winter-season shaded container cultivation succeeds modestly.",
+        "cultivars": [
+          {
+            "name": "Chandler",
+            "colour_and_size": "Large wedge-to-conical glossy bright red fruit.",
+            "flavour_and_texture": "Firm juicy flesh with sweet-tart classic strawberry flavour.",
+            "distinguishing_features": "Long harvest window and high adaptability across Indian hill stations.",
+            "cultivation_regions": "Mahabaleshwar (Maharashtra), Himachal Pradesh, and Nilgiri hills.",
+            "common_uses": "Fresh dessert eating, cream toppings, and fruit jams."
+          },
+          {
+            "name": "Camarosa",
+            "colour_and_size": "Very large firm conical berries ripening deep crimson-red throughout.",
+            "flavour_and_texture": "Slightly firmer texture with sweet rich berry flavour.",
+            "distinguishing_features": "Early high-yielding short-day selection holding shape cleanly during shipping.",
+            "cultivation_regions": "Mahabaleshwar, Haryana/Punjab winter tunnels, and hills.",
+            "common_uses": "Fresh market packs, baking, and frozen preserves."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Two-spotted spider mite (bronzing underside webbing)",
+          "Thrips (bronze seedy berries)",
+          "Slugs & snails chewing ripe fruit"
+        ],
+        "common_diseases": [
+          "Grey mold / Botrytis fruit rot in damp conditions",
+          "Powdery mildew",
+          "Verticillium crown/root wilt"
+        ],
+        "prevention_and_management": "Drip-water underneath rather than wetting leaves/berries, spread straw or black plastic mulch cleanly under crowns, trim away excess runners, and discard moldy berries daily.",
+        "common_cultivation_problems": "Burying the central growing crown too deep rots the plant; poor pollination creates malformed nubby berry tips."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "No major toxic parts, though mild oral itching or hives can appear in people allergic to strawberries/Rosaceae.",
+        "food_safety_considerations": "Rinse berries gently under cold running water just before eating (never soak early, as moisture accelerates Botrytis mold).",
+        "medical_caution": "Introduce cautiously to infants with family fruit/salicylate allergies."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Fragaria × ananassa",
+          "url": "https://powo.science.kew.org/results?q=Fragaria%20%C3%97%20ananassa"
+        },
+        {
+          "label": "GBIF — Fragaria × ananassa",
+          "url": "https://www.gbif.org/species/search?q=Fragaria%20%C3%97%20ananassa"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Strawberry"
+        },
+        {
+          "label": "TNAU Agritech — Hill & Temperate Fruits",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "common_name": "Watermelon",
+      "other_names": {
+        "hindi": "Tarbooz"
+      },
+      "scientific_name": "Citrullus lanatus",
+      "family": "Cucurbitaceae",
+      "category": "Annual fruiting vine",
+      "plant_type": "Annual trailing vine",
+      "native_region": "Southern Africa",
+      "parts_used": [
+        "fruit flesh",
+        "seeds",
+        "rind"
+      ],
+      "key_compounds": [
+        "lycopene",
+        "citrulline",
+        "vitamin C",
+        "water (about 90 percent)"
+      ],
+      "uses": {
+        "medicinal": "Provides water, lycopene and vitamin C as part of a balanced diet.",
+        "ecological": "Flowers attract bees and other pollinators.",
+        "agricultural": "Cultivated as a commercial fruit crop; seeds and fruit are also used in food products.",
+        "culinary": "Chilled fresh slices, watermelon juice/granitas, feta-mint salads; white inner rind pickled or curried; roasted dehulled seeds ('magaj') eaten as nutty snacks and sweet toppings.",
+        "traditional_uses": "Fresh pulp and juice widely consumed for warm-weather hydration.",
+        "scientific_evidence_note": "Contains ~91–92% water, lycopene, vitamin C, and the amino acid L-citrulline (studied modestly in sports vascular nutrition); normal food consumption is healthy hydration rather than medical therapy."
+      },
+      "cultivation": {
+        "watering": "Keep seedlings evenly moist; water deeply at the root zone, often every 2–4 days in dry weather. Avoid waterlogging.",
+        "fertilizers": "Compost before planting; balanced fertilizer early, then a potassium-supporting fruiting feed if needed. Avoid excess nitrogen.",
+        "sunlight": "Full sun, 6–8+ hours.",
+        "growth_habit_and_time_to_bearing": "Sprawling annual vine; usually 70–100 days from sowing to harvest.",
+        "fruiting_season_and_pollination": "Usually one crop cycle; bees pollinate flowers.",
+        "typical_lifespan": "One growing season, about 3–5 months.",
+        "pruning_and_care": "Remove dead, damaged and diseased growth; maintain an open canopy and good airflow. Adapt pruning to the crop and season.",
+        "mangalore_climate_note": "Grow in a warm, relatively dry window rather than the wet monsoon. Use raised beds and avoid prolonged leaf and fruit wetness.",
+        "climate_requirements": "Warm sunny dry-to-semi-humid seasons (24–35 °C); cold wet weather stops bee activity and lowers fruit sweetness.",
+        "soil_preferences": "Deep sandy loam or riverbed alluvial soils with crisp drainage and compost enrichment; pH 6.0–7.0.",
+        "propagation_methods": "Direct seed sowing on raised mounds/hills (2–3 seeds per hill, thinned to strongest vine).",
+        "harvesting_and_maturity": "Mature (~70–95 days) when the tendril closest to the fruit stem dries brown, the bottom 'ground spot' turns creamy yellow (from pale white), and tapping emits a deep hollow thump."
+      },
+      "cautions": "Generally safe; high intake may upset digestion in some people.",
+      "identification": {
+        "leaf": {
+          "shape_and_arrangement": "Alternate deeply pinnately lobed leaves (3–5 undulating rounded lobes) carried on hairy prostrate stems.",
+          "texture_and_features": "Coarse rough-hairy surface with prominent branching tendrils at leaf nodes."
+        },
+        "flower": {
+          "appearance_and_structure": "Small 5-lobed pale-yellow star-like funnel flowers (~2.5–3 cm wide) borne singly in leaf axils.",
+          "flowering_characteristics": "Monoecious vine producing separate male pollen flowers (first) and female flowers with a tiny oval fuzzy green ovary at the base; bee pollination essential."
+        },
+        "stem_or_trunk": {
+          "bark_and_habit": "Sprawling annual herbaceous trailing vine running 2–4+ m across warm ground.",
+          "distinguishing_features": "Thin angled green softly hairy vines gripping neighbouring growth with branched tendrils."
+        },
+        "fruit": {
+          "botanical_type": "Pepo (a thick-rinded specialized berry characteristic of the gourd/cucumber family Cucurbitaceae).",
+          "appearance_and_structure": "Large round to oblong smooth green or mottled-striped thick outer rind enclosing watery crisp crimson-red (sometimes yellow) pulp and flat dark seeds.",
+          "botanical_vs_culinary_note": "Botanical pepo berry prized culinarily worldwide as a hydrating summer sweet fruit."
+        }
+      },
+      "fruit_varieties": {
+        "produces_edible_culinary_fruit": true,
+        "note": "Best planted in sunny dry winter/summer windows rather than heavy wet monsoon rains which dilute sweetness and rot ground-resting melons.",
+        "cultivars": [
+          {
+            "name": "Sugar Baby",
+            "colour_and_size": "Compact round 'icebox' fruit (3–5 kg) with uniform very dark-green thin tough rind.",
+            "flavour_and_texture": "Deep crimson crisp very sweet juicy flesh.",
+            "distinguishing_features": "Early maturing (75–85 days) compact vine suited to smaller home beds.",
+            "cultivation_regions": "Pan-India summer & post-monsoon dry plains and riverbeds.",
+            "common_uses": "Fresh chilled wedges, juice, and fruit salads."
+          },
+          {
+            "name": "Arka Manik",
+            "colour_and_size": "Large oval fruit (5–6 kg) with light green rind marked in dark green undulating stripes.",
+            "flavour_and_texture": "Granular crisp deep-crimson very sweet flesh (~12–13% TSS).",
+            "distinguishing_features": "Bred at ICAR-IIHR Bengaluru with notable resistance to powdery mildew, downy mildew, and anthracnose.",
+            "cultivation_regions": "Karnataka, Andhra Pradesh, Tamil Nadu, and central India.",
+            "common_uses": "Commercial fresh market wedges and refreshing summer juice."
+          }
+        ]
+      },
+      "plant_care": {
+        "common_pests": [
+          "Red pumpkin beetle (chews young seedling cotyledons)",
+          "Melon fruit fly",
+          "Aphids & thrips"
+        ],
+        "common_diseases": [
+          "Powdery mildew",
+          "Downy mildew",
+          "Fusarium wilt",
+          "Anthracnose"
+        ],
+        "prevention_and_management": "Rotate cucurbit beds every 2–3 seasons, drip-water at the root zone in morning rather than overhead at dusk, rest maturing melons on straw mulch off wet soil, and support bee visits.",
+        "common_cultivation_problems": "Excess irrigation right during final fruit ripening dilutes sweetness and cracks melons; lack of pollinators produces misshapen small fruit."
+      },
+      "safety": {
+        "known_toxic_parts_or_irritants": "No major known human toxin in ripe edible flesh or roasted seeds; bitter-tasting cucurbits (rare genetic stress/crosses) should always be discarded immediately due to potential bitter cucurbitacins.",
+        "food_safety_considerations": "Wash whole outer melon rind thoroughly BEFORE slicing so knife blades do not transfer soil microbes into fresh cut flesh; refrigerate cut pieces promptly.",
+        "medical_caution": "High natural FODMAP/fructose and water content may cause mild bloating if consumed in huge sittings by sensitive individuals."
+      },
+      "references": [
+        {
+          "label": "Kew POWO — Citrullus lanatus",
+          "url": "https://powo.science.kew.org/results?q=Citrullus%20lanatus"
+        },
+        {
+          "label": "GBIF — Citrullus lanatus",
+          "url": "https://www.gbif.org/species/search?q=Citrullus%20lanatus"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Watermelon"
+        },
+        {
+          "label": "ICAR-IIHR — Arka Manik Watermelon & Vegetable Breeding",
+          "url": "https://iihr.res.in"
+        },
+        {
+          "label": "TNAU Agritech — Horticulture Fruits",
+          "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+        }
+      ]
+    }
+  ]
+}

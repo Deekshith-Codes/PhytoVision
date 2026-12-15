@@ -50,3 +50,7 @@ submission_app/models/phytovision_17species_final.keras
 logs/
 tmp/
 temp/
+backend/.local_data/
+backend/training/candidates/
+mobile_app/.expo/
+mobile_app/dist/
