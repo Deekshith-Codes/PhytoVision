@@ -32,8 +32,8 @@ def _trigger_search(term: str) -> None:
 def _render_badges_html(item: Dict[str, Any]) -> str:
     """Render match-type and source badges cleanly."""
     match_type = item.get("match_type", "Close Match")
-    is_exact = match_type in {"Exact Match", "Common Name Match", "Synonym Match"}
-    match_cls = "pv-exp-badge-exact" if is_exact else "pv-exp-badge-approx"
+    is_strong = match_type in {"Exact Match", "Common Name Match", "Genus / Species Match", "Family Match"}
+    match_cls = "pv-exp-badge-exact" if is_strong else "pv-exp-badge-approx"
     parts = [f'<span class="pv-exp-badge {match_cls}">{html.escape(match_type)}</span>']
     for src in item.get("sources") or []:
         parts.append(f'<span class="pv-exp-badge pv-exp-badge-src">{html.escape(src)}</span>')
@@ -323,6 +323,12 @@ def render_plant_search() -> None:
 
     if res.get("provider_warnings") and res.get("results"):
         st.info("Partial results shown — unavailable provider(s): " + " · ".join(res["provider_warnings"]))
+
+    if res.get("weak_matches_only"):
+        st.info(
+            f"No strong exact or common-name match was found for '{res['query']}'. "
+            "Showing approximate or related taxonomic matches below."
+        )
 
     if res.get("error"):
         st.error(f"❌ {res['error']}")

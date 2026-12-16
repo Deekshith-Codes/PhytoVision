@@ -130,6 +130,28 @@ def _validate_query(query: str) -> Tuple[str, Optional[str]]:
     return q, None
 
 
+def _has_whole_word(query_norm: str, text: str) -> bool:
+    """Return True if query_norm (or simple plural) appears as a whole word in text."""
+    if not query_norm or not text:
+        return False
+    t_norm = _normalize_taxon_name(text)
+    variants = [query_norm]
+    if not query_norm.endswith("s"):
+        variants.append(query_norm + "s")
+    for var in variants:
+        if re.search(rf"(?<![a-z0-9]){re.escape(var)}(?![a-z0-9])", t_norm):
+            return True
+    return False
+
+
+def _is_exact_common_name(query_norm: str, common_names: List[str]) -> bool:
+    """Return True when query matches a common name exactly (including singular/plural)."""
+    if not query_norm:
+        return False
+    accepted_forms = {query_norm, f"{query_norm}s"} if not query_norm.endswith("s") else {query_norm, query_norm[:-1]}
+    return any(_normalize_taxon_name(c) in accepted_forms for c in common_names if c)
+
+
 def _classify_match_type(
     query: str,
     accepted_name: str,
@@ -137,28 +159,51 @@ def _classify_match_type(
     taxonomic_status: str,
     common_names: List[str],
     family: str,
+    rank: str = "SPECIES",
     gbif_match_type: Optional[str] = None,
 ) -> str:
-    """Distinguish exact, synonym, common-name, family, and approximate matches."""
+    """Distinguish exact, common-name, genus/species, family, close, synonym, and approximate matches."""
     q_norm = _normalize_taxon_name(query)
     acc_norm = _normalize_taxon_name(accepted_name)
     mat_norm = _normalize_taxon_name(matched_name)
     fam_norm = _normalize_taxon_name(family)
+    rank_upper = (rank or "").upper()
     status_upper = (taxonomic_status or "").upper()
 
     if gbif_match_type == "FUZZY":
         return "Approximate Match"
-    if "SYNONYM" in status_upper or (mat_norm and acc_norm and mat_norm != acc_norm and q_norm == mat_norm):
-        return "Synonym Match"
-    if q_norm == acc_norm:
+    if q_norm and q_norm == acc_norm:
+        if rank_upper == "FAMILY":
+            return "Family Match"
         return "Exact Match"
-    if any(_normalize_taxon_name(c) == q_norm for c in common_names):
+    if _is_exact_common_name(q_norm, common_names) or any(_has_whole_word(q_norm, c) for c in common_names):
         return "Common Name Match"
+    if (
+        q_norm
+        and rank_upper in {"GENUS", "SPECIES", "SUBSPECIES", "VARIETY"}
+        and acc_norm.startswith(q_norm + " ")
+    ):
+        return "Genus / Species Match"
     if fam_norm and q_norm == fam_norm:
         return "Family Match"
-    if q_norm and (q_norm in acc_norm or any(q_norm in _normalize_taxon_name(c) for c in common_names)):
+    if q_norm and _has_whole_word(q_norm, acc_norm):
         return "Close Match"
+    if "SYNONYM" in status_upper and (
+        (mat_norm and (q_norm == mat_norm or mat_norm.startswith(q_norm + " ") or _has_whole_word(q_norm, mat_norm)))
+    ):
+        return "Synonym Match"
     return "Approximate Match"
+
+
+@st.cache_data(ttl=3600, show_spinner=False)
+def _resolve_gbif_accepted_canonical(accepted_key: int, timeout: float = _DEFAULT_TIMEOUT) -> Optional[str]:
+    """Fetch the authoritative GBIF canonicalName for an accepted taxon key."""
+    payload, _ = _http_get_json(f"{_GBIF_BASE}/species/{accepted_key}", provider="GBIF", timeout=timeout)
+    if isinstance(payload, dict):
+        canon = (payload.get("canonicalName") or "").strip()
+        if canon:
+            return canon
+    return None
 
 
 def _fetch_gbif_search_uncached(
@@ -211,17 +256,22 @@ def _fetch_gbif_search_uncached(
         accepted_key = item.get("acceptedKey") or usage_key
         raw_matched = (item.get("canonicalName") or item.get("scientificName") or "").strip()
         raw_accepted = (item.get("accepted") or raw_matched).strip()
-        # Strip authorship if GBIF accepted string includes it by keeping canonicalName when ACCEPTED
+        item_rank = (item.get("rank") or "UNKNOWN").upper()
         tax_status = (item.get("taxonomicStatus") or "UNKNOWN").upper()
+
         if "SYNONYM" not in tax_status and item.get("canonicalName"):
             accepted_canonical = item["canonicalName"].strip()
+        elif "SYNONYM" in tax_status and accepted_key and accepted_key != usage_key:
+            resolved_canon = _resolve_gbif_accepted_canonical(int(accepted_key), timeout=timeout)
+            if resolved_canon:
+                accepted_canonical = resolved_canon
+            elif item_rank == "SPECIES" and item.get("species") and raw_accepted.lower().startswith(item["species"].lower()):
+                accepted_canonical = item["species"].strip()
+            else:
+                accepted_canonical = raw_accepted or raw_matched
         else:
-            # Keep accepted canonical tokens cleanly (first 2-3 botanical words if authorship appended)
-            accepted_canonical = raw_accepted.split("(")[0].strip() if raw_accepted else raw_matched
-            if not accepted_canonical:
-                accepted_canonical = raw_matched
+            accepted_canonical = raw_accepted or raw_matched
 
-        item_rank = (item.get("rank") or "UNKNOWN").upper()
         if not accepted_canonical:
             continue
 
@@ -257,6 +307,7 @@ def _fetch_gbif_search_uncached(
             taxonomic_status=tax_status,
             common_names=vernaculars,
             family=family,
+            rank=item_rank,
             gbif_match_type=fuzzy_match_type if usage_key == matched_usage_key else None,
         )
 
@@ -355,6 +406,7 @@ def _fetch_inat_search_uncached(
             taxonomic_status="ACCEPTED",
             common_names=common_names,
             family="",
+            rank=item_rank,
         )
 
         records.append(
@@ -485,6 +537,7 @@ def _merge_taxon_records(
     gbif_records: List[Dict[str, Any]],
     inat_records: List[Dict[str, Any]],
     wiki_summary: Optional[Dict[str, Any]],
+    query: str = "",
 ) -> List[Dict[str, Any]]:
     """
     Merge GBIF and iNaturalist taxa ONLY when both accepted canonical scientific name
@@ -508,6 +561,8 @@ def _merge_taxon_records(
             existing["inat_id"] = irec["inat_id"]
             existing["inat_url"] = irec["inat_url"]
             existing["observations_count"] = irec.get("observations_count")
+            if "accepted" in (irec.get("taxonomic_status") or "").lower():
+                existing["taxonomic_status"] = "Accepted"
             if not existing.get("wiki_url") and irec.get("wiki_url"):
                 existing["wiki_url"] = irec["wiki_url"]
             if existing.get("common_name") in (None, "", "Information unavailable") and irec.get("common_name") != "Information unavailable":
@@ -522,6 +577,16 @@ def _merge_taxon_records(
                 existing["photo_attribution"] = irec["photo_attribution"]
             if existing.get("short_description") == "Information unavailable" and irec.get("short_description") != "Information unavailable":
                 existing["short_description"] = irec["short_description"]
+            if query:
+                existing["match_type"] = _classify_match_type(
+                    query=query,
+                    accepted_name=existing["accepted_scientific_name"],
+                    matched_name=existing.get("matched_name", existing["accepted_scientific_name"]),
+                    taxonomic_status=existing["taxonomic_status"],
+                    common_names=existing.get("common_names") or [],
+                    family=existing.get("family", ""),
+                    rank=existing.get("rank", "SPECIES"),
+                )
         else:
             index_by_identity[ident] = len(merged)
             merged.append(dict(irec))
@@ -545,19 +610,24 @@ def _merge_taxon_records(
                     rec["photo_license"] = wiki_summary.get("thumbnail_license")
                     rec["photo_attribution"] = wiki_summary.get("thumbnail_attribution")
 
+    q_norm = _normalize_taxon_name(query)
     match_priority = {
         "Exact Match": 0,
         "Common Name Match": 1,
-        "Synonym Match": 2,
-        "Close Match": 3,
-        "Family Match": 4,
-        "Approximate Match": 5,
+        "Genus / Species Match": 2,
+        "Family Match": 3,
+        "Close Match": 4,
+        "Synonym Match": 5,
+        "Approximate Match": 6,
     }
     merged.sort(
         key=lambda r: (
             match_priority.get(r["match_type"], 9),
-            0 if r.get("photo_url") else 1,
+            0 if _is_exact_common_name(q_norm, r.get("common_names") or []) else 1,
+            0 if "accepted" in (r.get("taxonomic_status") or "").lower() else 1,
             0 if "GBIF" in r["sources"] and "iNaturalist" in r["sources"] else 1,
+            -(int(r.get("observations_count") or 0)),
+            0 if r.get("photo_url") else 1,
         )
     )
     return merged
@@ -612,6 +682,7 @@ def _explore_global_plants_uncached(
             "page_size": page_size,
             "has_more": False,
             "total_estimate": 0,
+            "weak_matches_only": False,
             "provider_warnings": [],
             "kew_search_url": f"https://powo.science.kew.org/results?q={quote(q)}" if q else "https://powo.science.kew.org/",
             "gbif_search_url": f"https://www.gbif.org/species/search?q={quote(q)}" if q else "https://www.gbif.org/species/search",
@@ -641,20 +712,28 @@ def _explore_global_plants_uncached(
             provider_warnings.append(inat_err)
 
     wiki_target = (
-        gbif_records[0]["accepted_scientific_name"]
-        if gbif_records
-        else (inat_records[0]["accepted_scientific_name"] if inat_records else q)
+        inat_records[0]["accepted_scientific_name"]
+        if inat_records
+        else (gbif_records[0]["accepted_scientific_name"] if gbif_records else q)
     )
     wiki_summary, wiki_err = _fetch_wikipedia_summary_uncached(wiki_target, timeout)
     if wiki_err:
         provider_warnings.append(wiki_err)
 
-    merged = _merge_taxon_records(gbif_records, inat_records, wiki_summary)
+    merged = _merge_taxon_records(gbif_records, inat_records, wiki_summary, query=q)
 
     if (match_filter or "ALL").upper() == "EXACT":
-        exact_types = {"Exact Match", "Common Name Match", "Synonym Match", "Close Match"}
+        exact_types = {
+            "Exact Match",
+            "Common Name Match",
+            "Genus / Species Match",
+            "Family Match",
+            "Close Match",
+            "Synonym Match",
+        }
         merged = [r for r in merged if r["match_type"] in exact_types]
 
+    weak_matches_only = bool(merged) and all(r["match_type"] == "Approximate Match" for r in merged)
     has_more = (page * page_size) < max(gbif_total, inat_total)
     total_estimate = max(gbif_total, inat_total, len(merged))
 
@@ -670,6 +749,7 @@ def _explore_global_plants_uncached(
             "page_size": page_size,
             "has_more": False,
             "total_estimate": 0,
+            "weak_matches_only": False,
             "provider_warnings": provider_warnings,
             "kew_search_url": kew_search_url,
             "gbif_search_url": gbif_search_url,
@@ -681,6 +761,13 @@ def _explore_global_plants_uncached(
         "query": q,
         "in_classifier": in_clf,
         "classifier_species": clf_name,
+        "results": merged,
+        "wiki_summary": wiki_summary,
+        "page": page,
+        "page_size": page_size,
+        "has_more": has_more,
+        "total_estimate": total_estimate,
+        "weak_matches_only": weak_matches_only,
         "results": merged,
         "wiki_summary": wiki_summary,
         "page": page,

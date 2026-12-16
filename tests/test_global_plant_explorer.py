@@ -438,3 +438,207 @@ def test_details_missing_fields_show_information_unavailable_and_ui_flow(monkeyp
     back_btns[0].click()
     at.run()
     assert not at.exception
+
+
+def test_rose_relevance_accepted_over_obscure_synonym(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Searching 'rose' must rank accepted Rosa taxa ahead of Roseanthus synonyms."""
+
+    def _rose_get(url: str, **kwargs: Any) -> _FakeResponse:
+        if "api.gbif.org" in url:
+            if url.endswith("/species/search"):
+                return _FakeResponse(
+                    200,
+                    {
+                        "count": 2,
+                        "results": [
+                            {
+                                "key": 777001,
+                                "acceptedKey": 777002,
+                                "accepted": "Polyclathra cucumerina Bertol.",
+                                "canonicalName": "Roseanthus elongatus",
+                                "family": "Cucurbitaceae",
+                                "order": "Cucurbitales",
+                                "rank": "SPECIES",
+                                "taxonomicStatus": "SYNONYM",
+                                "vernacularNames": [],
+                            },
+                            {
+                                "key": 3002148,
+                                "canonicalName": "Rosa canina",
+                                "authorship": "L.",
+                                "family": "Rosaceae",
+                                "order": "Rosales",
+                                "genus": "Rosa",
+                                "rank": "SPECIES",
+                                "taxonomicStatus": "ACCEPTED",
+                                "vernacularNames": [{"vernacularName": "Dog Rose"}],
+                            },
+                        ],
+                    },
+                )
+            if url.endswith("/species/777002"):
+                return _FakeResponse(200, {"key": 777002, "canonicalName": "Polyclathra cucumerina"})
+            return _FakeResponse(200, {"matchType": "NONE"})
+        if "api.inaturalist.org" in url and url.endswith("/taxa"):
+            return _FakeResponse(
+                200,
+                {
+                    "total_results": 2,
+                    "results": [
+                        {
+                            "id": 53438,
+                            "name": "Rosa",
+                            "rank": "genus",
+                            "preferred_common_name": "Roses",
+                            "observations_count": 150000,
+                            "default_photo": {
+                                "medium_url": "https://example.org/rosa.jpg",
+                                "license_code": "cc-by",
+                                "attribution": "Obs",
+                            },
+                        },
+                        {
+                            "id": 55926,
+                            "name": "Rosa canina",
+                            "rank": "species",
+                            "preferred_common_name": "Dog Rose",
+                            "observations_count": 45000,
+                            "default_photo": {
+                                "medium_url": "https://example.org/rosa_canina.jpg",
+                                "license_code": "cc0",
+                                "attribution": "Obs2",
+                            },
+                        },
+                    ],
+                },
+            )
+        return _FakeResponse(404, {})
+
+    monkeypatch.setattr(bs.httpx, "get", _rose_get)
+    monkeypatch.setattr(bs, "_MIN_PROVIDER_INTERVAL_SEC", 0.0)
+    bs.explore_global_plants.clear()
+    bs._resolve_gbif_accepted_canonical.clear()
+
+    res = bs.explore_global_plants("rose")
+    assert res["success"] is True
+    assert res["weak_matches_only"] is False
+    names = [r["accepted_scientific_name"] for r in res["results"]]
+    assert names[0] == "Rosa"
+    assert names[1] == "Rosa canina"
+    assert names.index("Polyclathra cucumerina") > names.index("Rosa canina")
+    poly = next(r for r in res["results"] if r["accepted_scientific_name"] == "Polyclathra cucumerina")
+    assert poly["match_type"] == "Approximate Match"
+
+
+def test_tulsi_dedup_and_accepted_priority(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Searching 'tulsi' must merge GBIF synonym & iNat accepted Ocimum tenuiflorum cleanly."""
+    _install_mock_httpx(monkeypatch)
+    bs.explore_global_plants.clear()
+    bs._resolve_gbif_accepted_canonical.clear()
+
+    res = bs.explore_global_plants("tulsi")
+    assert res["success"] is True
+    assert len(res["results"]) == 1
+    top = res["results"][0]
+    assert top["accepted_scientific_name"] == "Ocimum tenuiflorum"
+    assert top["taxonomic_status"] == "Accepted"
+    assert top["match_type"] == "Common Name Match"
+    assert set(top["sources"]) == {"GBIF", "iNaturalist", "Wikipedia"}
+
+
+def test_rafflesia_relevance_over_substring_species(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Searching 'rafflesia' must rank Rafflesia taxa ahead of Nepenthes rafflesiana."""
+
+    def _rafflesia_get(url: str, **kwargs: Any) -> _FakeResponse:
+        if "api.gbif.org" in url and url.endswith("/species/search"):
+            return _FakeResponse(
+                200,
+                {
+                    "count": 3,
+                    "results": [
+                        {
+                            "key": 3702210,
+                            "canonicalName": "Nepenthes rafflesiana",
+                            "family": "Nepenthaceae",
+                            "rank": "SPECIES",
+                            "taxonomicStatus": "ACCEPTED",
+                            "vernacularNames": [{"vernacularName": "Raffles' pitcher-plant"}],
+                        },
+                        {
+                            "key": 7279702,
+                            "canonicalName": "Rafflesia keithii",
+                            "family": "Rafflesiaceae",
+                            "rank": "SPECIES",
+                            "taxonomicStatus": "ACCEPTED",
+                            "vernacularNames": [],
+                        },
+                        {
+                            "key": 7279699,
+                            "canonicalName": "Rafflesia",
+                            "family": "Rafflesiaceae",
+                            "rank": "GENUS",
+                            "taxonomicStatus": "ACCEPTED",
+                            "vernacularNames": [],
+                        },
+                    ],
+                },
+            )
+        return _FakeResponse(404, {})
+
+    monkeypatch.setattr(bs.httpx, "get", _rafflesia_get)
+    monkeypatch.setattr(bs, "_MIN_PROVIDER_INTERVAL_SEC", 0.0)
+    bs.explore_global_plants.clear()
+
+    res = bs.explore_global_plants("rafflesia")
+    assert res["success"] is True
+    names = [r["accepted_scientific_name"] for r in res["results"]]
+    assert names[0] == "Rafflesia"
+    assert res["results"][0]["rank"] == "Genus"
+    assert names[1] == "Rafflesia keithii"
+    assert res["results"][1]["match_type"] == "Genus / Species Match"
+    assert names[2] == "Nepenthes rafflesiana"
+    assert res["results"][2]["match_type"] == "Approximate Match"
+
+
+def test_weak_matches_only_flag_and_ui_notice(monkeypatch: pytest.MonkeyPatch) -> None:
+    """When only Approximate Match results exist, expose weak_matches_only and show UI notice."""
+
+    def _weak_get(url: str, **kwargs: Any) -> _FakeResponse:
+        if "api.gbif.org" in url and url.endswith("/species/search"):
+            return _FakeResponse(
+                200,
+                {
+                    "count": 1,
+                    "results": [
+                        {
+                            "key": 999111,
+                            "canonicalName": "Xylopia aromatica",
+                            "family": "Annonaceae",
+                            "rank": "SPECIES",
+                            "taxonomicStatus": "ACCEPTED",
+                            "vernacularNames": [],
+                        }
+                    ],
+                },
+            )
+        return _FakeResponse(404, {})
+
+    monkeypatch.setattr(bs.httpx, "get", _weak_get)
+    monkeypatch.setattr(bs, "_MIN_PROVIDER_INTERVAL_SEC", 0.0)
+    bs.explore_global_plants.clear()
+
+    res = bs.explore_global_plants("xylop")
+    assert res["success"] is True
+    assert res["weak_matches_only"] is True
+
+    def _run_explorer() -> None:
+        from pages_app.plant_search import render_plant_search
+
+        render_plant_search()
+
+    at = AppTest.from_function(_run_explorer, default_timeout=20)
+    at.run()
+    at.text_input(key="global_plant_search_query").set_value("xylop").run()
+    assert not at.exception
+    info_msgs = "\n".join(i.value for i in at.info)
+    assert "No strong exact or common-name match was found" in info_msgs
