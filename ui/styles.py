@@ -1076,6 +1076,84 @@ div[data-testid="stMetricValue"] {
     mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 16v-4'/%3E%3Cpath d='M12 8h.01'/%3E%3C/svg%3E") !important;
 }
 
+/* ── Global Plant Explorer Cards & Badges ──────────────────── */
+.pv-exp-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 0.4rem;
+}
+.pv-exp-badge {
+    display: inline-block;
+    padding: 0.14rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+.pv-exp-badge-exact {
+    background: #D1E5D5;
+    color: #083823;
+    border: 1px solid rgba(8, 56, 35, 0.25);
+}
+.pv-exp-badge-approx {
+    background: #FEF3C7;
+    color: #92400E;
+    border: 1px solid rgba(180, 83, 9, 0.28);
+}
+.pv-exp-badge-src {
+    background: #F4F7F3;
+    color: #234F38;
+    border: 1px solid rgba(35, 79, 56, 0.22);
+}
+.pv-exp-card-body h3 {
+    margin: 0 0 0.15rem 0;
+    font-size: 1.08rem;
+    color: #083823;
+}
+.pv-exp-sci {
+    margin: 0 0 0.35rem 0;
+    color: #234F38;
+    font-size: 0.94rem;
+}
+.pv-exp-desc {
+    margin-top: 0.35rem;
+    font-size: 0.87rem;
+    color: #36453C;
+    line-height: 1.45;
+}
+.pv-exp-detail-hero h2 {
+    margin: 0.2rem 0 0.45rem 0;
+    color: #083823;
+}
+.pv-exp-tax-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+}
+.pv-exp-tax-item {
+    background: #FFFFFF;
+    border: 1px solid rgba(8, 56, 35, 0.14);
+    border-radius: 10px;
+    padding: 0.65rem 0.85rem;
+}
+.pv-exp-tax-lbl {
+    display: block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #516257;
+    font-weight: 700;
+}
+.pv-exp-tax-val {
+    display: block;
+    font-size: 0.94rem;
+    color: #083823;
+    font-weight: 600;
+    margin-top: 0.15rem;
+}
+
 /* ── Responsive Breakpoints (Mobile <= 768px) ────────────────── */
 @media (max-width: 768px) {
     [data-testid="stMainBlockContainer"] {
